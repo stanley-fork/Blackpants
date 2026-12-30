@@ -4,54 +4,10 @@
 	(generator_version "10.0")
 	(uuid "ddefc8b4-f8d7-57ee-b2c3-72cf9fe94a29")
 	(paper "A4")
-	(title_block
-		(title "Blackpants / DDR3L SO-DIMM")
-		(rev "D3-02")
-	
-		(company "Rootkit Labs")
-		(date "2026-12-23")
-	)
+	(title_block (title "Blackpants / DDR3L SO-DIMM") (date "2026-12-29") (rev "D3-03") (company "Rootkit Labs"))
 	(lib_symbols)
-	(wire
-		(pts
-			(xy 162.56 31.75)
-			(xy 187.96 31.75)
-		)
-		(uuid "87a83f8e-696f-486b-92b1-c03436de77d2")
-	)
-	(text "Memory     /     204-pin DDR3L SO-DIMM"
-		(at 55.88 17.78 0)
-		(effects
-			(font
-				(size 2 2)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "aec3134d-dc46-4e46-9f72-dc3514ef965a")
-	)
-	(text "32-bit interface"
-		(at 187.96 81.28 0)
-		(effects
-			(font
-				(size 1.67 1.67)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "630cc3f7-bd73-4c38-8cd3-02a111b5645e")
-	)
-	(text "4 GB 1Rx8     /     2 GB on rank 0\n8 GB 2Rx8     /     4 GB with both ranks\n\nCapacity assumes successful training."
-		(at 187.96 97.79 0)
-		(effects
-			(font
-				(size 1.25 1.25)
-			)
-			(justify left bottom)
-		)
-		(uuid "3ace7b2a-85db-404a-b419-aac29bd3a527")
-	)
 	(text "Bring-up conditions"
+		(exclude_from_sim no)
 		(at 55.88 137.16 0)
 		(effects
 			(font
@@ -62,15 +18,59 @@
 		)
 		(uuid "369994ba-6482-46f7-9af4-5dd3df5043e6")
 	)
-	(text "Measure VDD at TP302, VTT and both references. Power off before fitting a known 4 GB 1Rx8 stick.\nUse the A523 DDR3 pin map and the actual SPD timings. Train each rank. Test above 0xFFFFFFFF on rank 1.\nKeep BLDO2, VCC_3V3, VCC_PL, +3V3 and VCC_DRAM valid. Verify reset and retention through suspend."
-		(at 55.88 148.59 0)
+	(text "4 GB 1Rx8     /     2 GB on rank 0\n8 GB 2Rx8     /     4 GB with both ranks\n\nCapacity assumes successful training."
+		(exclude_from_sim no)
+		(at 187.96 97.79 0)
 		(effects
 			(font
-				(size 1.26 1.26)
+				(size 1.25 1.25)
 			)
 			(justify left bottom)
 		)
+		(uuid "3ace7b2a-85db-404a-b419-aac29bd3a527")
+	)
+	(text "32-bit interface"
+		(exclude_from_sim no)
+		(at 187.96 81.28 0)
+		(effects
+			(font
+				(size 1.67 1.67)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "630cc3f7-bd73-4c38-8cd3-02a111b5645e")
+	)
+	(text "Memory     /     204-pin DDR3L SO-DIMM"
+		(exclude_from_sim no)
+		(at 55.88 17.78 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "aec3134d-dc46-4e46-9f72-dc3514ef965a")
+	)
+	(text "Measure VDD at TP302, VTT and both references. Power off before fitting a known 4 GB 1Rx8 stick.\nUse the T527 DDR3 pin map and the actual SPD timings. Train each rank. Check rank 1 above 0xFFFFFFFF.\nKeep BLDO2, VCC_3V3, VCC_PL, +3V3 and VCC_DRAM valid. Verify reset and retention through suspend."
+		(exclude_from_sim no)
+		(at 55.88 148.59 0)
+		(effects
+			(font (size 1.26 1.26))
+			(justify left bottom)
+		)
 		(uuid "ec12fefa-07c0-46e1-a542-8bf89dfc3bb1")
+	)
+	(wire
+		(pts
+			(xy 162.56 31.75) (xy 187.96 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87a83f8e-696f-486b-92b1-c03436de77d2")
 	)
 	(hierarchical_label "AP_RESET_N"
 		(shape bidirectional)
@@ -168,6 +168,12 @@
 		(pin "AP_RESET_N" bidirectional
 			(at 187.96 31.75 180)
 			(uuid "68b09147-9258-49da-a59a-784b41d56c8c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
 		)
 		(instances
 			(project "blackpants"

@@ -8,6 +8,7 @@ import unittest
 from pathlib import Path
 
 import build
+import orientation
 import processor
 import stencil
 
@@ -64,6 +65,29 @@ class Population(unittest.TestCase):
             build.parts(self.bom + self.bom[:1])
 
 
+class Placement(unittest.TestCase):
+    def test_face_and_order_code(self):
+        p = dict(Ref="U5", Package="SOT-23-6", PosX="5", PosY="-2", Rot="0", Side="top")
+        for side, code, expected in [
+            ("top", "C7519", 270), ("bottom", "C7519", 90),
+            ("top", "C264086", 180), ("bottom", "C264086", 0),
+        ]:
+            row = orientation.placement(dict(p, Side=side), code)
+            self.assertEqual(float(row["Rotation"]), expected)
+            self.assertEqual((float(row["Mid X"]), float(row["Mid Y"])), (5, -2))
+        for code in ("", "C88447", "C751", "C0000"):
+            with self.assertRaisesRegex(ValueError, "U5: review JLC"):
+                orientation.placement(p, code)
+        with self.assertRaisesRegex(ValueError, "invalid mounting face"):
+            orientation.placement(dict(p, Side="inner"), "C7519")
+
+    def test_rotated_origin(self):
+        p = dict(Ref="D15", Package="LTW-010DCG", PosX="10", PosY="-2", Rot="90", Side="top")
+        for side, x in [("top", 9.915), ("bottom", 10.085)]:
+            row = orientation.placement(dict(p, Side=side), "C5175309")
+            self.assertEqual((float(row["Mid X"]), float(row["Mid Y"])), (x, -2))
+
+
 @unittest.skipUnless(
     all(os.environ.get(v) for v in ("GERBER_JOB_DIR", "POSITION_CSV", "IPC_2581")),
     "Supply original KiCad exports",
@@ -80,27 +104,27 @@ class Exports(unittest.TestCase):
 
     def test_end_to_end(self):
         with tempfile.TemporaryDirectory() as tmp:
-            for label, count in (("2r", 521), ("1r-bench", 519)):
+            for label, count in (("2r", 444), ("1r-bench", 442)):
                 out = Path(tmp) / label
                 result = build.build(self.root, self.pos, self.ipc, label, out)
                 self.assertEqual(result["smt"], count)
-                self.assertEqual(result["U201"]["balls"], 522)
-                self.assertEqual(result["U201"]["closest_drill_ball"], "C26")
+                self.assertEqual(result["U201"]["balls"], 664)
+                self.assertEqual(result["U201"]["closest_drill_ball"], "W21")
                 self.assertGreaterEqual(
-                    result["U201"]["min_drill_to_opening_mm"], 0.072
+                    result["U201"]["min_drill_to_opening_mm"], 0.1569
                 )
                 self.assertEqual(
                     result["bottom"]["removed"],
                     dict(coincident=4, shell=8, holder=4, DNP=8),
                 )
-                self.assertEqual(result["bottom"]["openings"], 1527)
+                self.assertEqual(result["bottom"]["openings"], 1530)
                 self.assertEqual(
-                    result["top"]["openings"], 720 if label == "2r" else 716
+                    result["top"]["openings"], 606 if label == "2r" else 602
                 )
                 # The rotated CKE shunt contributes two more apertures in both builds.
                 (front,) = out.glob("*-F_Paste.gtp")
                 self.assertIn(
-                    "%TO.C,C340*%\nX76159081Y-51740919D03*\nX76540919Y-51359081D03*",
+                    "%TO.C,C340*%\nX76866188Y-54590919D03*\nX77248026Y-54209081D03*",
                     front.read_text(),
                 )
                 (rear,) = out.glob("*-B_Paste.gbp")
@@ -131,7 +155,7 @@ class Exports(unittest.TestCase):
                 self.assertEqual(
                     sorted(contacts), [(91.905, -78.75 + 0.5 * i) for i in range(30)]
                 )
-                self.assertEqual(top["Q905"], 3)
+                self.assertEqual(bottom["Q907"], 3)
                 self.assertEqual(top["Q301"], 3)
                 self.assertEqual(top["U305"], 6)
 
@@ -151,7 +175,9 @@ class Exports(unittest.TestCase):
                     self.assertEqual(apertures(shunt), {(1.01, 1.01): 2})
                 for shunt in ("R346", "R347"):
                     self.assertEqual(apertures(shunt), {(1.02, 1.27): 2})
-                for coil in ("L501", "L502", "L503"):
+                self.assertEqual(apertures("J301", "bottom"), {(0.35, 2.0): 204, (4.7, 6.8): 2})
+                self.assertEqual(apertures("L501", "bottom"), {(1.1, 2.5): 2})
+                for coil in ("L502", "L503"):
                     self.assertEqual(apertures(coil, "bottom"), {(0.95, 2.1): 2})
                 # LQFP-48 has no QFN thermal pad or central window panes.
                 self.assertEqual(
@@ -161,13 +187,13 @@ class Exports(unittest.TestCase):
                 self.assertEqual(apertures("U922"), {(1.325, 0.6): 6})
                 self.assertEqual(apertures("U923"), {(0.35, 1.025): 5})
                 self.assertEqual(apertures("C925"), {(0.56, 0.62): 2})
-                # Cjiang FTC201610S, HoLLR1206 and TI DBZ0003A land patterns.
+                # Cjiang FTC201610S, fuse, optocoupler and TI DBZ0003A land patterns.
                 for side, source, ref, targets in (
                     (
                         "top",
                         front,
                         "L301",
-                        [(94.60, -50.26, 0.8, 1.7), (95.90, -50.26, 0.8, 1.7)],
+                        [(95.30711, -53.11, 0.8, 1.7), (96.60711, -53.11, 0.8, 1.7)],
                     ),
                     (
                         "bottom",
@@ -176,12 +202,22 @@ class Exports(unittest.TestCase):
                         [(89.45, -85.13, 1.7, 0.8), (89.45, -83.83, 1.7, 0.8)],
                     ),
                     (
-                        "top", front, "R940",
-                        [(47.2, -173.425, 1.8, 1.0), (47.2, -170.125, 1.8, 1.0)],
+                        "bottom", rear, "F1",
+                        [(40.0, -176.4, 1.955, 3.15), (44.905, -176.4, 1.955, 3.15)],
                     ),
                     (
-                        "bottom", rear, "R960",
-                        [(32.87, -125.0575, 1.8, 1.0), (32.87, -121.7575, 1.8, 1.0)],
+                        "bottom", rear, "F2",
+                        [(32.27, -126.5125, 3.15, 1.955), (32.27, -121.6075, 3.15, 1.955)],
+                    ),
+                    (
+                        "bottom", rear, "U924",
+                        [(x, y, 1.65, 0.6) for x in (97.395, 103.645)
+                         for y in (-177.495, -176.225)],
+                    ),
+                    (
+                        "bottom", rear, "U925",
+                        [(x, y, 1.65, 0.6) for x in (111.505, 117.755)
+                         for y in (-122.865, -121.595)],
                     ),
                     (
                         "bottom", rear, "U8",
@@ -205,16 +241,16 @@ class Exports(unittest.TestCase):
                                 )
                             )
                     self.assertEqual(sorted(lands), targets)
-                self.assertEqual(bottom["Q906"], 3)
+                self.assertEqual(bottom["Q908"], 3)
                 self.assertEqual(
-                    result["top"]["removed"], {"DNP": 6 if label == "2r" else 10}
+                    result["top"]["removed"], {"DNP": 8 if label == "2r" else 12}
                 )
-                for key in ("R210", "D702", "C708", "R720", "R996", "D909"):
+                for key in ("R210", "D702", "C708", "R720", "R215", "R352", "C285", "C299"):
                     self.assertEqual(top[key], 2, key)
-                for key in ("R721", "C705", "C706", "R204", "R205", "R997", "D910"):
+                for key in ("R109", "R721", "C705", "C706", "R204", "R205", "D911", "D912", "D913", "D914"):
                     self.assertEqual(bottom[key], 2, key)
                 self.assertIn(
-                    "%TO.C,R210*%\nX61055000Y-58225000D03*\nX60035000Y-58225000D03*",
+                    "%TO.C,R210*%\nX61989000Y-62486320D03*\nX61989000Y-63506320D03*",
                     front.read_text(),
                 )
                 actual = references(build.rows(out / "bom.csv"))
@@ -225,14 +261,13 @@ class Exports(unittest.TestCase):
                 )
                 self.assertFalse(placed & stencil.POST_REFLOW)
                 self.assertEqual(placed, set(top) | set(bottom))
+                bay = {"Q907", "Q908", "U924", "U925", "F1", "F2", "R912"}
+                bay.update(f"R{n}" for n in range(901, 910))
+                bay.update(f"D{n}" for n in range(911, 915))
+                self.assertTrue(bay <= (self.placed & placed & set(bottom)))
+                self.assertFalse(placed & {f"U{n}" for n in range(910, 922)})
                 self.assertTrue(
                     {
-                        "U919",
-                        "U920",
-                        "U921",
-                        "R986",
-                        "R987",
-                        "C993",
                         "U802",
                         "C803",
                         "C804",
@@ -253,12 +288,33 @@ class Exports(unittest.TestCase):
                 self.assertEqual(len(cpl), count)
                 self.assertEqual({p["Designator"] for p in cpl}, placed)
                 raw = {p["Ref"]: p for p in build.rows(self.pos)}
+                approved = build.HERE / "jlcpcb" / label / "jlc-cpl.csv"
+                self.assertEqual(cpl, build.rows(approved))
+                # Independent placement checks in the assembler's frame.
+                shifts = {"J101": (1.300, 0), "J801": (-1.065, 0), "PWR_BUTTON1": (-0.990, 0)}
+                shifts.update({f"D{n}": (0, -0.085 if n < 19 else 0.085) for n in range(15, 23)})
+                angles = {}
                 for part in cpl:
-                    pos = raw[part["Designator"]]
-                    self.assertEqual(
-                        [part[c] for c in ("Mid X", "Mid Y", "Rotation", "Layer")],
-                        [pos[c] for c in ("PosX", "PosY", "Rot", "Side")],
-                    )
+                    ref = part["Designator"]
+                    pos = raw[ref]
+                    self.assertEqual(part["Layer"], pos["Side"])
+                    dx, dy = shifts.get(ref, (0, 0))
+                    self.assertAlmostEqual(float(part["Mid X"]), float(pos["PosX"]) + dx)
+                    self.assertAlmostEqual(float(part["Mid Y"]), float(pos["PosY"]) + dy)
+                    angles[ref] = float(part["Rotation"])
+                    self.assertTrue(0 <= angles[ref] < 360)
+                    if ref[0] in "CLRF":
+                        factor = -1 if part["Layer"] == "bottom" else 1
+                        self.assertEqual((angles[ref] - factor * float(pos["Rot"])) % 180, 0)
+                for ref, expected in {
+                    "U1": 270, "U3": 0, "U4": 270, "U201": 225, "U501": 180,
+                    "U502": 90, "U701": 0, "U901": 90, "U924": 270, "U925": 90,
+                    "Q907": 0, "Q908": 90, "Y1": 180, "Y201": 90,
+                    "C33": 0, "C34": 180, "D6": 180, "D15": 180, "D19": 0,
+                    "J4": 270, "J5": 90, "J101": 90, "J105": 270, "J301": 180,
+                    "J801": 270, "PWR_BUTTON1": 270,
+                }.items():
+                    self.assertEqual(angles[ref], expected, ref)
                 bill = build.parts(build.rows(build.HERE / "bom.csv"))
                 matched = {}
                 for part in build.rows(out / "jlc-bom.csv"):
@@ -279,8 +335,12 @@ class Exports(unittest.TestCase):
                 self.assertEqual(display["MPN"], "W395HDC001-A")
                 self.assertEqual(display["Side"], "top")
                 self.assertEqual((float(display["PosX"]), float(display["PosY"])), (75.0, -71.5))
-                self.assertEqual(matched["U201"], "A523H00X0000")
-                self.assertEqual(result["smt_without_lcsc"], ["U201"])
+                self.assertEqual(matched["U201"], "T527M00X0DCH")
+                self.assertEqual(matched["J301"], "2013297-1")
+                self.assertNotIn("R213", matched)
+                self.assertEqual(bill["U201"]["LCSC"], "C28310420")
+                self.assertEqual(bill["J301"]["LCSC"], "C5379045")
+                self.assertEqual(result["smt_without_lcsc"], [])
                 self.assertEqual(
                     {p["Ref"] for p in build.rows(out / "secondary.csv")},
                     stencil.POST_REFLOW | build.TAB_JOINTS.keys(),
@@ -306,13 +366,13 @@ class Exports(unittest.TestCase):
 
     def test_processor_frame(self):
         balls = processor.ball_positions()
-        self.assertEqual(balls["A1"], ("GND_A1", (55100505, -54000000)))
-        self.assertEqual(balls["AJ1"][1], (65000000, -44100505))
+        self.assertEqual(balls["A1"], ("GND_A1", (52979185, -56850000)))
+        self.assertEqual(balls["AN1"][1], (64292893, -45536292))
         text = (self.root / "blackpants-B_Cu.gbl").read_text()
         for old, new in (
             ("A1,GND_A1", "A2,GND_A2"),
-            ("F14,NC_F14", "F14,GND_F14"),
-            ("X55100505Y-54000000D03*", "X74899495Y-54000000D03*"),
+            ("F20,NC_F20", "F20,GND_F20"),
+            ("X52979185Y-56850000D03*", "X75606601Y-56850000D03*"),
         ):
             self.assertTrue(old in text, old)
             with self.assertRaisesRegex(ValueError, "U201"):
@@ -322,15 +382,15 @@ class Exports(unittest.TestCase):
         balls = processor.ball_positions()
         mask = (self.root / "blackpants-B_Mask.gbs").read_text()
         for text, layer, old, new in [
-            (self.back, processor.PASTE, "C,0.320000", "C,0.270000"),
-            (mask, processor.MASK, "C,0.350000", "C,0.370000"),
+            (self.back, processor.PASTE, "C,0.270000", "C,0.320000"),
+            (mask, processor.MASK, "C,0.240000", "C,0.350000"),
             (
                 mask,
                 processor.MASK,
-                "X55100505Y-54000000D03*",
-                "X55100500Y-54000000D03*",
+                "X52979185Y-56850000D03*",
+                "X52979180Y-56850000D03*",
             ),
-            (mask, processor.MASK, "X55100505Y-54000000D03*\n", ""),
+            (mask, processor.MASK, "X52979185Y-56850000D03*\n", ""),
         ]:
             self.assertTrue(old in text, old)
             with self.assertRaisesRegex(ValueError, "U201"):
@@ -342,6 +402,18 @@ class Exports(unittest.TestCase):
 
     def test_new_command(self):
         self.reject(self.back.replace("M02*", "G03*\nM02*"), "instruction")
+
+    def test_socket_orientation(self):
+        board = (self.root / "blackpants-B_Cu.gbl").read_text()
+        for layer, data, old, new in [
+            (processor.COPPER, board, "J301,73,CKE0_73", "J301,74,CKE0_73"),
+            (processor.COPPER, board, "X44157107Y-31550000D03*", "X44157107Y-39750000D03*"),
+            (processor.PASTE, self.back, "4.700000X6.800000", "4.400000X6.500000"),
+        ]:
+            with self.subTest(old=old):
+                self.assertIn(old, data)
+                with self.assertRaisesRegex(ValueError, "J301"):
+                    processor.inspect_socket(data.replace(old, new), layer)
 
     def test_missing_socket_pin(self):
         src, n = re.subn(

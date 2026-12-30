@@ -4,12 +4,7 @@
 	(generator_version "10.0")
 	(uuid "f3d86fab-5744-45a3-a365-b0c0c36d0bf2")
 	(paper "A4")
-	(title_block
-		(title "Blackpants / Keyboard matrix")
-		(date "2026-12-23")
-		(rev "D3-02")
-		(company "Rootkit Labs")
-	)
+	(title_block (title "Blackpants / Keyboard matrix") (date "2026-12-29") (rev "D3-03") (company "Rootkit Labs"))
 	(lib_symbols
 		(symbol "Switch:SW_Push"
 			(pin_numbers
@@ -7451,6 +7446,28 @@
 				)
 			)
 		)
+		(property "MPN" "KSC741JLFS"
+			(at 205.74 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 205.74 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9e0b56b9-8245-4928-bdf0-88050f3df9c1")
 		)
@@ -7465,25 +7482,7 @@
 				)
 			)
 		)
-	
-		(property "MPN" "KSC741JLFS"
-			(at 205.74 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "C&K"
-			(at 205.74 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "keyboard:keyboard")
 		(at 88.9 39.37 0)
@@ -7550,7 +7549,17 @@
 				)
 			)
 		)
-		
+		(property "LCSC" ""
+			(at 88.9 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "140"
 			(uuid "aef577c6-78dd-488b-94b3-5aa104acdfdb")
 		)
@@ -7985,16 +7994,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" ""
-			(at 88.9 39.37 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 144.78 147.32 270)
@@ -8072,6 +8072,28 @@
 				)
 			)
 		)
+		(property "MPN" "KSC741JLFS"
+			(at 144.78 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 144.78 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "45d6988c-c7ae-4736-a1a2-c980d6de0d4d")
 		)
@@ -8086,25 +8108,7 @@
 				)
 			)
 		)
-	
-		(property "MPN" "KSC741JLFS"
-			(at 144.78 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "C&K"
-			(at 144.78 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 83.82 147.32 270)
@@ -8181,6 +8185,28 @@
 				)
 			)
 		)
+		(property "MPN" "KSC741JLFS"
+			(at 83.82 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 83.82 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d13c7694-0cb0-44a8-93e7-c175b85b49ac")
 		)
@@ -8195,25 +8221,7 @@
 				)
 			)
 		)
-	
-		(property "MPN" "KSC741JLFS"
-			(at 83.82 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "C&K"
-			(at 83.82 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 114.3 147.32 270)
@@ -8291,6 +8299,28 @@
 				)
 			)
 		)
+		(property "MPN" "KSC741JLFS"
+			(at 114.3 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 114.3 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "de8dfab4-e45e-4ac2-a6a6-1a46584fcc0c")
 		)
@@ -8305,25 +8335,7 @@
 				)
 			)
 		)
-	
-		(property "MPN" "KSC741JLFS"
-			(at 114.3 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "C&K"
-			(at 114.3 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 160.02 147.32 270)
@@ -8401,6 +8413,28 @@
 				)
 			)
 		)
+		(property "MPN" "KSC741JLFS"
+			(at 160.02 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 160.02 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "46e724e7-08a2-44f3-8e0d-e71098182aa8")
 		)
@@ -8415,25 +8449,7 @@
 				)
 			)
 		)
-	
-		(property "MPN" "KSC741JLFS"
-			(at 160.02 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "C&K"
-			(at 160.02 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 99.06 147.32 270)
@@ -8511,6 +8527,28 @@
 				)
 			)
 		)
+		(property "MPN" "KSC741JLFS"
+			(at 99.06 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 99.06 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ace97688-fd81-4742-b037-f8a35f41e080")
 		)
@@ -8525,25 +8563,7 @@
 				)
 			)
 		)
-	
-		(property "MPN" "KSC741JLFS"
-			(at 99.06 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "C&K"
-			(at 99.06 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 129.54 147.32 270)
@@ -8621,6 +8641,28 @@
 				)
 			)
 		)
+		(property "MPN" "KSC741JLFS"
+			(at 129.54 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 129.54 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "682985ba-6d96-4145-9d08-053757730c55")
 		)
@@ -8635,25 +8677,7 @@
 				)
 			)
 		)
-	
-		(property "MPN" "KSC741JLFS"
-			(at 129.54 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "C&K"
-			(at 129.54 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 190.5 147.32 270)
@@ -8731,6 +8755,28 @@
 				)
 			)
 		)
+		(property "MPN" "KSC741JLFS"
+			(at 190.5 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 190.5 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ecdaa21c-c590-407f-8d75-5b5b91c1728e")
 		)
@@ -8745,25 +8791,7 @@
 				)
 			)
 		)
-	
-		(property "MPN" "KSC741JLFS"
-			(at 190.5 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "C&K"
-			(at 190.5 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 175.26 147.32 270)
@@ -8841,6 +8869,28 @@
 				)
 			)
 		)
+		(property "MPN" "KSC741JLFS"
+			(at 175.26 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 175.26 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6fae4a83-d29e-4e4a-b769-685014f864d3")
 		)
@@ -8855,23 +8905,5 @@
 				)
 			)
 		)
-	
-		(property "MPN" "KSC741JLFS"
-			(at 175.26 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "C&K"
-			(at 175.26 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 )

@@ -1,4 +1,4 @@
-"""Generate the D3-02 population and assembly notes from KiCad schematic XML."""
+"""Generate the D3-03 population and assembly notes from KiCad schematic XML."""
 
 import argparse
 import csv

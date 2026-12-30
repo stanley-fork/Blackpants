@@ -4,13 +4,7 @@
 	(generator_version "10.0")
 	(uuid "789a5031-61e5-5c1b-9614-158fc83e9fe9")
 	(paper "A4")
-	(title_block
-		(title "Blackpants / MicroSD boot socket")
-		(rev "D3-02")
-	
-		(company "Rootkit Labs")
-		(date "2026-12-23")
-	)
+	(title_block (title "Blackpants / MicroSD boot socket") (date "2026-12-29") (rev "D3-03") (company "Rootkit Labs"))
 	(lib_symbols
 		(symbol "A523Power:VCC_3V3"
 			(power global)
@@ -80,9 +74,7 @@
 			(symbol "VCC_3V3_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27)
-						(xy 0 2.54)
-						(xy 1.27 1.27)
+						(xy -1.27 1.27) (xy 0 2.54) (xy 1.27 1.27)
 					)
 					(stroke
 						(width 0)
@@ -94,8 +86,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -214,17 +205,8 @@
 			(symbol "Micro_SD_Card_Det_Hirose_DM3AT_0_1"
 				(polyline
 					(pts
-						(xy -8.89 -8.89)
-						(xy -8.89 11.43)
-						(xy -1.27 11.43)
-						(xy 2.54 15.24)
-						(xy 3.81 15.24)
-						(xy 3.81 13.97)
-						(xy 6.35 13.97)
-						(xy 7.62 15.24)
-						(xy 20.32 15.24)
-						(xy 20.32 -8.89)
-						(xy -8.89 -8.89)
+						(xy -8.89 -8.89) (xy -8.89 11.43) (xy -1.27 11.43) (xy 2.54 15.24) (xy 3.81 15.24) (xy 3.81 13.97)
+						(xy 6.35 13.97) (xy 7.62 15.24) (xy 20.32 15.24) (xy 20.32 -8.89) (xy -8.89 -8.89)
 					)
 					(stroke
 						(width 0.254)
@@ -324,12 +306,7 @@
 				)
 				(polyline
 					(pts
-						(xy 16.51 15.24)
-						(xy 16.51 16.51)
-						(xy -19.05 16.51)
-						(xy -19.05 -16.51)
-						(xy 16.51 -16.51)
-						(xy 16.51 -8.89)
+						(xy 16.51 15.24) (xy 16.51 16.51) (xy -19.05 16.51) (xy -19.05 -16.51) (xy 16.51 -16.51) (xy 16.51 -8.89)
 					)
 					(stroke
 						(width 0.254)
@@ -635,8 +612,7 @@
 			(symbol "C_Small_0_1"
 				(polyline
 					(pts
-						(xy -1.524 0.508)
-						(xy 1.524 0.508)
+						(xy -1.524 0.508) (xy 1.524 0.508)
 					)
 					(stroke
 						(width 0.3048)
@@ -648,8 +624,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 -0.508)
-						(xy 1.524 -0.508)
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
 						(width 0.3048)
@@ -683,6 +658,172 @@
 					(at 0 -2.54 90)
 					(length 2.032)
 					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_TVS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional transient-voltage-suppression diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -923,12 +1064,7 @@
 			(symbol "GND_0_1"
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -1.27)
-						(xy 1.27 -1.27)
-						(xy 0 -2.54)
-						(xy -1.27 -1.27)
-						(xy 0 -1.27)
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
 					)
 					(stroke
 						(width 0)
@@ -961,180 +1097,50 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_TVS"
-			(pin_numbers
-				(hide yes)
+	)
+	(text "Route CLK, CMD and DAT0–3 at 50 Ω single-ended.\nPlace R203 at the source. Keep each ESD path short\nand return it to the ground plane beside the socket."
+		(exclude_from_sim no)
+		(at 35.56 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_TVS"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Bidirectional transient-voltage-suppression diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode TVS thyrector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_TVS_0_1"
-				(polyline
-					(pts
-						(xy -2.54 1.27)
-						(xy -2.54 -1.27)
-						(xy 2.54 1.27)
-						(xy 2.54 -1.27)
-						(xy -2.54 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 1.27)
-						(xy 0 1.27)
-						(xy 0 -1.27)
-						(xy -0.508 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0)
-						(xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_TVS_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
+			(justify left bottom)
 		)
+		(uuid "1d7fc232-084a-4fa0-b141-ef9bfb8a60fb")
+	)
+	(text "The card shares CLDO3 with the processor I/O.\nThe 500 mA limit applies to the entire rail.\nUse 3.3 V signaling. No 1.8 V rail switch is fitted."
+		(exclude_from_sim no)
+		(at 35.56 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7c6a5ec2-f3a5-448b-ae86-911a231acc0d")
+	)
+	(text "D101–D109 follow the socket pin numbers. Pin 6 is ground. The TVS diodes are bidirectional."
+		(exclude_from_sim no)
+		(at 35.56 171.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "94566174-6cbb-464c-8d0c-34bb4784eb2f")
+	)
+	(text "Card interface   /   3.3 V"
+		(exclude_from_sim no)
+		(at 35.56 43.18 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "c044c8f9-1b99-421e-85d0-bbdb28fa3c82")
 	)
 	(junction
 		(at 218.44 53.34)
@@ -1148,10 +1154,72 @@
 		(color 0 0 0 0)
 		(uuid "5f43d7b9-d253-4773-b89d-cb3a8617a5c4")
 	)
+	(bus_entry
+		(at 130.81 68.58)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1de557a7-4445-4c34-90d1-9373fc4af0de")
+	)
+	(bus_entry
+		(at 130.81 55.88)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "230aac25-8e91-4dc8-b24a-5f930d4719cd")
+	)
+	(bus_entry
+		(at 130.81 53.34)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "357356b0-789d-4ea0-bcdf-430aeb77d466")
+	)
+	(bus_entry
+		(at 130.81 66.04)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5a24229-42d6-45ee-94ee-a7b38a1be4cb")
+	)
+	(bus_entry
+		(at 130.81 60.96)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c008deeb-a8b0-4e82-90d4-3391f42103b0")
+	)
+	(bus_entry
+		(at 130.81 73.66)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2e8b31f-8dcc-4c14-bcce-ccdb62f66dfa")
+	)
+	(bus_entry
+		(at 130.81 50.8)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed3a8e8b-3334-4f59-89ae-e57a1136e192")
+	)
 	(wire
 		(pts
-			(xy 76.2 127)
-			(xy 76.2 129.54)
+			(xy 76.2 127) (xy 76.2 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1161,8 +1229,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 121.92)
-			(xy 114.3 119.38)
+			(xy 114.3 121.92) (xy 114.3 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1172,8 +1239,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 63.5)
-			(xy 167.64 63.5)
+			(xy 133.35 63.5) (xy 167.64 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1183,8 +1249,47 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 58.42)
-			(xy 167.64 58.42)
+			(xy 67.31 154.94) (xy 67.31 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08fd4788-ee20-44cf-a7f9-7e642112bea0")
+	)
+	(wire
+		(pts
+			(xy 242.57 143.51) (xy 242.57 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f91d6f4-d341-4ac5-b268-77edee4cf41e")
+	)
+	(wire
+		(pts
+			(xy 184.15 154.94) (xy 184.15 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15ed7702-f58a-40b8-b543-729775f09890")
+	)
+	(wire
+		(pts
+			(xy 96.52 143.51) (xy 96.52 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "171d2edf-5194-4778-b67b-8f8843061413")
+	)
+	(wire
+		(pts
+			(xy 133.35 58.42) (xy 167.64 58.42)
 		)
 		(stroke
 			(width 0)
@@ -1194,8 +1299,17 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 129.54)
-			(xy 160.02 129.54)
+			(xy 38.1 154.94) (xy 38.1 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "193b02d7-6b8e-44e2-a56f-10864aadbd24")
+	)
+	(wire
+		(pts
+			(xy 152.4 129.54) (xy 160.02 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1205,8 +1319,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 129.54)
-			(xy 236.22 129.54)
+			(xy 228.6 129.54) (xy 236.22 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1216,8 +1329,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 129.54)
-			(xy 198.12 129.54)
+			(xy 190.5 129.54) (xy 198.12 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1227,8 +1339,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 121.92)
-			(xy 38.1 119.38)
+			(xy 38.1 121.92) (xy 38.1 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1238,8 +1349,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 127)
-			(xy 38.1 129.54)
+			(xy 38.1 127) (xy 38.1 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1249,8 +1359,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 68.58)
-			(xy 167.64 68.58)
+			(xy 133.35 68.58) (xy 167.64 68.58)
 		)
 		(stroke
 			(width 0)
@@ -1260,8 +1369,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 121.92)
-			(xy 76.2 119.38)
+			(xy 76.2 121.92) (xy 76.2 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1271,8 +1379,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 60.96)
-			(xy 147.32 60.96)
+			(xy 167.64 60.96) (xy 147.32 60.96)
 		)
 		(stroke
 			(width 0)
@@ -1282,8 +1389,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 71.12)
-			(xy 167.64 71.12)
+			(xy 133.35 71.12) (xy 167.64 71.12)
 		)
 		(stroke
 			(width 0)
@@ -1293,8 +1399,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 53.34)
-			(xy 233.68 53.34)
+			(xy 218.44 53.34) (xy 233.68 53.34)
 		)
 		(stroke
 			(width 0)
@@ -1304,8 +1409,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 129.54)
-			(xy 83.82 129.54)
+			(xy 76.2 129.54) (xy 83.82 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1315,8 +1419,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 127)
-			(xy 152.4 129.54)
+			(xy 152.4 127) (xy 152.4 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1326,8 +1429,17 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 129.54)
-			(xy 45.72 129.54)
+			(xy 96.52 154.94) (xy 96.52 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c8158f8-22f3-4cdc-9330-a4df58da265d")
+	)
+	(wire
+		(pts
+			(xy 38.1 129.54) (xy 45.72 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1335,10 +1447,19 @@
 		)
 		(uuid "67c1ae0b-8869-5a38-a9ad-d48ad3468877")
 	)
+	(bus
+		(pts
+			(xy 127 48.26) (xy 130.81 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6840b4f1-a639-400c-a9b1-ed6959245f31")
+	)
 	(wire
 		(pts
-			(xy 133.35 55.88)
-			(xy 167.64 55.88)
+			(xy 133.35 55.88) (xy 167.64 55.88)
 		)
 		(stroke
 			(width 0)
@@ -1348,8 +1469,27 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 50.8)
-			(xy 218.44 53.34)
+			(xy 213.36 143.51) (xy 213.36 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "700f2e12-693b-42df-ac3b-79dc962257e3")
+	)
+	(wire
+		(pts
+			(xy 125.73 154.94) (xy 125.73 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "793cee93-71bc-475f-b804-87a8051f6db4")
+	)
+	(wire
+		(pts
+			(xy 218.44 50.8) (xy 218.44 53.34)
 		)
 		(stroke
 			(width 0)
@@ -1359,8 +1499,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 127)
-			(xy 228.6 129.54)
+			(xy 228.6 127) (xy 228.6 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1370,8 +1509,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 43.18)
-			(xy 233.68 43.18)
+			(xy 218.44 43.18) (xy 233.68 43.18)
 		)
 		(stroke
 			(width 0)
@@ -1381,8 +1519,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 53.34)
-			(xy 167.64 53.34)
+			(xy 133.35 53.34) (xy 167.64 53.34)
 		)
 		(stroke
 			(width 0)
@@ -1392,8 +1529,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 121.92)
-			(xy 228.6 119.38)
+			(xy 228.6 121.92) (xy 228.6 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1403,19 +1539,42 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 76.2)
-			(xy 167.64 76.2)
+			(xy 242.57 154.94) (xy 242.57 158.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
+		(uuid "90f3b4e3-6eee-4da7-b5fb-2f34492d7fc9")
+	)
+	(wire
+		(pts
+			(xy 125.73 143.51) (xy 125.73 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "919d928f-0e49-4411-8a95-2b4e456420b5")
+	)
+	(wire
+		(pts (xy 133.35 76.2) (xy 144.78 76.2))
+		(stroke (width 0) (type default))
 		(uuid "95cb2a2f-c007-4d00-b71b-76605944ea2c")
 	)
 	(wire
 		(pts
-			(xy 190.5 127)
-			(xy 190.5 129.54)
+			(xy 184.15 143.51) (xy 184.15 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98480e8e-751f-4a78-908e-c4dbc438dc18")
+	)
+	(wire
+		(pts
+			(xy 190.5 127) (xy 190.5 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1425,8 +1584,27 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 66.04)
-			(xy 162.56 66.04)
+			(xy 67.31 143.51) (xy 67.31 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba50431b-b352-4136-86ba-3e2f93330b93")
+	)
+	(wire
+		(pts
+			(xy 154.94 154.94) (xy 154.94 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cadb9e0e-21c1-49b5-af4c-dc5e2d08cadf")
+	)
+	(wire
+		(pts
+			(xy 167.64 66.04) (xy 162.56 66.04)
 		)
 		(stroke
 			(width 0)
@@ -1436,8 +1614,27 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 121.92)
-			(xy 152.4 119.38)
+			(xy 154.94 143.51) (xy 154.94 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf73d714-ff06-4d11-8017-2d99bf31d417")
+	)
+	(bus
+		(pts
+			(xy 130.81 48.26) (xy 130.81 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6a123d3-611d-4147-b30b-9153ef71ee81")
+	)
+	(wire
+		(pts
+			(xy 152.4 121.92) (xy 152.4 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1447,8 +1644,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 50.8)
-			(xy 233.68 53.34)
+			(xy 233.68 50.8) (xy 233.68 53.34)
 		)
 		(stroke
 			(width 0)
@@ -1458,8 +1654,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 73.66)
-			(xy 162.56 73.66)
+			(xy 167.64 73.66) (xy 162.56 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1469,8 +1664,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 129.54)
-			(xy 121.92 129.54)
+			(xy 114.3 129.54) (xy 121.92 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1480,8 +1674,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 127)
-			(xy 114.3 129.54)
+			(xy 114.3 127) (xy 114.3 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1491,8 +1684,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 76.2)
-			(xy 215.9 76.2)
+			(xy 210.82 76.2) (xy 215.9 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1502,8 +1694,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 45.72)
-			(xy 218.44 43.18)
+			(xy 218.44 45.72) (xy 218.44 43.18)
 		)
 		(stroke
 			(width 0)
@@ -1513,8 +1704,17 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 45.72)
-			(xy 233.68 43.18)
+			(xy 38.1 143.51) (xy 38.1 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6e61fa7-f096-4f43-ad36-c6e69f6064b3")
+	)
+	(wire
+		(pts
+			(xy 233.68 45.72) (xy 233.68 43.18)
 		)
 		(stroke
 			(width 0)
@@ -1524,126 +1724,23 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 121.92)
-			(xy 190.5 119.38)
+			(xy 213.36 154.94) (xy 213.36 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdee9b57-55bf-47f4-a6dd-b6ff49929265")
+	)
+	(wire
+		(pts
+			(xy 190.5 121.92) (xy 190.5 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "fec0aafb-a0bb-5ab2-bad3-765b204a0cea")
-	)
-	(wire
-		(pts
-			(xy 38.1 143.51)
-			(xy 38.1 147.32)
-		)
-		(uuid "f6e61fa7-f096-4f43-ad36-c6e69f6064b3")
-	)
-	(wire
-		(pts
-			(xy 38.1 154.94)
-			(xy 38.1 158.75)
-		)
-		(uuid "193b02d7-6b8e-44e2-a56f-10864aadbd24")
-	)
-	(wire
-		(pts
-			(xy 67.31 143.51)
-			(xy 67.31 147.32)
-		)
-		(uuid "ba50431b-b352-4136-86ba-3e2f93330b93")
-	)
-	(wire
-		(pts
-			(xy 67.31 154.94)
-			(xy 67.31 158.75)
-		)
-		(uuid "08fd4788-ee20-44cf-a7f9-7e642112bea0")
-	)
-	(wire
-		(pts
-			(xy 96.52 143.51)
-			(xy 96.52 147.32)
-		)
-		(uuid "171d2edf-5194-4778-b67b-8f8843061413")
-	)
-	(wire
-		(pts
-			(xy 96.52 154.94)
-			(xy 96.52 158.75)
-		)
-		(uuid "5c8158f8-22f3-4cdc-9330-a4df58da265d")
-	)
-	(wire
-		(pts
-			(xy 125.73 143.51)
-			(xy 125.73 147.32)
-		)
-		(uuid "919d928f-0e49-4411-8a95-2b4e456420b5")
-	)
-	(wire
-		(pts
-			(xy 125.73 154.94)
-			(xy 125.73 158.75)
-		)
-		(uuid "793cee93-71bc-475f-b804-87a8051f6db4")
-	)
-	(wire
-		(pts
-			(xy 154.94 143.51)
-			(xy 154.94 147.32)
-		)
-		(uuid "cf73d714-ff06-4d11-8017-2d99bf31d417")
-	)
-	(wire
-		(pts
-			(xy 154.94 154.94)
-			(xy 154.94 158.75)
-		)
-		(uuid "cadb9e0e-21c1-49b5-af4c-dc5e2d08cadf")
-	)
-	(wire
-		(pts
-			(xy 184.15 143.51)
-			(xy 184.15 147.32)
-		)
-		(uuid "98480e8e-751f-4a78-908e-c4dbc438dc18")
-	)
-	(wire
-		(pts
-			(xy 184.15 154.94)
-			(xy 184.15 158.75)
-		)
-		(uuid "15ed7702-f58a-40b8-b543-729775f09890")
-	)
-	(wire
-		(pts
-			(xy 213.36 143.51)
-			(xy 213.36 147.32)
-		)
-		(uuid "700f2e12-693b-42df-ac3b-79dc962257e3")
-	)
-	(wire
-		(pts
-			(xy 213.36 154.94)
-			(xy 213.36 158.75)
-		)
-		(uuid "fdee9b57-55bf-47f4-a6dd-b6ff49929265")
-	)
-	(wire
-		(pts
-			(xy 242.57 143.51)
-			(xy 242.57 147.32)
-		)
-		(uuid "0f91d6f4-d341-4ac5-b268-77edee4cf41e")
-	)
-	(wire
-		(pts
-			(xy 242.57 154.94)
-			(xy 242.57 158.75)
-		)
-		(uuid "90f3b4e3-6eee-4da7-b5fb-2f34492d7fc9")
 	)
 	(label "SD0.CMD"
 		(at 45.72 129.54 0)
@@ -1675,15 +1772,23 @@
 		)
 		(uuid "0db9e6b1-60a4-41f5-9544-f4333fa7d7c1")
 	)
-	(label "SD0.DET"
+	(label "CARD_DET"
 		(at 236.22 129.54 0)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left bottom)
+		)
+		(uuid "1d73285f-ee46-428a-8d8f-cf99c6818c69")
+	)
+	(label "SD0.CLK"
+		(at 154.94 143.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "1d73285f-ee46-428a-8d8f-cf99c6818c69")
+		(uuid "343b5573-0424-447d-a215-3d55174ec401")
 	)
 	(label "SD0.D3"
 		(at 142.24 55.88 180)
@@ -1705,6 +1810,16 @@
 		)
 		(uuid "5c616b8d-9c84-47af-8b37-36cefb402496")
 	)
+	(label "SD0.CMD"
+		(at 96.52 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5f97967d-79dc-4427-9c1a-3bbe457c582d")
+	)
 	(label "SD0.D1"
 		(at 121.92 129.54 0)
 		(effects
@@ -1714,6 +1829,26 @@
 			(justify left bottom)
 		)
 		(uuid "795ee74b-e38d-4137-8fab-fd480ec25788")
+	)
+	(label "SD0.D1"
+		(at 213.36 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8c5dac69-486c-4c5f-9a2c-80b55421eb93")
+	)
+	(label "SD0.D0"
+		(at 184.15 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9afeb705-22e8-4ea1-98fe-457c7f57c22e")
 	)
 	(label "SD0.D2"
 		(at 142.24 53.34 180)
@@ -1725,6 +1860,26 @@
 		)
 		(uuid "9cb74adf-fcb3-4343-bf89-c6dc1df3dfa7")
 	)
+	(label "SD0.D3"
+		(at 67.31 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bfd7a9d1-f31f-4f04-b09d-43bfb6e1a235")
+	)
+	(label "SD0.D2"
+		(at 38.1 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3f57c22-0f75-4ece-b5d7-0d1a8bbeef10")
+	)
 	(label "SD0.D2"
 		(at 160.02 129.54 0)
 		(effects
@@ -1734,6 +1889,14 @@
 			(justify left bottom)
 		)
 		(uuid "dc76955d-5ce1-42aa-a73f-7237c692673c")
+	)
+	(label "CARD_DET"
+		(at 242.57 143.51 0)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left bottom)
+		)
+		(uuid "e196aed9-6e59-4afa-9746-cff6cb8845bb")
 	)
 	(label "SD0.D1"
 		(at 142.24 71.12 180)
@@ -1775,76 +1938,6 @@
 		)
 		(uuid "f38556cc-8a0a-45bf-a732-72ffb2a921ff")
 	)
-	(label "SD0.D2"
-		(at 38.1 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c3f57c22-0f75-4ece-b5d7-0d1a8bbeef10")
-	)
-	(label "SD0.D3"
-		(at 67.31 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bfd7a9d1-f31f-4f04-b09d-43bfb6e1a235")
-	)
-	(label "SD0.CMD"
-		(at 96.52 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5f97967d-79dc-4427-9c1a-3bbe457c582d")
-	)
-	(label "SD0.CLK"
-		(at 154.94 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "343b5573-0424-447d-a215-3d55174ec401")
-	)
-	(label "SD0.D0"
-		(at 184.15 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9afeb705-22e8-4ea1-98fe-457c7f57c22e")
-	)
-	(label "SD0.D1"
-		(at 213.36 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8c5dac69-486c-4c5f-9a2c-80b55421eb93")
-	)
-	(label "SD0.DET"
-		(at 242.57 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e196aed9-6e59-4afa-9746-cff6cb8845bb")
-	)
 	(hierarchical_label "SD0{SD}"
 		(shape bidirectional)
 		(at 127 48.26 180)
@@ -1856,34 +1949,92 @@
 		)
 		(uuid "3bffe01b-196f-495b-950b-c236aee5efc0")
 	)
-	
-  
-  (text "Route CLK, CMD and DAT0–3 at 50 Ω single-ended.\nPlace R203 at the source. Keep each ESD path short\nand return it to the ground plane beside the socket."
-    (at 35.56 53.34 0)
-    (effects (font (size 1.27 1.27)) (justify left bottom))
-    (uuid "1d7fc232-084a-4fa0-b141-ef9bfb8a60fb")
-  )
-  (text "The card shares CLDO3 with the processor I/O.\nThe 500 mA limit applies to the entire rail.\nUse 3.3 V signaling. No 1.8 V rail switch is fitted."
-    (at 35.56 71.12 0)
-    (effects (font (size 1.27 1.27)) (justify left bottom))
-    (uuid "7c6a5ec2-f3a5-448b-ae86-911a231acc0d")
-  )
-  (text "D101–D109 follow the socket pin numbers. Pin 6 is ground. The TVS diodes are bidirectional."
-    (at 35.56 171.45 0)
-    (effects (font (size 1.27 1.27)) (justify left bottom))
-    (uuid "94566174-6cbb-464c-8d0c-34bb4784eb2f")
-  )
-  (text "Card interface   /   3.3 V"
-    (at 35.56 43.18 0)
-    (effects (font (size 1.6 1.6)) (justify left bottom))
-    (uuid "c044c8f9-1b99-421e-85d0-bbdb28fa3c82")
-  )(symbol
-		(lib_id "Device:R_Small")
-		(at 38.1 124.46 0)
+	(symbol
+		(lib_id "power:GND")
+		(at 67.31 158.75 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "094d62a6-a5e2-4a7b-8aaf-a33c76775be9")
+		(property "Reference" "#PWR09112"
+			(at 67.31 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 67.31 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 67.31 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 67.31 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e3cc4c70-a660-4e2a-8111-0ac8fd2c49ec")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
+					(reference "#PWR09112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 38.1 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "199ea8c5-4f6f-5b73-9acf-20ebbf79c203")
 		(property "Reference" "R103"
@@ -1947,6 +2098,8 @@
 		(property "LCSC" "C25744"
 			(at 38.1 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1956,6 +2109,8 @@
 		(property "MPN" "0402WGF1002TCE"
 			(at 38.1 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1965,6 +2120,8 @@
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 38.1 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1974,14 +2131,14 @@
 		(property "Tolerance" "1%"
 			(at 38.1 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "74360aa8-6799-4a23-94b8-ed2e99ffde0d")
 		)
@@ -2001,9 +2158,11 @@
 		(lib_id "A523Power:VCC_3V3")
 		(at 218.44 43.18 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "1fb009c6-068b-5e99-b02d-fe9132bf71ec")
 		(property "Reference" "#PWR0643905516"
@@ -2057,8 +2216,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "9c3afc51-e9a5-4a47-bb41-2cc75a6146cc")
 		)
@@ -2072,12 +2229,203 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 233.68 48.26 0)
+		(lib_id "A523Power:VCC_3V3")
+		(at 125.73 143.51 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3148e2fa-7182-4ae3-8730-c56cda1e29ff")
+		(property "Reference" "#PWR0930115"
+			(at 125.73 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC_3V3"
+			(at 125.73 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 125.73 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe9de4ba-4617-4d27-9f17-c63d80d16ea8")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
+					(reference "#PWR0930115")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 96.52 151.13 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3781b5c2-bbe3-4bca-b483-7fadfa29e4f3")
+		(property "Reference" "D103"
+			(at 107.95 149.86 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04DPLR"
+			(at 107.95 152.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm"
+			(at 96.52 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 96.52 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 96.52 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1972949"
+			(at 96.52 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 96.52 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 96.52 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1fa85d72-742d-4dc7-9fad-2f233fac769e")
+		)
+		(pin "2"
+			(uuid "4c1c2905-df7e-489a-aa85-99ea18492318")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
+					(reference "D103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 233.68 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "43a077a0-021e-5179-b8d3-d86dbb631422")
 		(property "Reference" "C103"
@@ -2165,6 +2513,8 @@
 		(property "LCSC" "C2762594"
 			(at 233.68 48.26 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2174,6 +2524,8 @@
 		(property "MPN" "CL10A226MO7JZNC"
 			(at 233.68 48.26 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2183,14 +2535,14 @@
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 233.68 48.26 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "99bdc81d-1ddc-4c19-9fe3-1935a22de95c")
 		)
@@ -2207,12 +2559,126 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 190.5 124.46 0)
+		(lib_id "Device:D_TVS")
+		(at 184.15 151.13 270)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4c728c26-8551-4389-9a2c-e260ddac4536")
+		(property "Reference" "D107"
+			(at 195.58 149.86 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04DPLR"
+			(at 195.58 152.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm"
+			(at 184.15 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 184.15 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 184.15 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1972949"
+			(at 184.15 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 184.15 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 184.15 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb3c62d2-bd81-4639-8a6d-162317a8a9b8")
+		)
+		(pin "2"
+			(uuid "42ee4750-066d-41bc-b230-6a02c499da49")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
+					(reference "D107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 190.5 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "50e63d28-dd95-520d-8e60-624d1833888d")
 		(property "Reference" "R107"
@@ -2276,6 +2742,8 @@
 		(property "LCSC" "C25741"
 			(at 190.5 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2285,6 +2753,8 @@
 		(property "MPN" "0402WGF1003TCE"
 			(at 190.5 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2294,6 +2764,8 @@
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 190.5 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2303,14 +2775,14 @@
 		(property "Tolerance" "1%"
 			(at 190.5 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "6d9b9870-04c6-4387-ae4f-9ea17223e78c")
 		)
@@ -2330,29 +2802,27 @@
 		(lib_id "Connector:Micro_SD_Card_Det_Hirose_DM3AT")
 		(at 190.5 63.5 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a21e33a-337c-5a62-aa25-923b87457ebe")
 		(property "Reference" "J105"
-			(at 190.5 47.625 0)
+			(at 190.5 41.275 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 			)
 		)
 		(property "Value" "microSD / boot"
-			(at 190.5 50.165 0)
+			(at 190.5 43.815 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 			)
 		)
 		(property "Footprint" "Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5"
@@ -2361,20 +2831,16 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 			)
 		)
-		(property "Datasheet" "https://www.hirose.com/product/en/download_file/key_name/DM3/category/Catalog/doc_file_id/49662/?file_category_id=4&item_id=195&is_series=1"
+		(property "Datasheet" "https://www.hirose.com/en/product/p/CL0609-0031-0-21"
 			(at 190.5 50.165 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 			)
 		)
 		(property "Description" "Micro SD Card Socket with card detection pins"
@@ -2383,77 +2849,243 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 			)
 		)
-		(property "LCSC" "C114218"
+		(property "LCSC" "C49260564"
 			(at 190.5 63.5 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
-		(property "MPN" "DM3AT-SF-PEJM5"
+		(property "MPN" "DM3AT-SF-PEJM5(21)"
 			(at 190.5 63.5 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Manufacturer" "Hirose"
 			(at 190.5 63.5 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Assembly" "Verify the (21) lot against the DM3AT lands, entry height and switch before assembly. Pins 9 and 10 must close with card inserted."
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27)) hide
+			)
+		)
+		(pin "1" (uuid "fa10da2e-303a-465f-99bc-7d1f124d8b17"))
+		(pin "2" (uuid "162398ab-5fe8-40be-bffb-d62256007ec9"))
+		(pin "3" (uuid "8d0023ae-9f39-46d9-b121-892a5fcfc76b"))
+		(pin "4" (uuid "38164253-47de-4988-bcbd-5d288cdf2d1c"))
+		(pin "5" (uuid "6e07069d-e72f-4623-b480-478e7c46e60a"))
+		(pin "6" (uuid "a5bff0ff-bd0c-4da5-8d28-558df228fe6e"))
+		(pin "7" (uuid "7f47d4a0-5a41-4fbe-b7a2-7685d7a63605"))
+		(pin "8" (uuid "3b8496ed-267c-444a-9d13-7abef2c3b308"))
+		(pin "9" (uuid "5cd40372-b706-42f1-b7ab-d2ca2eb12223"))
+		(pin "10" (uuid "ae4c67ee-74f1-45d3-94aa-b587f68ff4cd"))
+		(pin "SH" (uuid "390d63e8-0bab-48cd-af6a-bf049502d6e0"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1" (reference "J105") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 242.57 151.13 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5b5ac3a4-8399-418e-9830-ae8d5559aa7d")
+		(property "Reference" "D109"
+			(at 254 149.86 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
+		(property "Value" "TPD1E01B04DPLR"
+			(at 254 152.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm"
+			(at 242.57 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 242.57 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 242.57 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1972949"
+			(at 242.57 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 242.57 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 242.57 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "fa10da2e-303a-465f-99bc-7d1f124d8b17")
+			(uuid "c8d71e30-3857-44f7-bb8c-e8a699ce1de2")
 		)
 		(pin "2"
-			(uuid "162398ab-5fe8-40be-bffb-d62256007ec9")
-		)
-		(pin "3"
-			(uuid "8d0023ae-9f39-46d9-b121-892a5fcfc76b")
-		)
-		(pin "4"
-			(uuid "38164253-47de-4988-bcbd-5d288cdf2d1c")
-		)
-		(pin "5"
-			(uuid "6e07069d-e72f-4623-b480-478e7c46e60a")
-		)
-		(pin "6"
-			(uuid "a5bff0ff-bd0c-4da5-8d28-558df228fe6e")
-		)
-		(pin "7"
-			(uuid "7f47d4a0-5a41-4fbe-b7a2-7685d7a63605")
-		)
-		(pin "8"
-			(uuid "3b8496ed-267c-444a-9d13-7abef2c3b308")
-		)
-		(pin "9"
-			(uuid "5cd40372-b706-42f1-b7ab-d2ca2eb12223")
-		)
-		(pin "10"
-			(uuid "ae4c67ee-74f1-45d3-94aa-b587f68ff4cd")
-		)
-		(pin "SH"
-			(uuid "390d63e8-0bab-48cd-af6a-bf049502d6e0")
+			(uuid "38b7427f-7789-4344-8330-8e432de48c44")
 		)
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "J105")
+					(reference "D109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 184.15 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "65e1ceae-c84a-4f0f-b807-17c16e7932eb")
+		(property "Reference" "#PWR09128"
+			(at 184.15 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 184.15 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 184.15 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 184.15 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "890edfde-1077-47c5-b19e-1c4bd9375492")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
+					(reference "#PWR09128")
 					(unit 1)
 				)
 			)
@@ -2463,9 +3095,11 @@
 		(lib_id "A523Power:VCC_3V3")
 		(at 76.2 119.38 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "6704d7ba-05e4-5a1f-9803-a10a5ea4676f")
 		(property "Reference" "#PWR0520629615"
@@ -2519,8 +3153,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "6742dcc2-de37-4a1f-a124-03ea1da5f3e0")
 		)
@@ -2537,9 +3169,11 @@
 		(lib_id "A523Power:VCC_3V3")
 		(at 114.3 119.38 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c10c085-cff4-5853-bb3f-6b6945c4d199")
 		(property "Reference" "#PWR0978180505"
@@ -2593,8 +3227,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "32df0302-1317-4062-b0ae-4f2105c4c76e")
 		)
@@ -2609,11 +3241,13 @@
 	)
 	(symbol
 		(lib_id "A523Power:VCC_3V3")
-		(at 147.32 60.96 0)
+		(at 147.32 60.96 90)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c5b3fe3-a702-5ffb-a5f1-82dab945e880")
 		(property "Reference" "#PWR0892819072"
@@ -2622,19 +3256,15 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 			)
 		)
 		(property "Value" "VCC_3V3"
-			(at 147.32 57.15 0)
+			(at 139.7 60.198 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 			)
 		)
 		(property "Footprint" ""
@@ -2642,9 +3272,7 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Datasheet" ""
@@ -2652,9 +3280,7 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Description" ""
@@ -2662,22 +3288,13 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "cb624ab7-f7d5-4376-aecd-070e7fd8fb4e")
-		)
+		(pin "1" (uuid "cb624ab7-f7d5-4376-aecd-070e7fd8fb4e"))
 		(instances
 			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR0892819072")
-					(unit 1)
-				)
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1" (reference "#PWR0892819072") (unit 1))
 			)
 		)
 	)
@@ -2685,9 +3302,11 @@
 		(lib_id "A523Power:VCC_3V3")
 		(at 228.6 119.38 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "781c4cb9-c229-5ccd-b556-6752125c66a0")
 		(property "Reference" "#PWR0231378080"
@@ -2741,8 +3360,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "36097462-b0c3-49f1-b17a-e3974534e5f6")
 		)
@@ -2756,12 +3373,203 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 76.2 124.46 0)
+		(lib_id "Device:D_TVS")
+		(at 213.36 151.13 270)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d5513c4-9ca8-4a91-a82f-e356f831506f")
+		(property "Reference" "D108"
+			(at 224.79 149.86 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04DPLR"
+			(at 224.79 152.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm"
+			(at 213.36 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 213.36 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 213.36 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1972949"
+			(at 213.36 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 213.36 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 213.36 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1e259746-dd56-4f8c-9a26-7e8089f0a142")
+		)
+		(pin "2"
+			(uuid "43099b94-27ed-455e-91b0-d953f6777e5c")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
+					(reference "D108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8180c133-7b55-4eba-a21e-1a17ba2d9fdc")
+		(property "Reference" "#PWR09104"
+			(at 38.1 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3cd4c1eb-666b-4e8f-a1e9-a69e49c20c3c")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
+					(reference "#PWR09104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 76.2 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d1dce73-4d66-5300-b3cb-fa22929fdcab")
 		(property "Reference" "R104"
@@ -2825,6 +3633,8 @@
 		(property "LCSC" "C25741"
 			(at 76.2 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2834,6 +3644,8 @@
 		(property "MPN" "0402WGF1003TCE"
 			(at 76.2 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2843,6 +3655,8 @@
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 76.2 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2852,14 +3666,14 @@
 		(property "Tolerance" "1%"
 			(at 76.2 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "cdec59d1-648a-4a47-aec5-7bc9a7b76e1d")
 		)
@@ -2879,9 +3693,11 @@
 		(lib_id "power:GND")
 		(at 218.44 53.34 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "9112c124-dcd6-58d9-b6f1-092656b6c743")
 		(property "Reference" "#PWR0805177155"
@@ -2936,8 +3752,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "99857ea8-351f-4f5f-a038-35a608b742d1")
 		)
@@ -2952,11 +3766,13 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 162.56 66.04 0)
+		(at 162.56 66.04 270)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "963263d0-4f7f-5e85-9a14-e0987b81e899")
 		(property "Reference" "#PWR0884394137"
@@ -2965,9 +3781,7 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 			)
 		)
 		(property "Value" "GND"
@@ -2976,9 +3790,7 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 			)
 		)
 		(property "Footprint" ""
@@ -2986,9 +3798,7 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Datasheet" ""
@@ -2996,9 +3806,7 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Description" ""
@@ -3006,22 +3814,13 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "605a4b04-5e41-4bd8-8711-990a74e5e587")
-		)
+		(pin "1" (uuid "605a4b04-5e41-4bd8-8711-990a74e5e587"))
 		(instances
 			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR0884394137")
-					(unit 1)
-				)
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1" (reference "#PWR0884394137") (unit 1))
 			)
 		)
 	)
@@ -3029,9 +3828,11 @@
 		(lib_id "Device:R_Small")
 		(at 228.6 124.46 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "9bc4f471-2e21-560b-bdfa-322d9094ff24")
 		(property "Reference" "R108"
@@ -3095,6 +3896,8 @@
 		(property "LCSC" "C25741"
 			(at 228.6 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3104,6 +3907,8 @@
 		(property "MPN" "0402WGF1003TCE"
 			(at 228.6 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3113,6 +3918,8 @@
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 228.6 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3122,14 +3929,14 @@
 		(property "Tolerance" "1%"
 			(at 228.6 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "69472735-96d6-4b4e-984b-f1974d67ed91")
 		)
@@ -3146,12 +3953,315 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 154.94 151.13 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9f7e4e65-6923-4d2c-a56c-a40799633cc0")
+		(property "Reference" "D105"
+			(at 166.37 149.86 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04DPLR"
+			(at 166.37 152.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm"
+			(at 154.94 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 154.94 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 154.94 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1972949"
+			(at 154.94 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 154.94 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 154.94 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b05aeede-f1a9-4a6f-81f6-d693ef696e6c")
+		)
+		(pin "2"
+			(uuid "d30f5aea-9769-47ce-87dc-64a299cd9a45")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
+					(reference "D105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 242.57 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a51956c1-85a8-4947-a1ab-5cdc4ac62a6f")
+		(property "Reference" "#PWR09136"
+			(at 242.57 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 242.57 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 242.57 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 242.57 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 242.57 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d2540132-3f34-4ad9-8973-f0b3f46fd25f")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
+					(reference "#PWR09136")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 67.31 151.13 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ac448980-d138-4625-9078-0979c2760793")
+		(property "Reference" "D102"
+			(at 78.74 149.86 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04DPLR"
+			(at 78.74 152.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm"
+			(at 67.31 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 67.31 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 67.31 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1972949"
+			(at 67.31 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 67.31 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 67.31 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2e84832d-54a6-42f6-a461-c7ac0a5b05e6")
+		)
+		(pin "2"
+			(uuid "e68c8962-13fa-41f1-8f1b-f27d78455ad6")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
+					(reference "D102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "A523Power:VCC_3V3")
 		(at 152.4 119.38 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "b429ab98-12d2-5eaf-a08e-0b11689a537e")
 		(property "Reference" "#PWR0325060478"
@@ -3205,8 +4315,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "3206dcdc-a21c-4b45-9e14-5b01e4f4d1d5")
 		)
@@ -3220,12 +4328,434 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 154.94 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b5e4a711-f3da-4f44-9f53-81d7fdbbd241")
+		(property "Reference" "#PWR09124"
+			(at 154.94 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 154.94 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 154.94 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6db9df16-848b-4cbd-a4c4-60fdf030d32f")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
+					(reference "#PWR09124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 213.36 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bb326cdc-a6d7-48aa-a583-8c3fc40b405b")
+		(property "Reference" "#PWR09132"
+			(at 213.36 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 213.36 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 213.36 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 213.36 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e100172d-774b-44f9-9789-fcc8431b49ca")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
+					(reference "#PWR09132")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 96.52 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c4210007-3ee5-4a9f-8493-ea35a82e88e7")
+		(property "Reference" "#PWR09116"
+			(at 96.52 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 96.52 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 96.52 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef5bbf2b-5797-46ff-a86d-b15b6485f4f8")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
+					(reference "#PWR09116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 38.1 151.13 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c6b90779-dee3-4fad-982f-286a2e0bba48")
+		(property "Reference" "D101"
+			(at 49.53 149.86 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04DPLR"
+			(at 49.53 152.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm"
+			(at 38.1 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 38.1 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 38.1 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1972949"
+			(at 38.1 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 38.1 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 38.1 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7a0fe2bb-1118-4985-9c11-24066fe273e5")
+		)
+		(pin "2"
+			(uuid "ddd2e328-1b03-4754-86d4-e15083a092e1")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
+					(reference "D101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 125.73 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cac65e89-1a6e-4bf2-8f07-35ea9dc514d0")
+		(property "Reference" "#PWR09120"
+			(at 125.73 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 125.73 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 125.73 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0ad6df89-03f3-4286-9f14-837a83f00cf9")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
+					(reference "#PWR09120")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "A523Power:VCC_3V3")
 		(at 38.1 119.38 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7e261db-183e-5d2a-af91-326048afc93c")
 		(property "Reference" "#PWR0588425532"
@@ -3279,8 +4809,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "a9db6c9a-d5e0-4972-ab25-9197d99fdfb8")
 		)
@@ -3297,9 +4825,11 @@
 		(lib_id "Device:R_Small")
 		(at 152.4 124.46 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "db29216a-f710-5ada-b53a-67443892ad81")
 		(property "Reference" "R106"
@@ -3363,6 +4893,8 @@
 		(property "LCSC" "C25741"
 			(at 152.4 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3372,6 +4904,8 @@
 		(property "MPN" "0402WGF1003TCE"
 			(at 152.4 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3381,6 +4915,8 @@
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 152.4 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3390,14 +4926,14 @@
 		(property "Tolerance" "1%"
 			(at 152.4 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "1344d6d9-02df-409e-a3fe-b91de522abc1")
 		)
@@ -3414,12 +4950,126 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 125.73 151.13 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e20a85b8-ce00-4845-9d72-2585ca1eb450")
+		(property "Reference" "D104"
+			(at 137.16 149.86 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04DPLR"
+			(at 137.16 152.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm"
+			(at 125.73 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 125.73 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 125.73 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1972949"
+			(at 125.73 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 125.73 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 125.73 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a7999627-1c16-41e2-b2fa-ead758d8bf3b")
+		)
+		(pin "2"
+			(uuid "e349600e-d71a-4df1-9b17-0abfda2067c2")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
+					(reference "D104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 215.9 76.2 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "e373870c-d882-5255-a4ae-fd8a7c7ac01b")
 		(property "Reference" "#PWR0837036571"
@@ -3474,8 +5124,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "9c84aa74-d28a-4927-855a-c58e179a16d0")
 		)
@@ -3490,11 +5138,13 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 162.56 73.66 0)
+		(at 162.56 73.66 270)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3d36491-aca8-5b25-a88b-267f04872774")
 		(property "Reference" "#PWR0199237492"
@@ -3503,9 +5153,7 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 			)
 		)
 		(property "Value" "GND"
@@ -3514,9 +5162,7 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 			)
 		)
 		(property "Footprint" ""
@@ -3524,9 +5170,7 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Datasheet" ""
@@ -3534,9 +5178,7 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Description" ""
@@ -3544,22 +5186,13 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "1d0785e5-27c1-4892-9c8a-65afee8da2dc")
-		)
+		(pin "1" (uuid "1d0785e5-27c1-4892-9c8a-65afee8da2dc"))
 		(instances
 			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR0199237492")
-					(unit 1)
-				)
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1" (reference "#PWR0199237492") (unit 1))
 			)
 		)
 	)
@@ -3567,9 +5200,11 @@
 		(lib_id "Device:C_Small")
 		(at 218.44 48.26 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "f10304a9-9768-5717-85bb-f7dc95feaaaa")
 		(property "Reference" "C102"
@@ -3657,6 +5292,8 @@
 		(property "LCSC" "C1525"
 			(at 218.44 48.26 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3666,6 +5303,8 @@
 		(property "MPN" "CL05B104KO5NNNC"
 			(at 218.44 48.26 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3675,14 +5314,14 @@
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 218.44 48.26 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "82173fba-7775-49ab-85ba-2df5837a7447")
 		)
@@ -3702,9 +5341,11 @@
 		(lib_id "Device:R_Small")
 		(at 114.3 124.46 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "f79d8a85-bb02-5de4-8869-7edfd975e880")
 		(property "Reference" "R105"
@@ -3768,6 +5409,8 @@
 		(property "LCSC" "C25741"
 			(at 114.3 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3777,6 +5420,8 @@
 		(property "MPN" "0402WGF1003TCE"
 			(at 114.3 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3786,6 +5431,8 @@
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 114.3 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3795,14 +5442,14 @@
 		(property "Tolerance" "1%"
 			(at 114.3 124.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "31b432f1-174c-450b-bdbb-f57244015524")
 		)
@@ -3822,9 +5469,11 @@
 		(lib_id "A523Power:VCC_3V3")
 		(at 190.5 119.38 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb631bd5-3da4-5f92-bdaa-aa61b35006ee")
 		(property "Reference" "#PWR0164823790"
@@ -3878,8 +5527,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "1c86e7d2-5f91-4aaa-ad14-d765ae152c48")
 		)
@@ -3892,1334 +5539,119 @@
 			)
 		)
 	)
+
 	(symbol
-		(lib_id "Device:D_TVS")
-		(at 38.1 151.13 270)
+		(lib_id "Device:R_Small")
+		(at 147.32 76.2 90)
 		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
-		(uuid "c6b90779-dee3-4fad-982f-286a2e0bba48")
-		(property "Reference" "D101"
-			(at 49.53 149.86 90)
+		(uuid "d4f36736-cdde-5841-8762-7c16dff4834f")
+		(property "Reference" "R109"
+			(at 147.32 78.74 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.016 1.016))
 			)
 		)
-		(property "Value" "TPD1E01B04DPLR"
-			(at 49.53 152.4 90)
+		(property "Value" "1k"
+			(at 147.32 81.28 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.016 1.016))
 			)
 		)
-		(property "Footprint" "blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm"
-			(at 38.1 151.13 0)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 147.32 76.2 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.016 1.016))
+				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
-			(at 38.1 151.13 0)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C11702.html"
+			(at 147.32 76.2 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.016 1.016))
+				(justify left)
 			)
 		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 38.1 151.13 0)
+		(property "Description" "Series resistor to limit microSD insertion undershoot at PF6."
+			(at 147.32 76.2 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.016 1.016))
+				(justify left)
 			)
 		)
-		(property "LCSC" "C1972949"
-			(at 38.1 151.13 0)
+		(property "LCSC" "C11702"
+			(at 147.32 76.2 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
-		(property "MPN" "TPD1E01B04DPLR"
-			(at 38.1 151.13 0)
+		(property "MPN" "0402WGF1001TCE"
+			(at 147.32 76.2 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 38.1 151.13 0)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 147.32 76.2 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
+		(property "Tolerance" "1%"
+			(at 147.32 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1" (uuid "51b83db7-3214-8226-a357-24423eadef2d"))
+		(pin "2" (uuid "2407e85b-4ecd-8506-ab25-79e6f386cc81"))
 		(instances
 			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "D101")
-					(unit 1)
-				)
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1" (reference "R109") (unit 1))
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 67.31 151.13 270)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "ac448980-d138-4625-9078-0979c2760793")
-		(property "Reference" "D102"
-			(at 78.74 149.86 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPD1E01B04DPLR"
-			(at 78.74 152.4 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm"
-			(at 67.31 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
-			(at 67.31 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 67.31 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C1972949"
-			(at 67.31 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TPD1E01B04DPLR"
-			(at 67.31 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 67.31 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "D102")
-					(unit 1)
-				)
-			)
-		)
+	(wire
+		(pts (xy 149.86 76.2) (xy 167.64 76.2))
+		(stroke (width 0) (type default))
+		(uuid "eece01cd-56d2-51fa-8ee0-e18c1c41c835")
 	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 96.52 151.13 270)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "3781b5c2-bbe3-4bca-b483-7fadfa29e4f3")
-		(property "Reference" "D103"
-			(at 107.95 149.86 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPD1E01B04DPLR"
-			(at 107.95 152.4 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm"
-			(at 96.52 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
-			(at 96.52 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 96.52 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C1972949"
-			(at 96.52 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TPD1E01B04DPLR"
-			(at 96.52 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 96.52 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "D103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 125.73 151.13 270)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e20a85b8-ce00-4845-9d72-2585ca1eb450")
-		(property "Reference" "D104"
-			(at 137.16 149.86 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPD1E01B04DPLR"
-			(at 137.16 152.4 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm"
-			(at 125.73 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
-			(at 125.73 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 125.73 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C1972949"
-			(at 125.73 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TPD1E01B04DPLR"
-			(at 125.73 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 125.73 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "D104")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 154.94 151.13 270)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "9f7e4e65-6923-4d2c-a56c-a40799633cc0")
-		(property "Reference" "D105"
-			(at 166.37 149.86 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPD1E01B04DPLR"
-			(at 166.37 152.4 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm"
-			(at 154.94 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
-			(at 154.94 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 154.94 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C1972949"
-			(at 154.94 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TPD1E01B04DPLR"
-			(at 154.94 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 154.94 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "D105")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 184.15 151.13 270)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4c728c26-8551-4389-9a2c-e260ddac4536")
-		(property "Reference" "D107"
-			(at 195.58 149.86 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPD1E01B04DPLR"
-			(at 195.58 152.4 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm"
-			(at 184.15 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
-			(at 184.15 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 184.15 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C1972949"
-			(at 184.15 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TPD1E01B04DPLR"
-			(at 184.15 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 184.15 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "D107")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 213.36 151.13 270)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "7d5513c4-9ca8-4a91-a82f-e356f831506f")
-		(property "Reference" "D108"
-			(at 224.79 149.86 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPD1E01B04DPLR"
-			(at 224.79 152.4 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm"
-			(at 213.36 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
-			(at 213.36 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 213.36 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C1972949"
-			(at 213.36 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TPD1E01B04DPLR"
-			(at 213.36 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 213.36 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "D108")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 242.57 151.13 270)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "5b5ac3a4-8399-418e-9830-ae8d5559aa7d")
-		(property "Reference" "D109"
-			(at 254 149.86 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPD1E01B04DPLR"
-			(at 254 152.4 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm"
-			(at 242.57 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
-			(at 242.57 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 242.57 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "D109")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property "LCSC" "C1972949"
-			(at 242.57 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TPD1E01B04DPLR"
-			(at 242.57 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 242.57 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
-	(symbol
-		(lib_id "power:GND")
-		(at 38.1 158.75 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8180c133-7b55-4eba-a21e-1a17ba2d9fdc")
-		(property "Reference" "#PWR09104"
-			(at 38.1 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 38.1 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 38.1 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 38.1 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR09104")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 67.31 158.75 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "094d62a6-a5e2-4a7b-8aaf-a33c76775be9")
-		(property "Reference" "#PWR09112"
-			(at 67.31 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 67.31 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 67.31 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.31 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 67.31 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR09112")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 96.52 158.75 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "c4210007-3ee5-4a9f-8493-ea35a82e88e7")
-		(property "Reference" "#PWR09116"
-			(at 96.52 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 96.52 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 96.52 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR09116")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "A523Power:VCC_3V3")
-		(at 125.73 143.51 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "3148e2fa-7182-4ae3-8730-c56cda1e29ff")
-		(property "Reference" "#PWR0930115"
-			(at 125.73 143.51 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC_3V3"
-			(at 125.73 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 125.73 143.51 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 125.73 143.51 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 125.73 143.51 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR0930115")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 125.73 158.75 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "cac65e89-1a6e-4bf2-8f07-35ea9dc514d0")
-		(property "Reference" "#PWR09120"
-			(at 125.73 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 125.73 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 125.73 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 125.73 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 125.73 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR09120")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 154.94 158.75 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b5e4a711-f3da-4f44-9f53-81d7fdbbd241")
-		(property "Reference" "#PWR09124"
-			(at 154.94 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 154.94 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 154.94 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.94 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 154.94 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR09124")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 184.15 158.75 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "65e1ceae-c84a-4f0f-b807-17c16e7932eb")
-		(property "Reference" "#PWR09128"
-			(at 184.15 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 184.15 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 184.15 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 184.15 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR09128")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 213.36 158.75 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "bb326cdc-a6d7-48aa-a583-8c3fc40b405b")
-		(property "Reference" "#PWR09132"
-			(at 213.36 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 213.36 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 213.36 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 213.36 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 213.36 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR09132")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 242.57 158.75 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a51956c1-85a8-4947-a1ab-5cdc4ac62a6f")
-		(property "Reference" "#PWR09136"
-			(at 242.57 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 242.57 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 242.57 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 242.57 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 242.57 158.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR09136")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(bus_entry
-		(at 130.81 68.58)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1de557a7-4445-4c34-90d1-9373fc4af0de")
-	)
-	(bus_entry
-		(at 130.81 55.88)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "230aac25-8e91-4dc8-b24a-5f930d4719cd")
-	)
-	(bus_entry
-		(at 130.81 53.34)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "357356b0-789d-4ea0-bcdf-430aeb77d466")
-	)
-	(bus_entry
-		(at 130.81 66.04)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5a24229-42d6-45ee-94ee-a7b38a1be4cb")
-	)
-	(bus_entry
-		(at 130.81 60.96)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c008deeb-a8b0-4e82-90d4-3391f42103b0")
-	)
-	(bus_entry
-		(at 130.81 73.66)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2e8b31f-8dcc-4c14-bcce-ccdb62f66dfa")
-	)
-	(bus_entry
-		(at 130.81 50.8)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed3a8e8b-3334-4f59-89ae-e57a1136e192")
-	)
-	(bus
-		(pts
-			(xy 127 48.26)
-			(xy 130.81 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6840b4f1-a639-400c-a9b1-ed6959245f31")
-	)
-	(bus
-		(pts
-			(xy 130.81 48.26)
-			(xy 130.81 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6a123d3-611d-4147-b30b-9153ef71ee81")
+	(label "CARD_DET"
+		(at 160.02 76.2 180)
+		(effects
+			(font (size 1.27 1.27))
+			(justify right bottom)
+		)
+		(uuid "3c164177-72ef-5a58-9a4a-147131c7f03d")
 	)
 )

@@ -4113,4 +4113,195 @@ hide
 )
 (embedded_fonts no)
 )
+
+(symbol "VCC_EFUSE"
+		(power)
+		(pin_names (offset 0) hide)
+		(in_bom no)
+		(on_board yes)
+		(property "Reference" "#PWR"
+			(at 0 0 0)
+			(effects
+				(font (size 1.016 1.016)) hide
+			)
+		)
+		(property "Value" "VCC_EFUSE"
+			(at 0 3.81 0)
+			(effects
+				(font (size 1.016 1.016))
+			)
+		)
+		(symbol "VCC_EFUSE_0_1"
+			(polyline
+				(pts (xy -1.27 1.27) (xy 0 2.54) (xy 1.27 1.27))
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy 0 0) (xy 0 2.54))
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+		)
+		(symbol "VCC_EFUSE_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0) hide
+				(name "VCC_EFUSE"
+					(effects
+						(font (size 1.016 1.016))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.016 1.016))
+					)
+				)
+			)
+		)
+	)
+	(symbol "TPS389001DSET"
+		(pin_names (offset 1.016))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "TPS389001DSET"
+			(at 0 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3890.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(symbol "TPS389001DSET_0_1"
+			(rectangle
+				(start -10.1600 -10.1600)
+				(end 10.1600 12.7000)
+				(stroke (width 0.254) (type default))
+				(fill (type background))
+			)
+			(pin power_in line
+				(at -13.97 10.16 0)
+				(length 3.81)
+				(name "VDD"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "4"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin input line
+				(at -13.97 7.62 0)
+				(length 3.81)
+				(name "~{MR}"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "3"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin input line
+				(at -13.97 0 0)
+				(length 3.81)
+				(name "SENSE"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin power_in line
+				(at -13.97 -7.62 0)
+				(length 3.81)
+				(name "GND"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin open_collector line
+				(at 13.97 0 180)
+				(length 3.81)
+				(name "~{RESET}"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "6"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin input line
+				(at 13.97 -5.08 180)
+				(length 3.81)
+				(name "CT"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "5"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 )

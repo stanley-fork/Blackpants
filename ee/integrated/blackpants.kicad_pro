@@ -74,6 +74,31 @@
           "gap": 0.0,
           "via_gap": 0.0,
           "width": 0.0
+        },
+        {
+          "gap": 0.21,
+          "via_gap": 0.25,
+          "width": 0.09
+        },
+        {
+          "gap": 0.162,
+          "via_gap": 0.25,
+          "width": 0.1
+        },
+        {
+          "gap": 0.15,
+          "via_gap": 0.25,
+          "width": 0.11
+        },
+        {
+          "gap": 0.1741,
+          "via_gap": 0.25,
+          "width": 0.118
+        },
+        {
+          "gap": 0.182,
+          "via_gap": 0.25,
+          "width": 0.118
         }
       ],
       "drc_exclusions": [
@@ -261,7 +286,7 @@
         "max_error": 0.005,
         "min_clearance": 0.0762,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.15,
+        "min_copper_edge_clearance": 0.21,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.15,
         "min_hole_to_hole": 0.2,
@@ -328,6 +353,12 @@
       "track_widths": [
         0.0,
         0.0762,
+        0.09,
+        0.1,
+        0.105,
+        0.11,
+        0.118,
+        0.15,
         0.2,
         0.5
       ],
@@ -376,7 +407,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "R0.1"
+      "sch_revision": "D3-02"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -652,8 +683,8 @@
       },
       {
         "clearance": 0.15,
-        "diff_pair_gap": 0.152,
-        "diff_pair_width": 0.11,
+        "diff_pair_gap": 0.162,
+        "diff_pair_width": 0.1,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -661,33 +692,33 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.11,
+        "track_width": 0.1,
         "tuning_profile": "",
         "via_diameter": 0.4,
         "via_drill": 0.2
       },
       {
         "clearance": 0.0762,
-        "diff_pair_gap": 0.1651,
-        "diff_pair_width": 0.127,
+        "diff_pair_gap": 0.1741,
+        "diff_pair_width": 0.118,
         "name": "DDR3L",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.1143,
+        "track_width": 0.1,
         "tuning_profile": "",
         "via_diameter": 0.35,
         "via_drill": 0.15
       },
       {
         "clearance": 0.15,
-        "diff_pair_gap": 0.205,
-        "diff_pair_width": 0.095,
+        "diff_pair_gap": 0.21,
+        "diff_pair_width": 0.09,
         "name": "DSI 100Ω",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.095,
+        "track_width": 0.09,
         "tuning_profile": "",
         "via_diameter": 0.4,
         "via_drill": 0.2
@@ -1042,14 +1073,6 @@
       "USB Hub"
     ],
     [
-      "9ea6226f-0e0b-4196-8f09-87afd877f350",
-      "Keyboard"
-    ],
-    [
-      "b9f74bdf-a26f-4f02-bb38-0b2e443d38e4",
-      "Keyboard Backlight"
-    ],
-    [
       "9fc6e993-a93f-4a27-ab4c-82c8373bc14c",
       "A523 Analog straps"
     ],
@@ -1087,19 +1110,19 @@
     ],
     [
       "988d3614-be63-4fa1-a3b5-9d1c0e9caf0a",
-      "2GB LPDDR4"
+      "DDR3L SO-DIMM"
     ],
     [
       "ce58b14d-05b5-575d-bf15-859494ef33bf",
-      "Data channels"
+      "Data bytes"
     ],
     [
       "3863caa2-e617-5204-8634-5ba2755eedac",
-      "Command / DRAM supply"
+      "Command and supplies"
     ],
     [
       "05336049-e552-50c4-bf4a-445c33ed992d",
-      "DRAM power / ground"
+      "Socket and SPD"
     ],
     [
       "9a57dc4c-c52c-4694-b419-f0eeecdbb748",
@@ -1135,11 +1158,23 @@
     ],
     [
       "782932e8-afcb-4ff4-98ef-9137d0d08286",
-      "RTL8723DS"
+      "Radio"
     ],
     [
       "1d61bc11-ced6-4e86-9d3b-e9abe9ac6c2d",
       "STM32 + Keyboard"
+    ],
+    [
+      "b9f74bdf-a26f-4f02-bb38-0b2e443d38e4",
+      "Keyboard Backlight"
+    ],
+    [
+      "9ea6226f-0e0b-4196-8f09-87afd877f350",
+      "Keyboard"
+    ],
+    [
+      "df2add37-9ab1-4972-9001-87bcc3e3e8c4",
+      "Cell paths"
     ]
   ],
   "text_variables": {},

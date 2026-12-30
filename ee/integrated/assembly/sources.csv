@@ -1,83 +1,76 @@
 MPN,Manufacturer,Fitted per board,DNP per board,Finding,Distributor,Units shown,Review date,Search index age on review date,LCSC,Source,Restriction
-0201WMF1002TEE,UNI-ROYAL,0,1,Listed,LCSC,3153600,2026-12-23,today,C473048,https://www.lcsc.com/product-image/C473048.html?whichImg=0,
-0201WMF2201TEE,UNI-ROYAL,6,0,Listed,LCSC,132100,2026-12-23,today,C473508,https://www.lcsc.com/product-image/C473508.html,
-0402B102K500NT,Fenghua,14,0,Listed,LCSC,1297400,2026-12-23,today,C1523,https://www.lcsc.com/product-image/C1523.html,
+0201WMF1002TEE,UNI-ROYAL,6,1,Listed,LCSC,3153600,2026-12-23,today,C473048,https://www.lcsc.com/product-image/C473048.html?whichImg=0,
+0402B102K500NT,Fenghua,4,0,Listed,LCSC,1297400,2026-12-23,today,C1523,https://www.lcsc.com/product-image/C1523.html,
 0402CG180J500NT,Fenghua,5,0,Listed,LCSC,267900,2026-12-23,today,C1549,https://www.lcsc.com/product-image/C1549.html,
 0402CG1R0C500NT,Fenghua,0,2,Listed,LCSC,371300,2026-12-23,today,C1550,https://www.lcsc.com/product-image/C1550.html?whichImg=0,
 0402WGF0000TCE,UNI-ROYAL,7,0,Listed,LCSC,4985600,2026-12-23,today,C17168,https://www.lcsc.com/product-image/C17168.html,
 0402WGF1001TCE,UNI-ROYAL,9,0,Listed,LCSC,7652900,2026-12-23,today,C11702,https://www.lcsc.com/product-image/C11702.html,
-0402WGF1002TCE,UNI-ROYAL,22,0,Listed,LCSC,14816200,2026-12-23,today,C25744,https://www.lcsc.com/product-image/C25744.html,
-0402WGF1003TCE,UNI-ROYAL,17,0,Listed,LCSC,2724900,2026-12-23,today,C25741,https://www.lcsc.com/product-image/C25741.html,
+0402WGF1002TCE,UNI-ROYAL,19,1,Listed,LCSC,14816200,2026-12-23,today,C25744,https://www.lcsc.com/product-image/C25744.html,
+0402WGF1003TCE,UNI-ROYAL,11,0,Listed,LCSC,2724900,2026-12-23,today,C25741,https://www.lcsc.com/product-image/C25741.html,
 0402WGF100JTCE,UNI-ROYAL,1,0,Listed,LCSC,5100,2026-12-23,today,C25077,https://www.lcsc.com/product-image/C25077.html,
 0402WGF1200TCE,UNI-ROYAL,3,0,Listed,LCSC,1951600,2026-12-23,today,C25079,https://www.lcsc.com/product-image/C25079.html?whichImg=0,
 0402WGF1202TCE,UNI-ROYAL,1,0,Listed,LCSC,364900,2026-12-23,today,C25752,https://www.lcsc.com/product-image/C25752.html?whichImg=sch,
 0402WGF2000TCE,UNI-ROYAL,2,0,Listed,LCSC,378900,2026-12-23,today,C25087,https://www.lcsc.com/product-image/C25087.html,
 0402WGF2201TCE,UNI-ROYAL,3,0,Listed,LCSC,1018200,2026-12-23,today,C25879,https://www.lcsc.com/product-image/C25879.html,
-0402WGF2402TCE,UNI-ROYAL,2,0,Listed,LCSC,1233400,2026-12-23,2 days ago,C25769,https://www.lcsc.com/product-image/C25769.html,
-0402WGF3002TCE,UNI-ROYAL,4,0,Listed,LCSC,4674800,2026-12-23,today,C25776,https://www.lcsc.com/product-image/C25776.html?whichImg=0,
+0402WGF3002TCE,UNI-ROYAL,2,0,Listed,LCSC,4674800,2026-12-23,today,C25776,https://www.lcsc.com/product-image/C25776.html?whichImg=0,
 0402WGF330JTCE,UNI-ROYAL,1,0,Listed,LCSC,836600,2026-12-23,today,C25105,https://www.lcsc.com/product-image/C25105.html,
 0402WGF3901TCE,UNI-ROYAL,1,0,Listed,Mouser,70000,2026-12-23,3 months ago,C51721,https://lv.mouser.com/en/ProductDetail/Royalohm/0402WGF3901TCE?qs=sGAEpiMZZMvdGkrng054t2cqbZCzJY7N0UJuW%252BAPVnmYO%2FUyYklTdA%3D%3D,Mouser lists the Royalohm brand. Confirm the full MPN and 1% tolerance.
+0402WGF4700TCE,UNI-ROYAL,2,0,Listed,LCSC,100,2026-12-26,2 months ago,C25117,https://www.lcsc.com/fr/product-detail/C25117.html,Indexed LCSC pages disagree on stock. Verify at order time. JLCPCB SMT inventory checked separately.
 0402WGF4701TCE,UNI-ROYAL,5,0,Listed,LCSC,5587000,2026-12-23,today,C25900,https://www.lcsc.com/product-image/C25900.html,
-0402WGF4702TCE,UNI-ROYAL,7,2,Listed,LCSC,1771000,2026-12-23,today,C25792,https://www.lcsc.com/product-image/C25792.html,
-0402WGF5101TCE,UNI-ROYAL,4,0,Listed,LCSC,5448100,2026-12-23,today,C25905,https://www.lcsc.com/product-image/C25905.html,
-0451005.MRL,Littelfuse,2,0,Listed,LCSC,37920,2026-12-23,today,C48467,https://www.lcsc.com/product-image/C48467.html?whichImg=0,
-1N5819WS,Guangdong Hottech,4,0,Listed,LCSC,4298950,2026-12-23,today,C191023,https://www.lcsc.com/product-image/C191023.html?whichImg=0,
-2-2013289-1,TE Connectivity,1,0,Listed,DigiKey,8133,2026-12-23,last month,C306045,https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/2-2013289-1/2300087,LCSC retail indicated zero. Recheck the listed distributor.
+0402WGF4702TCE,UNI-ROYAL,3,2,Listed,LCSC,1771000,2026-12-23,today,C25792,https://www.lcsc.com/product-image/C25792.html,
+0402WGF5101TCE,UNI-ROYAL,3,0,Listed,LCSC,5448100,2026-12-23,today,C25905,https://www.lcsc.com/product-image/C25905.html,
+045102.5MRL,Littelfuse,2,0,Listed,DigiKey,5182,2026-12-26,3 months ago,C178979,https://www.digikey.com/en/products/detail/littelfuse-inc/045102-5MRL/700823,
+0603WAF1500T5E,UNI-ROYAL,2,0,Listed,LCSC,278000,2026-12-26,3 months ago,C22808,https://www.lcsc.com/product-image/C22808.html,
+1206W4F1000T5E,UNI-ROYAL,2,0,Listed,LCSC,2423400,2026-12-26,3 months ago,C17901,https://www.lcsc.com/product-image/C17901.html,
+1N4148WS,Jiangsu Changjing Electronics Technology,2,0,Listed,LCSC,850200,2026-12-26,last month,C2128,https://www.lcsc.com/product-image/C2128.html?whichImg=0,
+1N5819WS,Guangdong Hottech,2,0,Listed,LCSC,4298950,2026-12-23,today,C191023,https://www.lcsc.com/product-image/C191023.html?whichImg=0,
+2013297-1,TE Connectivity,1,0,Listed,LCSC,40,2026-12-30,today,C5379045,https://www.lcsc.com/product-detail/C5379045.html,Confirm 2013297-1 in the 8 mm standard version. JLC lists Plugin for this SMT connector. Confirm handling of both hold-downs and all 204 contacts.
 "74AUP1G09GW,125",Nexperia,1,0,Listed,DigiKey,53870,2026-12-23,last month,C554948,https://www.digikey.com/en/products/detail/nexperia-usa-inc/74AUP1G09GW-125/2530869,Use open-drain output only. U302 PG shares the reset pull-up.
-A523H00X0000,Allwinner,1,0,External,,,2026-12-23,,,https://www.sochip.com/en/chip/a523,"Customer supplied. Confirm revision, provenance, packaging and consignment for the 522-ball part. No verified retail stock."
 AFC07-S30ECA-00,JUSHUO,1,0,Listed,LCSC,25985,2026-12-23,today,C262645,https://www.lcsc.com/product-image/C262645.html?whichImg=0,"Top contacts. 0.5 mm pitch, 0.3 mm tail. Confirm insertion depth and lock."
-AO3400A,Alpha & Omega Semiconductor,1,0,Listed,LCSC,639945,2026-12-23,today,C20917,https://www.lcsc.com/product-image/C20917.html,
-AO3401A,Alpha & Omega Semiconductor,6,0,Listed,LCSC,1122825,2026-12-23,today,C15127,https://www.lcsc.com/product-image/C15127.html,
+AO3400A,Alpha & Omega Semiconductor,3,0,Listed,LCSC,639945,2026-12-23,today,C20917,https://www.lcsc.com/product-image/C20917.html,
 AP3032KTR-G1,Diodes Incorporated,2,0,Listed,LCSC,19885,2026-12-23,today,C264086,https://www.lcsc.com/product-image/C264086.html?whichImg=0,
-APH322520C1R0MP03,APV,5,0,Listed,LCSC,2000,2026-12-23,2 months ago,C55562686,https://www.lcsc.com/product-detail/C55562686.html?is_substitute=1&original_product_code=C54123772&original_unit_price=0.6757,
-AR02BTC4993,Viking Tech,4,0,Listed,LCSC,4860,2026-12-23,today,C6466287,https://www.lcsc.com/product-image/C6466287.html?whichImg=sch,Verify 0.1% tolerance and 25 ppm per K grade.
-ATH10K1R25,Analog Technologies,2,0,Listed,DigiKey,469,2026-12-23,2 months ago,C20606745,https://www.digikey.com/en/products/detail/analog-technologies/Thermistor-ATH10K1R25/18666326,
+APH322520C1R0MP03,APV,6,0,Listed,LCSC,2000,2026-12-23,2 months ago,C55562686,https://www.lcsc.com/product-detail/C55562686.html?is_substitute=1&original_product_code=C54123772&original_unit_price=0.6757,
 AXGD10402KR,Littelfuse,0,1,Listed,LCSC,10835,2026-12-23,1.2 years ago,C434715,https://www.lcsc.com/product-image/C434715.html,
 AXP323,X-Powers,1,0,Listed,LCSC,1070,2026-12-23,today,C45360050,https://www.lcsc.com/product-image/C45360050.html?whichImg=0,Verify factory programming for this rail sequence and voltage table.
 AXP717C,X-Powers,1,0,Listed,LCSC,41,2026-12-23,today,C45360049,https://www.lcsc.com/product-image/C45360049.html?whichImg=0,Verify factory programming for this rail sequence and voltage table.
 BH-18650-B1BA002,MYOUNG,2,0,Listed,LCSC,530,2026-12-23,today,C2988620,https://www.lcsc.com/product-image/C2988620.html,
 BLM18PG121SN1D,Murata,1,0,Listed,LCSC,2427800,2026-12-23,today,C14709,https://www.lcsc.com/product-image/C14709.html,
-BN35-3H103FB-50,Mitsubishi Materials,1,0,Listed,DigiKey,27017,2026-12-23,last month,C17541013,https://www.digikey.com/en/products/detail/mitsubishi-materials-u-s-a-corporation/BN35-3H103FB-50/14308037?s=N4Ig7CBcoIYE5QIwA5EGYA0IYBcmZAAcBLJANgFYwBOABgCYKBfJoA,
-BQ25171QWDRCRQ1,Texas Instruments,2,0,Listed,LCSC,201,2026-12-23,today,C2861221,https://www.lcsc.com/product-image/C2861221.html,
+BN35-3H103FB-50,Mitsubishi Materials,1,0,Listed,DigiKey,27017,2026-12-26,last month,C17541013,https://www.digikey.com/en/products/detail/mitsubishi-materials-u-s-a-corporation/BN35-3H103FB-50/14308037?s=N4Ig7CBcoIYE5QIwA5EGYA0IYBcmZAAcBLJANgFYwBOABgCYKBfJoA,
 BWSMA-KWE-Z001,BAT Wireless,1,0,Listed,LCSC,140775,2026-12-23,today,C496551,https://www.lcsc.com/product-image/C496551.html,"Check barrel, ground pins and post-reflow access."
-"BZX384-B9V1,115",Nexperia,4,0,Listed,LCSC,1520,2026-12-23,today,C179392,https://www.lcsc.com/product-image/C179392.html,
 C0603C153J3GACTU,KEMET,2,0,Listed,DigiKey,8204,2026-12-23,2 months ago,C19190033,https://www.digikey.com/en/products/detail/kemet/C0603C153J3GACTU/2199990,
-CL03A225MQ3CRNC,Samsung Electro-Mechanics,14,0,Listed,LCSC,526100,2026-12-23,today,C77762,https://www.lcsc.com/product-image/C77762.html?whichImg=0,
-CL05A105KA5NQNC,Samsung Electro-Mechanics,13,0,Listed,LCSC,3132900,2026-12-23,today,C52923,https://www.lcsc.com/product-image/C52923.html,
-CL05A225KP5NSNC,Samsung Electro-Mechanics,33,0,Listed,LCSC,770180,2026-12-23,today,C107369,https://www.lcsc.com/product-image/C107369.html,
-CL05A226MQ5QUNC,Samsung Electro-Mechanics,7,0,Listed,LCSC,86706,2026-12-23,today,C105226,https://www.lcsc.com/product-image/C105226.html?whichImg=0,
+CL03A225MQ3CRNC,Samsung Electro-Mechanics,13,0,Listed,LCSC,526100,2026-12-23,today,C77762,https://www.lcsc.com/product-image/C77762.html?whichImg=0,
+CL05A105KA5NQNC,Samsung Electro-Mechanics,12,0,Listed,LCSC,3132900,2026-12-23,today,C52923,https://www.lcsc.com/product-image/C52923.html,
+CL05A225KP5NSNC,Samsung Electro-Mechanics,31,0,Listed,LCSC,770180,2026-12-23,today,C107369,https://www.lcsc.com/product-image/C107369.html,
 CL05A474KP5NNNC,Samsung Electro-Mechanics,1,0,Listed,LCSC,241500,2026-12-23,today,C47339,https://www.lcsc.com/product-image/C47339.html?whichImg=0,
-CL05A475KP5NRNC,Samsung Electro-Mechanics,10,0,Listed,LCSC,959750,2026-12-23,today,C368809,https://www.lcsc.com/product-image/C368809.html,
+CL05A475KP5NRNC,Samsung Electro-Mechanics,15,0,Listed,LCSC,959750,2026-12-23,today,C368809,https://www.lcsc.com/product-image/C368809.html,
 CL05A475MO5NUNC,Samsung Electro-Mechanics,2,0,Listed,LCSC,238200,2026-12-23,today,C318563,https://www.lcsc.com/product-image/C318563.html,Two 16 V parts in parallel at VBUS. Keep the 0.70 mm maximum body height under the display cable.
-CL05B103KB5NNNC,Samsung Electro-Mechanics,4,0,Listed,DigiKey,3571471,2026-12-23,last month,C15195,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05B103KB5NNNC/3886686?s=N4IgjCBcpg7FoDGUBmBDANgZwKYBoQA3AOygBcAnAV3xAHsoBtEAFgCY2WwBWEAXQIAHMlBABlSgEtiAcxABfRUA,LCSC retail indicated zero. Recheck the listed distributor.
-CL05B104KO5NNNC,Samsung Electro-Mechanics,44,0,Listed,LCSC,800,2026-12-23,today,C1525,https://www.lcsc.com/product-image/C1525.html,
-CL10A106KO8NQNC,Samsung Electro-Mechanics,12,0,Listed,LCSC,148490,2026-12-23,today,C962136,https://www.lcsc.com/product-image/C962136.html,
+CL05B103KB5NNNC,Samsung Electro-Mechanics,3,0,Listed,DigiKey,3571471,2026-12-23,last month,C15195,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05B103KB5NNNC/3886686?s=N4IgjCBcpg7FoDGUBmBDANgZwKYBoQA3AOygBcAnAV3xAHsoBtEAFgCY2WwBWEAXQIAHMlBABlSgEtiAcxABfRUA,LCSC retail indicated zero. Recheck the listed distributor.
+CL05B104KO5NNNC,Samsung Electro-Mechanics,39,0,Listed,LCSC,800,2026-12-23,today,C1525,https://www.lcsc.com/product-image/C1525.html,
+CL10A106KO8NQNC,Samsung Electro-Mechanics,4,0,Listed,LCSC,148490,2026-12-23,today,C962136,https://www.lcsc.com/product-image/C962136.html,
 CL10A106KP8NNNC,Samsung Electro-Mechanics,6,0,Listed,LCSC,477100,2026-12-23,today,C19702,https://www.lcsc.com/product-image/C19702.html,
-CL10A226MO7JZNC,Samsung Electro-Mechanics,14,0,Listed,LCSC,258455,2026-12-23,today,C2762594,https://www.lcsc.com/product-image/C2762594.html?whichImg=0,
-CL21A226MAQNNNE,Samsung Electro-Mechanics,13,0,Listed,LCSC,240,2026-12-23,today,C45783,https://www.lcsc.com/product-image/C45783.html,
+CL10A226MO7JZNC,Samsung Electro-Mechanics,24,0,Listed,LCSC,258455,2026-12-23,today,C2762594,https://www.lcsc.com/product-image/C2762594.html?whichImg=0,
+CL21A226MAQNNNE,Samsung Electro-Mechanics,8,0,Listed,LCSC,240,2026-12-23,today,C45783,https://www.lcsc.com/product-image/C45783.html,
+CL21A476MQYNNNE,Samsung Electro-Mechanics,1,0,Listed,LCSC,76840,2026-12-30,today,C16780,https://www.lcsc.com/product-detail/C16780.html,Check effective capacitance with 3.3 V bias and measure VBAT ramp at U701.9.
 CL31B225KBHNNNE,Samsung Electro-Mechanics,2,0,Listed,LCSC,216830,2026-12-23,2 months ago,C50254,https://www.lcsc.com/es/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_Samsung-Electro-Mechanics-CL31B225KBHNNNE_C50254.html,C802 and C44 use 1206 lands. Check output ripple at operating bias.
-DM3AT-SF-PEJM5,Hirose,1,0,Listed,LCSC,1685,2026-12-23,today,C114218,https://www.lcsc.com/product-image/C114218.html,
-FCS950RACMD,Quectel,1,0,Listed,LCSC,9,2026-12-23,today,C24060076,https://www.lcsc.com/product-image/C24060076.html,"Check radio firmware, JLC assembly stock and handling before ordering."
+DM3AT-SF-PEJM5(21),Hirose,1,0,Listed,LCSC,2359,2026-12-30,today,C49260564,https://www.lcsc.com/product-detail/C49260564.html,"Discontinued suffix. Verify the lot drawing, card access and detect switch at pins 9 and 10 before assembly."
+EL3H7(C)(TA)-G,Everlight,2,0,Listed,LCSC,93770,2026-12-26,2 months ago,C92243,https://www.lcsc.com/product-image/C92243.html?whichImg=0,
+FCS960KAAMD,Quectel,1,0,Listed,LCSC,836,2026-12-30,today,C56665006,https://www.lcsc.com/product-detail/C56665006.html,"Single antenna, SDIO and UART. Verify module firmware, VBAT sequencing, footprint and wake operation."
 FTC201610SR47MBCB,Cjiang,2,0,Assembly stock only,,,2026-12-23,,C48888280,https://jlcpcb.com/partdetail/51193351-FTC201610SR47MBCB/C48888280,"Check 470 nH under peak load, winding heat and input headroom. See capture/bypass.md. JLC assembly inventory verified. Retail quantity unconfirmed."
-FTC252012S1R0MGCD,Cjiang,3,0,Listed,LCSC,750,2026-12-23,today,C48888308,https://www.lcsc.com/product-image/C48888308.html,
+FTC252012S1R0MGCD,Cjiang,2,0,Listed,LCSC,750,2026-12-23,today,C48888308,https://www.lcsc.com/product-image/C48888308.html,
 GJM1555C1H100JB01D,Murata,1,0,Listed,LCSC,19100,2026-12-23,today,C85874,https://www.lcsc.com/product-image/C85874.html?whichImg=sch,
-GJM1555C1H330JB01D,Murata,1,0,Listed,LCSC,15950,2026-12-23,today,C426031,https://www.lcsc.com/product-image/C426031.html?whichImg=0,
 GRM0335C1H2R7BA01D,Murata,1,0,Listed,LCSC,57400,2026-12-23,today,C85902,https://www.lcsc.com/product-image/C85902.html?whichImg=0,
 GRM0335C1H3R9BA01D,Murata,1,0,Listed,LCSC,4700,2026-12-23,today,C156225,https://www.lcsc.com/product-image/C156225.html,
 GRM0335C1H4R0BA01D,Murata,1,0,Listed,DigiKey,40704,2026-12-23,last month,C161427,https://www.digikey.com/en/products/detail/murata-electronics-north-america/GRM0335C1H4R0BA01D/490-12684-1-ND/5797653,
 GRM033R60J474KE90D,Murata,4,0,Listed,DigiKey,1526146,2026-12-23,last month,C85926,https://www.digikey.com/en/products/detail/murata-electronics/GRM033R60J474KE90D/5027494?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQA3AOygBcAnAV3xAHsoBtEAJgFYWw22QBdAgA5koIAMqUAlsQDmIAL4KgA,
-GRM033R61A105ME15D,Murata,2,0,Listed,LCSC,36900,2026-12-23,today,C181054,https://www.lcsc.com/product-image/C181054.html,
-GRM033R61E104KE14D,Murata,20,0,Listed,LCSC,739700,2026-12-23,today,C76939,https://www.lcsc.com/product-image/C76939.html,
+GRM033R61A105ME15D,Murata,5,0,Listed,LCSC,36900,2026-12-23,today,C181054,https://www.lcsc.com/product-image/C181054.html,
+GRM033R61E104KE14D,Murata,35,0,Listed,LCSC,739700,2026-12-23,today,C76939,https://www.lcsc.com/product-image/C76939.html,
 GRM033R71A103KA01D,Murata,1,0,Listed,LCSC,464600,2026-12-23,today,C76941,https://www.lcsc.com/product-image/C76941.html,
 GRM1555C1E103JE01D,Murata,1,0,Listed,LCSC,31305,2026-12-23,today,C3855387,https://www.lcsc.com/product-image/C3855387.html,
 GRM155R61A106ME44D,Murata,2,0,Listed,LCSC,260550,2026-12-23,today,C77000,https://www.lcsc.com/product-image/C77000.html,
-HP06W2F470LT5E,UNI-ROYAL,2,0,Listed,LCSC,4840,2026-12-23,2 months ago,C2765760,https://www.lcsc.com/product-detail/C2765760.html,
-HoLLR1206-1W-27mR-1%,Milliohm,2,0,Assembly stock only,,,2026-12-23,,C2988658,https://jlcpcb.com/partdetail/Milliohm-HoLLR1206_1W_27mR_1/C2988658,Require a 27 mΩ metal shunt with the reviewed pad spacing and 50 ppm/K limit. JLC assembly inventory verified. Retail quantity unconfirmed.
 KT-0603R,Hubei KENTO Elec,4,0,Listed,LCSC,6681300,2026-12-23,today,C2286,https://www.lcsc.com/product-image/C2286.html,
 LQG15HN6N8G02D,Murata Electronics,2,0,Listed,DigiKey,16289,2026-12-23,3 months ago,C7295738,https://www.digikey.com.br/en/products/detail/murata-electronics/LQG15HN6N8G02D/16033768,
 LQG15HS6N2B02D,Murata,2,0,Listed,DigiKey,5587,2026-12-23,5 months ago,C576528,https://www.digikey.com/en/products/detail/murata-electronics/LQG15HS6N2B02D/13688555,
 LQG15HS7N5G02D,Murata,2,0,Listed,LCSC,3100,2026-12-23,2 months ago,C3911343,https://www.lcsc.com/product-detail/C3911343.html?is_substitute=1&original_product_code=C98001&original_unit_price=0.0223,
-LTST-C190GKT,Lite-On,2,0,Listed,LCSC,1260,2026-12-23,yesterday,C125093,https://www.lcsc.com/product-image/C125093.html,
 LTW-010DCG-PM-HP8,Lite-On,8,0,Assembly stock only,,,2026-12-23,,C5175309,https://jlcpcb.com/partdetail/LiteOn-LTW_010DCG_PMHP8/C5175309,"The drawing names Primax. Obtain a release for the exact polarity, bin, thickness and part number. JLC assembly inventory verified. Retail quantity unconfirmed."
 MIC2026-1YM-TR,Microchip,1,0,Listed,LCSC,5526,2026-12-23,today,C144190,https://www.lcsc.com/product-image/C144190.html,
 MNR4018T6R8MT,MetalLions,2,0,Assembly stock only,,,2026-12-23,,C20612489,https://jlcpcb.com/partdetail/MetalLions-MNR4018T6R8MT/C20612489,MetalLions boost coils. Check inductance at bias and temperature rise for both boost outputs. JLC assembly inventory verified. Retail quantity unconfirmed.
@@ -85,48 +78,33 @@ MPD151M1AD19015R,YMIN,2,0,Listed,LCSC,223,2026-12-23,today,C51949781,https://www
 OPA334AIDBVR,Texas Instruments,1,0,Listed,Mouser,3349,2026-12-23,2 weeks ago,C2057984,https://br.mouser.com/en/ProductDetail/Texas-Instruments/OPA334AIDBVR?qs=sGAEpiMZZMtOXy69nW9rM5Z8%252BWouxIh038itSjOD8qc%3D,
 PE0603FRM070R01L,YAGEO,2,0,Listed,Mouser,4239,2026-12-23,2 months ago,C858575,https://au.mouser.com/en/ProductDetail/YAGEO/PE0603FRM070R01L?qs=sGAEpiMZZMtlleCFQhR%2FzcdLV9qVXdezNHKHXPZHaLbDyeH7azIhkA%3D%3D,
 PE0805FRM070R025L,YAGEO,2,0,Listed,LCSC,1430,2026-12-23,today,C2144832,https://www.lcsc.com/product-image/C2144832.html,
-PTFR0402B16K5N9,RESI,1,0,Assembly stock only,,,2026-12-23,,C2693059,https://jlcpcb.com/partdetail/RESI-PTFR0402B16K5N9/C2693059,JLC assembly inventory verified. Retail quantity unconfirmed.
+PTFR0402B16K5N9,RESI,2,0,Assembly stock only,,,2026-12-23,,C2693059,https://jlcpcb.com/partdetail/RESI-PTFR0402B16K5N9/C2693059,JLC assembly inventory verified. Retail quantity unconfirmed.
 PTFR0402Q2K00N9,RESI,2,0,Assembly stock only,,,2026-12-23,,C19690117,https://jlcpcb.com/partdetail/RESI-PTFR0402Q2K00N9/C19690117,JLC assembly inventory verified. Retail quantity unconfirmed.
 PTS847MM160LSMTR2 LFS,C&K,1,0,Listed,LCSC,8,2026-12-23,today,C2927780,https://www.lcsc.com/product-image/C2927780.html,
 RC0201FR-0733RL,Yageo,1,0,Listed,LCSC,215200,2026-12-23,3 days ago,C295794,https://www.lcsc.com/product-image/C295794.html,
-RC0402FR-073KL,YAGEO,5,0,Listed,LCSC,561500,2026-12-23,today,C137987,https://www.lcsc.com/product-image/C137987.html?whichImg=0,
 RC0402FR-075R62L,YAGEO,1,0,Listed,LCSC,18300,2026-12-23,today,C477754,https://www.lcsc.com/product-image/C477754.html?whichImg=0,
-RC0402FR-07750RL,YAGEO,2,0,Listed,LCSC,218200,2026-12-23,today,C137936,https://www.lcsc.com/product-image/C137936.html,
-RC0402FR-0782KL,YAGEO,2,0,Listed,LCSC,626300,2026-12-23,today,C137932,https://www.lcsc.com/product-image/C137932.html,
-RE0402BRE071ML,YAGEO,5,1,Listed,Mouser,25166,2026-12-23,2 months ago,C1883577,https://www.mouser.com/en/ProductDetail/YAGEO/RE0402BRE071ML?qs=TyBUSTk9pD8dBrtKRd5lNQ%3D%3D,
-REF1112AIDBZR,Texas Instruments,1,0,Listed,LCSC,1708,2026-12-23,today,C55520,https://www.lcsc.com/product-image/C55520.html?whichImg=0,
-RL1206FR-7W0R22L,YAGEO,2,0,Listed,LCSC,15300,2026-12-23,today,C327006,https://www.lcsc.com/product-image/C327006.html?whichImg=0,
-RP73PF1E140KBTD,TE Connectivity,4,0,Listed,DigiKey,8654,2026-12-23,2 months ago,C2088499,https://www.digikey.ca/en/products/detail/te-connectivity-passive-product/RP73PF1E140KBTD/8261067,
-RT0402BRB0710KL,YAGEO,1,0,Listed,DigiKey,867,2026-12-23,3 months ago,C852332,https://www.digikey.com/en/products/detail/yageo/RT0402BRB0710KL/5925981,
-RT0402BRB0720KL,YAGEO,3,0,Listed,LCSC,7565,2026-12-23,today,C705625,https://www.lcsc.com/product-image/C705625.html?whichImg=sch,
-RT0402BRD07100RL,YAGEO,20,0,Listed,LCSC,86650,2026-12-23,2 days ago,C705627,https://www.lcsc.com/product-image/C705627.html,
-RT0402BRD0711K8L,YAGEO,1,0,Listed,Mouser,37512,2026-12-23,last month,C852496,https://au.mouser.com/en/ProductDetail/YAGEO/RT0402BRD0711K8L?qs=sGAEpiMZZMtG0KNrPCHnjY0bETwkJgH9DR3%252Beu7t9sI%3D,
-RT0402BRD07187KL,YAGEO,2,0,Listed,DigiKey,25116,2026-12-23,2 months ago,C852576,https://www.digikey.com/en/products/detail/yageo/RT0402BRD07187KL/7708231,
-RT0402BRD0719K6L,YAGEO,5,0,Listed,LCSC,500,2026-12-23,today,C852589,https://www.lcsc.com/product-image/C852589.html?whichImg=0,
-RT0402BRD07200KL,YAGEO,2,0,Listed,LCSC,43640,2026-12-23,today,C728556,https://www.lcsc.com/product-image/C728556.html?whichImg=0,
+RE0402BRE071ML,YAGEO,1,1,Listed,Mouser,25166,2026-12-23,2 months ago,C1883577,https://www.mouser.com/en/ProductDetail/YAGEO/RE0402BRE071ML?qs=TyBUSTk9pD8dBrtKRd5lNQ%3D%3D,
+RT0402BRB0710KL,YAGEO,2,0,Listed,DigiKey,867,2026-12-23,3 months ago,C852332,https://www.digikey.com/en/products/detail/yageo/RT0402BRB0710KL/5925981,
+RT0402BRB0720KL,YAGEO,1,0,Listed,LCSC,7565,2026-12-23,today,C705625,https://www.lcsc.com/product-image/C705625.html?whichImg=sch,
+RT0402BRD07100RL,YAGEO,18,0,Listed,LCSC,86650,2026-12-23,2 days ago,C705627,https://www.lcsc.com/product-image/C705627.html,
+RT0402BRD0719K6L,YAGEO,3,0,Listed,LCSC,500,2026-12-23,today,C852589,https://www.lcsc.com/product-image/C852589.html?whichImg=0,The assembly quantity includes setup loss. Keep both divider arms at 0.1% and 25 ppm/K or better.
 RT0402BRD0722KL,YAGEO,2,0,Listed,DigiKey,27981,2026-12-23,2 months ago,C326601,https://www.digikey.com/en/products/detail/yageo/RT0402BRD0722KL/1069136,
 RT0402BRD072K2L,YAGEO,5,0,Listed,LCSC,35160,2026-12-23,8 months ago,C326602,https://www.lcsc.com/product-image/C326602.html,
-RT0402BRD0738K3L,YAGEO,1,0,Listed,DigiKey,29678,2026-12-23,3 months ago,C852750,https://www.digikey.com/en/products/detail/yageo/RT0402BRD0738K3L/1069239,
 RT0402BRD0756KL,YAGEO,2,0,Listed,LCSC,10500,2026-12-23,today,C852845,https://www.lcsc.com/product-image/C852845.html?whichImg=0,
-RT0402BRD0771K5L,YAGEO,2,0,Listed,DigiKey,1506,2026-12-23,last month,C852906,https://www.digikey.com/en/products/detail/yageo/RT0402BRD0771K5L/6616462,
+RT0402BRD07665RL,YAGEO,1,0,Listed,LCSC,3800,2026-12-30,today,C852883,https://www.lcsc.com/product-detail/C852883.html,
 RT0402BRD0788K7L,YAGEO,1,0,Listed,DigiKey,29344,2026-12-23,2 months ago,C852939,https://www.digikey.com/en/products/detail/yageo/RT0402BRD0788K7L/1069415,
 SMF6.0A,Littelfuse,1,0,Listed,LCSC,7435,2026-12-23,today,C207260,https://www.lcsc.com/product-image/C207260.html?whichImg=sch,
-SN74HCS74PWR,Texas Instruments,1,0,Listed,LCSC,5,2026-12-23,today,C2866652,https://www.lcsc.com/product-image/C2866652.html,
 SN74LVC1G17DCKR,Texas Instruments,1,0,Listed,LCSC,9890,2026-12-23,today,C10425,https://www.lcsc.com/product-image/C10425.html,Use the TI DCK variant with partial power-down. Check the maker when matching the catalogue.
 SN74LVC1G34DBVR,Texas Instruments,1,0,Listed,LCSC,44620,2026-12-23,today,C840096,https://www.lcsc.com/product-image/C840096.html,
-SN74LVC1G97DCKR,Texas Instruments,1,0,Listed,LCSC,30045,2026-12-23,2 months ago,C30743,https://www.lcsc.com/product-detail/C30743.html?s_z=n_tps709,
 SR1206JR-7T1R5L,YAGEO,1,0,Listed,Mouser,4834,2026-12-23,5 months ago,C7084861,https://my.mouser.com/ProductDetail/YAGEO/SR1206JR-7T1R5L?qs=1mbolxNpo8dI9RgZPec%252BuQ%3D%3D,
 STM32F042C6T6,STMicroelectronics,1,0,Listed,DigiKey,973,2026-12-23,2 months ago,C88447,https://www.digikey.com/en/products/detail/stmicroelectronics/STM32F042C6T6/4815295,Use the LQFP-48 drawing. Verify all four ground pins and SWD resets.
-TLV809EA30DBZR,Texas Instruments,1,0,Listed,DigiKey,15525,2026-12-23,2 months ago,C2860914,https://www.digikey.com/en/products/detail/texas-instruments/TLV809EA30DBZR/11310649,Order DBZ for U8. Do not fit the earlier DCK version.
-TLV9024QDYYRQ1,Texas Instruments,1,0,Listed,LCSC,33,2026-12-23,2 days ago,C20345936,https://www.lcsc.com/product-image/C20345936.html,"Require open-drain output, DYY-14 pinout. Check USB-C thresholds on first article."
+T527M00X0DCH,Allwinner,1,0,Listed,LCSC,51,2026-12-30,today,C28310420,https://www.lcsc.com/product-detail/C28310420.html,"Use the exact M00 ordering suffix and verify pin 1, tray condition, lot traceability and moisture exposure."
+TLV809EA30DBZR,Texas Instruments,1,0,Listed,DigiKey,15525,2026-12-23,2 months ago,C2860914,https://www.digikey.com/en/products/detail/texas-instruments/TLV809EA30DBZR/11310649,Use the DBZ package for U8. Recheck setup stock before ordering.
 TMUX1136DQAR,Texas Instruments,1,0,Listed,LCSC,1242,2026-12-23,today,C1849390,https://www.lcsc.com/product-image/C1849390.html,
 TPD1E01B04DPLR,Texas Instruments,8,0,Listed,LCSC,11115,2026-12-23,today,C1972949,https://www.lcsc.com/product-image/C1972949.html,
 TPD1E10B06DPYR,Texas Instruments,4,0,Listed,LCSC,4170,2026-12-23,today,C48260,https://www.lcsc.com/product-image/C48260.html,
-TPS259474LRPWR,Texas Instruments,3,0,Listed,DigiKey,41665,2026-12-23,3 months ago,C2864845,https://www.digikey.com/en/products/detail/texas-instruments/TPS259474LRPWR/14123976,"Latched circuit breaker. Verify startup current limiting, transient trips and recovery with current-limited sources."
-TPS3700DDCR,Texas Instruments,2,0,Listed,LCSC,9693,2026-12-23,today,C33002,https://www.lcsc.com/product-image/C33002.html,
 TPS3779ADBVT,Texas Instruments,1,0,Listed,Mouser,3121,2026-12-23,2 months ago,C2067172,https://www.mouser.com/en/c/semiconductors/power-management-ics/supervisory-circuits/?mounting+style=SMD%2FSMT&package+%2F+case=SOT-23-6&watchdog+timers=No+Watchdog,Push-pull outputs route to separate U923 inputs. Never tie them together.
-TPS3808EG01DBVR,Texas Instruments,1,0,Listed,LCSC,2597,2026-12-23,today,C33144197,https://www.lcsc.com/product-image/C33144197.html?whichImg=sch,
-TPS389001QDSERQ1,Texas Instruments,1,0,Listed,DigiKey,2830,2026-12-23,2 months ago,C2066939,https://www.digikey.com/en/products/detail/texas-instruments/TPS389001QDSERQ1/9746329,
+TPS389001DSET,Texas Instruments,1,0,Listed,LCSC,133,2026-12-30,today,C2066907,https://www.lcsc.com/product-detail/C2066907.html,"DSE 6-pin standard grade, adjustable 1.15 V SENSE. Do not fit a fixed threshold."
 TPS51206DSQR,Texas Instruments,1,0,Listed,LCSC,121,2026-12-23,today,C88038,https://www.lcsc.com/product-image/C88038.html,
 TPS61230DRCT,Texas Instruments,1,0,Listed,DigiKey,1240,2026-12-23,last month,C544950,https://www.digikey.com/en/products/detail/texas-instruments/TPS61230DRCT/5143384,
 TPS628304ADRLR,Texas Instruments,2,0,Listed,Mouser,2559,2026-12-23,last month,C22428270,https://www.mouser.com/en/ProductDetail/Texas-Instruments/TPS628304ADRLR?qs=Z%252BL2brAPG1LhpYDnJfTnGg%3D%3D,
@@ -135,5 +113,5 @@ USB2514BI-AEZG-TR,Microchip,1,0,Listed,LCSC,4317,2026-12-23,today,C58940,https:/
 USB4105-GF-A,GCT,1,0,Listed,DigiKey,84496,2026-12-23,last month,C3020560,https://www.digikey.com/en/products/detail/gct-emea-ltd/USB4105-GF-A/11198441,LCSC retail indicated zero. Recheck the listed distributor.
 USBLC6-2P6,STMicroelectronics,1,0,Listed,LCSC,37285,2026-12-23,3 days ago,C15999,https://www.lcsc.com/product-image/C15999.html?whichImg=0,
 USBLC6-2SC6,STMicroelectronics,2,0,Listed,LCSC,39715,2026-12-23,today,C7519,https://www.lcsc.com/product-image/C7519.html,
-W395HDC001-A,Fengxiao,1,0,Supplier lead,,,2026-12-23,,,https://www.alibaba.com/product-detail/4-Inch-3-95-Square-LCD_1600816725949.html,"Source separately. Verify panel revision, tail, pinout, backlight limits and sample before bonding."
+W395HDC001-A,Fengxiao,1,0,Supplier lead,,,2026-12-23,,,https://www.alibaba.com/product-detail/4-Inch-3-95-Square-LCD_1600816725949.html,"Source separately. Verify revision, flex, pinout and backlight limits on a sample. Dry-fit the plate and panel without adhesive."
 X322524MOB4SI,YXC,2,0,Listed,LCSC,167275,2026-12-23,2 days ago,C70590,https://www.lcsc.com/product-image/C70590.html?whichImg=0,

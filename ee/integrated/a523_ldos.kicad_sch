@@ -4,12 +4,7 @@
 	(generator_version "10.0")
 	(uuid "433b05de-45b7-57c5-a0a6-1700ed104d6a")
 	(paper "A4")
-	(title_block
-		(title "Blackpants / LDOs and standby power")
-		(rev "D3-02")
-		(company "Rootkit Labs")
-		(date "2026-12-23")
-	)
+	(title_block (title "Blackpants / LDOs and standby power") (date "2026-12-29") (rev "D3-03") (company "Rootkit Labs"))
 	(lib_symbols
 		(symbol "A523Power:VCC_1V8"
 			(power global)
@@ -79,9 +74,7 @@
 			(symbol "VCC_1V8_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27)
-						(xy 0 2.54)
-						(xy 1.27 1.27)
+						(xy -1.27 1.27) (xy 0 2.54) (xy 1.27 1.27)
 					)
 					(stroke
 						(width 0)
@@ -93,8 +86,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -196,9 +188,7 @@
 			(symbol "VCC_3V3_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27)
-						(xy 0 2.54)
-						(xy 1.27 1.27)
+						(xy -1.27 1.27) (xy 0 2.54) (xy 1.27 1.27)
 					)
 					(stroke
 						(width 0)
@@ -210,8 +200,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -313,9 +302,7 @@
 			(symbol "VCC_AVCC_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27)
-						(xy 0 2.54)
-						(xy 1.27 1.27)
+						(xy -1.27 1.27) (xy 0 2.54) (xy 1.27 1.27)
 					)
 					(stroke
 						(width 0)
@@ -327,8 +314,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -430,9 +416,7 @@
 			(symbol "VCC_PL_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27)
-						(xy 0 2.54)
-						(xy 1.27 1.27)
+						(xy -1.27 1.27) (xy 0 2.54) (xy 1.27 1.27)
 					)
 					(stroke
 						(width 0)
@@ -444,8 +428,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -547,9 +530,7 @@
 			(symbol "VCC_PM_1V8_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27)
-						(xy 0 2.54)
-						(xy 1.27 1.27)
+						(xy -1.27 1.27) (xy 0 2.54) (xy 1.27 1.27)
 					)
 					(stroke
 						(width 0)
@@ -561,8 +542,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -664,9 +644,7 @@
 			(symbol "VDD_CPUS_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27)
-						(xy 0 2.54)
-						(xy 1.27 1.27)
+						(xy -1.27 1.27) (xy 0 2.54) (xy 1.27 1.27)
 					)
 					(stroke
 						(width 0)
@@ -678,8 +656,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -781,9 +758,7 @@
 			(symbol "VSYS_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27)
-						(xy 0 2.54)
-						(xy 1.27 1.27)
+						(xy -1.27 1.27) (xy 0 2.54) (xy 1.27 1.27)
 					)
 					(stroke
 						(width 0)
@@ -795,8 +770,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -881,17 +855,15 @@
 					)
 				)
 			)
-			(property "Description" "X-Powers AXP717C PMIC; specify A523 factory configuration"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
+			(property "Description" "X-Powers AXP717C single-cell charger and power management IC"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+			(font (size 1.27 1.27))
+		)
+	)
 			(symbol "AXP717C_1_1"
 				(rectangle
 					(start -20.32 5.08)
@@ -2004,8 +1976,7 @@
 			(symbol "C_Small_0_1"
 				(polyline
 					(pts
-						(xy -1.524 0.508)
-						(xy 1.524 0.508)
+						(xy -1.524 0.508) (xy 1.524 0.508)
 					)
 					(stroke
 						(width 0.3048)
@@ -2017,8 +1988,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 -0.508)
-						(xy 1.524 -0.508)
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
 						(width 0.3048)
@@ -2151,12 +2121,7 @@
 			(symbol "GND_0_1"
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -1.27)
-						(xy 1.27 -1.27)
-						(xy 0 -2.54)
-						(xy -1.27 -1.27)
-						(xy 0 -1.27)
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
 					)
 					(stroke
 						(width 0)
@@ -2189,6 +2154,158 @@
 			)
 			(embedded_fonts no)
 		)
+	)
+	(text "3.3 V  /  IO, PI, PJ and SD"
+		(exclude_from_sim no)
+		(at 182.88 125.73 0)
+		(effects
+			(font (size 1.016 1.016))
+			(justify left top)
+		)
+		(uuid "12b78f7f-3a15-5928-bcb6-a0523331b1bc")
+	)
+	(text "1.8 V  /  MCSI, LVDS0/1, PK and PCIe PHY"
+		(exclude_from_sim no)
+		(at 182.88 105.41 0)
+		(effects
+			(font (size 1.016 1.016))
+			(justify left top)
+		)
+		(uuid "14148467-92a4-5a08-966f-0069cd7fc34a")
+	)
+	(text "off"
+		(exclude_from_sim no)
+		(at 182.88 24.13 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left top)
+		)
+		(uuid "191004fb-d76e-5983-85b4-fe583eb7f70e")
+	)
+	(text "Keep equal-voltage rails separate. Check LVDS0/1 before PD/PJ and keep the eFuse rail on sheet 4 off.\nKeep unused LDO inputs connected and disable their outputs."
+		(exclude_from_sim no)
+		(at 25.4 173.99 0)
+		(effects
+			(font (size 1.016 1.016))
+			(justify left top)
+		)
+		(uuid "1c78bdf1-52b0-5450-b711-df041a896b84")
+	)
+	(text "1.8 V  /  LCD logic, off at reset"
+		(exclude_from_sim no)
+		(at 182.88 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "20178bf7-1ed4-41cb-a8ae-4d4a6b0c15c8")
+	)
+	(text "camera IO / off"
+		(exclude_from_sim no)
+		(at 182.88 34.29 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left top)
+		)
+		(uuid "301e799b-cd27-51a9-8016-c75f20510241")
+	)
+	(text "1.8 V  /  analog, ADC, PLL and DCXO"
+		(exclude_from_sim no)
+		(at 182.88 54.61 0)
+		(effects
+			(font (size 1.016 1.016))
+			(justify left top)
+		)
+		(uuid "31d3db0c-f96c-5712-bf20-08f0725c5c2a")
+	)
+	(text "0.9V / standby CPU + USB"
+		(exclude_from_sim no)
+		(at 182.88 146.05 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left top)
+		)
+		(uuid "47294c4c-8cf2-55bf-855b-d66749adb13e")
+	)
+	(text "3.3 V  /  LCD bias, off at reset"
+		(exclude_from_sim no)
+		(at 182.88 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "480cf9e8-df47-4df3-a426-19b3f3803c94")
+	)
+	(text "3.3V / standby USB + PL"
+		(exclude_from_sim no)
+		(at 182.88 44.45 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left top)
+		)
+		(uuid "77cc4cd6-b0a1-5a5d-af2f-6d06d25c470d")
+	)
+	(text "Wi-Fi IO / off"
+		(exclude_from_sim no)
+		(at 182.88 64.77 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left top)
+		)
+		(uuid "92910f83-bd88-5965-aed6-71cd9b32fb14")
+	)
+	(text "off"
+		(exclude_from_sim no)
+		(at 182.88 95.25 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left top)
+		)
+		(uuid "95ed57e1-ebe1-536e-8c34-f0f8333fef70")
+	)
+	(text "1.8 V  /  PM, AXP323 and U302 enable"
+		(exclude_from_sim no)
+		(at 182.88 74.93 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left top)
+		)
+		(uuid "ad0ecd80-703c-501a-9224-2020725355f4")
+	)
+	(text "off"
+		(exclude_from_sim no)
+		(at 182.88 85.09 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left top)
+		)
+		(uuid "f92139c0-0eda-5fb7-8005-0e5730ef9d51")
+	)
+	(junction
+		(at 129.54 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "09e5f04d-4b48-4c4b-b798-ea4fa4a6cc2a")
 	)
 	(junction
 		(at 48.26 106.68)
@@ -2244,11 +2361,6 @@
 		(color 0 0 0 0)
 		(uuid "e4f39c46-af0c-58cc-a05e-17886663b0f0")
 	)
-	(junction
-		(at 129.54 116.84)
-		(diameter 0)
-		(uuid "09e5f04d-4b48-4c4b-b798-ea4fa4a6cc2a")
-	)
 	(no_connect
 		(at 101.6 96.52)
 		(uuid "26f89aa7-6a7b-4e38-81ac-1d1748e73622")
@@ -2271,8 +2383,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 66.04)
-			(xy 39.37 60.96)
+			(xy 39.37 66.04) (xy 39.37 60.96)
 		)
 		(stroke
 			(width 0)
@@ -2282,8 +2393,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 152.4)
-			(xy 129.54 153.67)
+			(xy 129.54 152.4) (xy 129.54 153.67)
 		)
 		(stroke
 			(width 0)
@@ -2293,8 +2403,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 132.08)
-			(xy 129.54 133.35)
+			(xy 129.54 132.08) (xy 129.54 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2304,8 +2413,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 25.4)
-			(xy 50.8 25.4)
+			(xy 39.37 25.4) (xy 50.8 25.4)
 		)
 		(stroke
 			(width 0)
@@ -2315,8 +2423,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 106.68)
-			(xy 50.8 106.68)
+			(xy 48.26 106.68) (xy 50.8 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2326,8 +2433,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 66.04)
-			(xy 48.26 68.58)
+			(xy 48.26 66.04) (xy 48.26 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2337,8 +2443,17 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 66.04)
-			(xy 50.8 66.04)
+			(xy 129.54 116.84) (xy 154.94 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50f96856-dc05-4b75-98c4-5b145b7ce700")
+	)
+	(wire
+		(pts
+			(xy 48.26 66.04) (xy 50.8 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2348,8 +2463,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 25.4)
-			(xy 39.37 20.32)
+			(xy 39.37 25.4) (xy 39.37 20.32)
 		)
 		(stroke
 			(width 0)
@@ -2359,8 +2473,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 50.8)
-			(xy 129.54 52.07)
+			(xy 129.54 50.8) (xy 129.54 52.07)
 		)
 		(stroke
 			(width 0)
@@ -2370,8 +2483,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 127)
-			(xy 129.54 127)
+			(xy 101.6 127) (xy 129.54 127)
 		)
 		(stroke
 			(width 0)
@@ -2381,8 +2493,17 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 76.2)
-			(xy 129.54 76.2)
+			(xy 101.6 137.16) (xy 129.54 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "699c88fb-e0d4-4d9c-8104-94c016cfe175")
+	)
+	(wire
+		(pts
+			(xy 101.6 76.2) (xy 129.54 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2392,8 +2513,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 45.72)
-			(xy 129.54 45.72)
+			(xy 101.6 45.72) (xy 129.54 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2403,8 +2523,17 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 111.76)
-			(xy 129.54 113.03)
+			(xy 129.54 142.24) (xy 129.54 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81d13c51-6012-482f-8eff-f40c91c1cef3")
+	)
+	(wire
+		(pts
+			(xy 129.54 111.76) (xy 129.54 113.03)
 		)
 		(stroke
 			(width 0)
@@ -2414,8 +2543,27 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 106.68)
-			(xy 39.37 101.6)
+			(xy 101.6 116.84) (xy 129.54 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "928e7606-7948-4efe-ae32-08de0c90a2d8")
+	)
+	(wire
+		(pts
+			(xy 129.54 137.16) (xy 154.94 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "948fb934-2a9c-4e26-9a70-97f3dedea254")
+	)
+	(wire
+		(pts
+			(xy 39.37 106.68) (xy 39.37 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2425,8 +2573,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 147.32)
-			(xy 129.54 147.32)
+			(xy 101.6 147.32) (xy 129.54 147.32)
 		)
 		(stroke
 			(width 0)
@@ -2436,8 +2583,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 106.68)
-			(xy 154.94 106.68)
+			(xy 129.54 106.68) (xy 154.94 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2447,8 +2593,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 106.68)
-			(xy 48.26 109.22)
+			(xy 48.26 106.68) (xy 48.26 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2458,8 +2603,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 55.88)
-			(xy 129.54 55.88)
+			(xy 101.6 55.88) (xy 129.54 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2469,8 +2613,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 55.88)
-			(xy 154.94 55.88)
+			(xy 129.54 55.88) (xy 154.94 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2480,8 +2623,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 114.3)
-			(xy 48.26 115.57)
+			(xy 48.26 114.3) (xy 48.26 115.57)
 		)
 		(stroke
 			(width 0)
@@ -2491,8 +2633,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 60.96)
-			(xy 129.54 62.23)
+			(xy 129.54 60.96) (xy 129.54 62.23)
 		)
 		(stroke
 			(width 0)
@@ -2502,8 +2643,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 27.94)
-			(xy 48.26 25.4)
+			(xy 48.26 27.94) (xy 48.26 25.4)
 		)
 		(stroke
 			(width 0)
@@ -2513,8 +2653,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 66.04)
-			(xy 48.26 66.04)
+			(xy 39.37 66.04) (xy 48.26 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2524,8 +2663,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 73.66)
-			(xy 48.26 74.93)
+			(xy 48.26 73.66) (xy 48.26 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2535,8 +2673,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 147.32)
-			(xy 154.94 147.32)
+			(xy 129.54 147.32) (xy 154.94 147.32)
 		)
 		(stroke
 			(width 0)
@@ -2546,8 +2683,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 106.68)
-			(xy 129.54 106.68)
+			(xy 101.6 106.68) (xy 129.54 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2557,8 +2693,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 33.02)
-			(xy 48.26 34.29)
+			(xy 48.26 33.02) (xy 48.26 34.29)
 		)
 		(stroke
 			(width 0)
@@ -2568,8 +2703,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 45.72)
-			(xy 154.94 45.72)
+			(xy 129.54 45.72) (xy 154.94 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2579,8 +2713,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 76.2)
-			(xy 154.94 76.2)
+			(xy 129.54 76.2) (xy 154.94 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2590,8 +2723,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 127)
-			(xy 154.94 127)
+			(xy 129.54 127) (xy 154.94 127)
 		)
 		(stroke
 			(width 0)
@@ -2601,8 +2733,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 106.68)
-			(xy 48.26 106.68)
+			(xy 39.37 106.68) (xy 48.26 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2612,176 +2743,23 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 81.28)
-			(xy 129.54 82.55)
+			(xy 129.54 121.92) (xy 129.54 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef9deae1-b543-461b-8e70-470b166c6306")
+	)
+	(wire
+		(pts
+			(xy 129.54 81.28) (xy 129.54 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "efd35625-2e71-5b58-a908-0ce3d1143e28")
-	)
-	(wire
-		(pts
-			(xy 101.6 137.16)
-			(xy 129.54 137.16)
-		)
-		(uuid "699c88fb-e0d4-4d9c-8104-94c016cfe175")
-	)
-	(wire
-		(pts
-			(xy 129.54 137.16)
-			(xy 154.94 137.16)
-		)
-		(uuid "948fb934-2a9c-4e26-9a70-97f3dedea254")
-	)
-	(wire
-		(pts
-			(xy 129.54 142.24)
-			(xy 129.54 143.51)
-		)
-		(uuid "81d13c51-6012-482f-8eff-f40c91c1cef3")
-	)
-	(wire
-		(pts
-			(xy 101.6 116.84)
-			(xy 129.54 116.84)
-		)
-		(uuid "928e7606-7948-4efe-ae32-08de0c90a2d8")
-	)
-	(wire
-		(pts
-			(xy 129.54 116.84)
-			(xy 154.94 116.84)
-		)
-		(uuid "50f96856-dc05-4b75-98c4-5b145b7ce700")
-	)
-	(wire
-		(pts
-			(xy 129.54 121.92)
-			(xy 129.54 123.19)
-		)
-		(uuid "ef9deae1-b543-461b-8e70-470b166c6306")
-	)
-	(text "3.3V / IO + SD"
-		(at 182.88 125.73 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left top)
-		)
-		(uuid "12b78f7f-3a15-5928-bcb6-a0523331b1bc")
-	)
-	(text "1.8V / eFuse + MCSI + MIPI"
-		(at 182.88 105.41 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left top)
-		)
-		(uuid "14148467-92a4-5a08-966f-0069cd7fc34a")
-	)
-	(text "off"
-		(at 182.88 24.13 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left top)
-		)
-		(uuid "191004fb-d76e-5983-85b4-fe583eb7f70e")
-	)
-	(text "Keep equal-voltage rails separate: they have different startup / sleep behavior.\nUnloaded LDO inputs remain connected. Leave unused outputs disabled in firmware."
-		(at 25.4 173.99 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left top)
-		)
-		(uuid "1c78bdf1-52b0-5450-b711-df041a896b84")
-	)
-	(text "camera IO / off"
-		(at 182.88 34.29 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left top)
-		)
-		(uuid "301e799b-cd27-51a9-8016-c75f20510241")
-	)
-	(text "1.8V / analog + PLL + DCXO"
-		(at 182.88 54.61 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left top)
-		)
-		(uuid "31d3db0c-f96c-5712-bf20-08f0725c5c2a")
-	)
-	(text "0.9V / standby CPU + USB"
-		(at 182.88 146.05 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left top)
-		)
-		(uuid "47294c4c-8cf2-55bf-855b-d66749adb13e")
-	)
-	(text "3.3V / standby USB + PL"
-		(at 182.88 44.45 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left top)
-		)
-		(uuid "77cc4cd6-b0a1-5a5d-af2f-6d06d25c470d")
-	)
-	(text "Wi-Fi IO / off"
-		(at 182.88 64.77 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left top)
-		)
-		(uuid "92910f83-bd88-5965-aed6-71cd9b32fb14")
-	)
-	(text "off"
-		(at 182.88 95.25 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left top)
-		)
-		(uuid "95ed57e1-ebe1-536e-8c34-f0f8333fef70")
-	)
-	(text "1.8 V  /  PM, AXP323 and U302 enable"
-		(at 182.88 74.93 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left top)
-		)
-		(uuid "ad0ecd80-703c-501a-9224-2020725355f4")
-	)
-	(text "off"
-		(at 182.88 85.09 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left top)
-		)
-		(uuid "f92139c0-0eda-5fb7-8005-0e5730ef9d51")
 	)
 	(global_label "VCC_LCD"
 		(shape output)
@@ -2793,6 +2771,17 @@
 			(justify left)
 		)
 		(uuid "4893b37e-fdc4-4af7-a05a-1405602ca24b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.94 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(global_label "VDDI_LCD"
 		(shape output)
@@ -2804,24 +2793,27 @@
 			(justify left)
 		)
 		(uuid "f8462956-7ca6-4638-8d78-0fb9de23b4b8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.94 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
-	
-  (text "1.8 V  /  LCD logic, off at reset"
-    (at 182.88 115.57 0)
-    (effects (font (size 1.27 1.27)) (justify left top))
-    (uuid "20178bf7-1ed4-41cb-a8ae-4d4a6b0c15c8")
-  )
-  (text "3.3 V  /  LCD bias, off at reset"
-    (at 182.88 135.89 0)
-    (effects (font (size 1.27 1.27)) (justify left top))
-    (uuid "480cf9e8-df47-4df3-a426-19b3f3803c94")
-  )(symbol
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 129.54 78.74 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "014c15f3-babd-5073-bc91-d5016d2b7f1f")
 		(property "Reference" "C528"
@@ -2909,6 +2901,8 @@
 		(property "LCSC" "C107369"
 			(at 129.54 78.74 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2918,6 +2912,8 @@
 		(property "MPN" "CL05A225KP5NSNC"
 			(at 129.54 78.74 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2927,14 +2923,14 @@
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 129.54 78.74 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "b56213da-c55c-4b25-9428-50047b2222a0")
 		)
@@ -2954,9 +2950,11 @@
 		(lib_id "power:GND")
 		(at 129.54 52.07 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "0787f603-ef70-59f0-b1a4-5f9e9cb43bb1")
 		(property "Reference" "#PWR093828017"
@@ -3011,8 +3009,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "fdff8278-0c2e-4455-9682-3f10aa5cdad1")
 		)
@@ -3029,9 +3025,11 @@
 		(lib_id "A523Power:VCC_1V8")
 		(at 154.94 106.68 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "165e2a26-7038-523a-8dc0-1eeff365e273")
 		(property "Reference" "#PWR0164778611"
@@ -3085,8 +3083,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "b5e7b26c-e50b-4eb2-b556-c8eefcb392c1")
 		)
@@ -3103,9 +3099,11 @@
 		(lib_id "Device:C_Small")
 		(at 129.54 58.42 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "1abd9340-1785-5e22-9f1d-ae2e2a8e1a40")
 		(property "Reference" "C526"
@@ -3193,6 +3191,8 @@
 		(property "LCSC" "C107369"
 			(at 129.54 58.42 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3202,6 +3202,8 @@
 		(property "MPN" "CL05A225KP5NSNC"
 			(at 129.54 58.42 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3211,14 +3213,14 @@
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 129.54 58.42 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "80727a6b-1513-4c4b-aa76-124f23ecae5a")
 		)
@@ -3238,9 +3240,11 @@
 		(lib_id "A523Power:VCC_AVCC")
 		(at 154.94 55.88 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "228e73fd-5baa-5b4a-b4d7-73eaaf1e943c")
 		(property "Reference" "#PWR0292065852"
@@ -3294,8 +3298,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "22d7881b-dc62-417a-b853-25107cd4f41f")
 		)
@@ -3312,9 +3314,11 @@
 		(lib_id "Device:C_Small")
 		(at 129.54 109.22 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "24f8008c-62da-59b5-bb43-98ad7b8deebf")
 		(property "Reference" "C531"
@@ -3402,6 +3406,8 @@
 		(property "LCSC" "C107369"
 			(at 129.54 109.22 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3411,6 +3417,8 @@
 		(property "MPN" "CL05A225KP5NSNC"
 			(at 129.54 109.22 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3420,14 +3428,14 @@
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 129.54 109.22 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "72711f37-5aec-4b75-978d-35dc5352ed0e")
 		)
@@ -3444,13 +3452,151 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 129.54 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "36d573ab-cafa-492a-a910-40fb4ce3187f")
+		(property "Reference" "C534"
+			(at 135.255 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 135.255 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 129.54 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 129.54 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 129.54 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C368809"
+			(at 129.54 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A475KP5NRNC"
+			(at 129.54 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 129.54 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "10V"
+			(at 129.54 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1fcec94f-cea0-4c58-8c9b-8ee55683943b")
+		)
+		(pin "2"
+			(uuid "971eb225-0c9a-4c92-a8de-7c0f6315fe30")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/4d0d9165-2825-4821-9c47-f59b63b9c59d"
+					(reference "C534")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 48.26 34.29 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e7c98da-06c4-5031-9a77-c1c37f75e051")
 		(property "Reference" "#PWR0428210257"
@@ -3505,8 +3651,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "f1930eef-4d94-44fc-a9d8-1ece2880d61d")
 		)
@@ -3523,9 +3667,11 @@
 		(lib_id "AXP:AXP717C")
 		(at 76.2 25.4 0)
 		(unit 3)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "450b242f-580e-57ea-bca2-57d0b7504a33")
 		(property "Reference" "U501"
@@ -3570,29 +3716,29 @@
 				)
 			)
 		)
-		(property "Description" "X-Powers AXP717C PMIC; specify A523 factory configuration"
-			(at 76.2 17.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
+		(property "Description" "X-Powers AXP717C single-cell charger and power management IC"
+		(at 76.2 17.78 0)
+		(hide yes)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font (size 1.016 1.016))
 		)
-		(property "Assembly" "Confirm A523 single-cell OTP settings, TS, rail sequence and USB input limits before use."
-			(at 76.2 25.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+	)
+		(property "Assembly" "Confirm the T527 single-cell factory settings, TS input, USB current limit and power sequence before assembly."
+		(at 76.2 25.4 0)
+		(hide yes)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font (size 1.27 1.27))
 		)
+	)
 		(property "LCSC" "C45360049"
 			(at 76.2 25.4 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3602,6 +3748,8 @@
 		(property "MPN" "AXP717C"
 			(at 76.2 25.4 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3611,14 +3759,14 @@
 		(property "Manufacturer" "X-Powers"
 			(at 76.2 25.4 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "15"
 			(uuid "51071abf-5b29-477c-a271-f663b36050bd")
 		)
@@ -3791,9 +3939,11 @@
 		(lib_id "A523Power:VDD_CPUS")
 		(at 154.94 147.32 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a00af9c-66e1-584d-b66c-d9e373034e0f")
 		(property "Reference" "#PWR0525676047"
@@ -3847,8 +3997,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "36555d3a-a198-402b-b661-5ffe669bef53")
 		)
@@ -3865,9 +4013,11 @@
 		(lib_id "A523Power:VCC_PM_1V8")
 		(at 154.94 76.2 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e495455-20ae-53db-9cc6-20b889370960")
 		(property "Reference" "#PWR033781600"
@@ -3921,8 +4071,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "10efe745-5199-4c0e-9eda-2457a9f8af12")
 		)
@@ -3939,9 +4087,11 @@
 		(lib_id "A523Power:VSYS")
 		(at 39.37 60.96 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "5807bea6-0003-5f32-8c01-7a039d51422c")
 		(property "Reference" "#PWR0541423148"
@@ -3995,8 +4145,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "36e6485c-faf9-479a-96af-9717122cf90d")
 		)
@@ -4010,13 +4158,151 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 129.54 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5afe1299-de9d-4aec-95df-e65597438369")
+		(property "Reference" "C532"
+			(at 132.3975 118.4275 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 132.3975 120.9675 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 129.54 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 129.54 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 129.54 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C368809"
+			(at 129.54 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A475KP5NRNC"
+			(at 129.54 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 129.54 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "10V"
+			(at 129.54 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "01ab1fe3-a949-4426-a2e6-63062c5c9a0b")
+		)
+		(pin "2"
+			(uuid "3cea31dd-39de-475d-b178-84249906eaef")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/4d0d9165-2825-4821-9c47-f59b63b9c59d"
+					(reference "C532")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 48.26 115.57 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e2a0aa0-6320-511b-a07e-74b435c2d85e")
 		(property "Reference" "#PWR0967582814"
@@ -4071,8 +4357,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "b4b0ce7f-c95f-4f1d-a463-030f77695f7a")
 		)
@@ -4090,9 +4374,11 @@
 		(at 48.26 30.48 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "64d9f017-9048-5c12-8bad-99813a868747")
 		(property "Reference" "C520"
@@ -4180,6 +4466,8 @@
 		(property "LCSC" "C52923"
 			(at 48.26 30.48 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4189,6 +4477,8 @@
 		(property "MPN" "CL05A105KA5NQNC"
 			(at 48.26 30.48 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4198,14 +4488,14 @@
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 48.26 30.48 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "091e31d7-347f-415f-9bfe-6e37ce0af8e4")
 		)
@@ -4226,9 +4516,11 @@
 		(at 48.26 71.12 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c6e767d-0ee4-5ed5-94c6-8462a97ab3d4")
 		(property "Reference" "C521"
@@ -4316,6 +4608,8 @@
 		(property "LCSC" "C52923"
 			(at 48.26 71.12 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4325,6 +4619,8 @@
 		(property "MPN" "CL05A105KA5NQNC"
 			(at 48.26 71.12 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4334,14 +4630,14 @@
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 48.26 71.12 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "0e28080f-f02a-4b52-b17d-ca538a66e5a5")
 		)
@@ -4361,9 +4657,11 @@
 		(lib_id "power:GND")
 		(at 129.54 133.35 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d36ff48-295f-5cbc-a412-5990753ad18c")
 		(property "Reference" "#PWR0424201100"
@@ -4418,8 +4716,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "8f378aba-c90a-4520-a1f7-35d2c70444f8")
 		)
@@ -4434,12 +4730,92 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 129.54 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7847c26e-a328-4952-8ed1-59266201da8e")
+		(property "Reference" "#PWR06002"
+			(at 129.54 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 129.54 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 129.54 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c7e3a984-d9d2-4297-9d40-a5ab4e272382")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/4d0d9165-2825-4821-9c47-f59b63b9c59d"
+					(reference "#PWR06002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 48.26 74.93 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e628dba-de87-5bd5-b640-61d469874ca8")
 		(property "Reference" "#PWR0872547496"
@@ -4494,8 +4870,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "d549fd0a-1bba-4f91-98c0-b72cd679ada4")
 		)
@@ -4512,9 +4886,11 @@
 		(lib_id "Device:C_Small")
 		(at 129.54 149.86 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "7f1f18d9-8960-5c51-992b-755fec5ff7ba")
 		(property "Reference" "C535"
@@ -4602,6 +4978,8 @@
 		(property "LCSC" "C107369"
 			(at 129.54 149.86 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4611,6 +4989,8 @@
 		(property "MPN" "CL05A225KP5NSNC"
 			(at 129.54 149.86 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4620,14 +5000,14 @@
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 129.54 149.86 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "4f69e721-cf23-4881-9eac-e5389837740e")
 		)
@@ -4647,9 +5027,11 @@
 		(lib_id "power:GND")
 		(at 129.54 82.55 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "88036470-6e83-5877-b924-144bdce59c1f")
 		(property "Reference" "#PWR0232824351"
@@ -4704,8 +5086,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "866b8693-18bf-490b-9271-2c45b14cc64a")
 		)
@@ -4719,12 +5099,92 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 129.54 129.54 0)
+		(lib_id "power:GND")
+		(at 129.54 143.51 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8e1515c4-f369-4fa7-8793-12cae29da788")
+		(property "Reference" "#PWR06001"
+			(at 129.54 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 129.54 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 129.54 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "69134cbc-d6b2-462f-8fbe-2ab59b39c1c5")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/4d0d9165-2825-4821-9c47-f59b63b9c59d"
+					(reference "#PWR06001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 129.54 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "a399c914-2d6c-5f6c-b33d-d14505157f3e")
 		(property "Reference" "C533"
@@ -4812,6 +5272,8 @@
 		(property "LCSC" "C368809"
 			(at 129.54 129.54 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4821,6 +5283,8 @@
 		(property "MPN" "CL05A475KP5NRNC"
 			(at 129.54 129.54 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4830,14 +5294,14 @@
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 129.54 129.54 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "c189402a-1b39-4d1b-a799-93a8530272e5")
 		)
@@ -4857,9 +5321,11 @@
 		(lib_id "A523Power:VSYS")
 		(at 39.37 20.32 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "b9cb59ac-f22c-5165-8521-05c8421eeda6")
 		(property "Reference" "#PWR0567237542"
@@ -4913,8 +5379,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "37dfffdb-586c-4103-a5ce-b45e736d71aa")
 		)
@@ -4932,9 +5396,11 @@
 		(at 48.26 111.76 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "c1a06d01-5334-5a3f-95b2-c6e22ed5fb4e")
 		(property "Reference" "C522"
@@ -5022,6 +5488,8 @@
 		(property "LCSC" "C52923"
 			(at 48.26 111.76 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5031,6 +5499,8 @@
 		(property "MPN" "CL05A105KA5NQNC"
 			(at 48.26 111.76 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5040,14 +5510,14 @@
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 48.26 111.76 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "383603a0-085b-4785-a4f2-faaca7328e0b")
 		)
@@ -5067,9 +5537,11 @@
 		(lib_id "A523Power:VCC_PL")
 		(at 154.94 45.72 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4dcffe5-5bf8-5552-8026-eeedb4360286")
 		(property "Reference" "#PWR0995002502"
@@ -5123,8 +5595,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "52718f95-0c45-4e82-9607-fc064cebf0f7")
 		)
@@ -5141,9 +5611,11 @@
 		(lib_id "power:GND")
 		(at 129.54 62.23 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "c5c7c8a2-eb1a-506e-a966-83dbb2eb61a1")
 		(property "Reference" "#PWR0310675361"
@@ -5198,8 +5670,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "a86daf9e-d61d-4588-bec1-32fed6c5c571")
 		)
@@ -5216,9 +5686,11 @@
 		(lib_id "power:GND")
 		(at 129.54 113.03 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "d71f90b5-e71f-5c94-bf1d-0ed40687bf0a")
 		(property "Reference" "#PWR0707978506"
@@ -5273,8 +5745,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "01f478a5-13c5-4628-9d26-feb4831c3809")
 		)
@@ -5291,9 +5761,11 @@
 		(lib_id "Device:C_Small")
 		(at 129.54 48.26 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "e434b5ff-79c8-5a76-9170-4facd6ed6501")
 		(property "Reference" "C525"
@@ -5381,6 +5853,8 @@
 		(property "LCSC" "C368809"
 			(at 129.54 48.26 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5390,6 +5864,8 @@
 		(property "MPN" "CL05A475KP5NRNC"
 			(at 129.54 48.26 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5399,14 +5875,14 @@
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 129.54 48.26 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "35629586-80b9-403d-8cb1-04eaac2842cf")
 		)
@@ -5426,9 +5902,11 @@
 		(lib_id "A523Power:VSYS")
 		(at 39.37 101.6 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "efa39caf-f4aa-5bd7-9f1b-5637128a3623")
 		(property "Reference" "#PWR0807795235"
@@ -5482,8 +5960,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "1827968d-6a26-4d99-8d8f-ac0588cd2c36")
 		)
@@ -5500,9 +5976,11 @@
 		(lib_id "A523Power:VCC_3V3")
 		(at 154.94 127 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "f228ff74-4915-5822-ab1a-fe9988027197")
 		(property "Reference" "#PWR0915238295"
@@ -5556,8 +6034,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "e44c2fa7-4d0b-4e7f-b506-660f9a3211ef")
 		)
@@ -5574,9 +6050,11 @@
 		(lib_id "power:GND")
 		(at 129.54 153.67 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "f46f005b-24ca-5547-9d8a-ff1576887d76")
 		(property "Reference" "#PWR0439891318"
@@ -5631,8 +6109,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "e568c131-1cad-4502-a9c7-d183a8c0b86c")
 		)
@@ -5640,344 +6116,6 @@
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/4d0d9165-2825-4821-9c47-f59b63b9c59d"
 					(reference "#PWR0439891318")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 129.54 139.7 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "36d573ab-cafa-492a-a910-40fb4ce3187f")
-		(property "Reference" "C534"
-			(at 135.255 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7uF"
-			(at 135.255 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 129.54 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 129.54 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Dielectric" "X5R"
-			(at 129.54 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C368809"
-			(at 129.54 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05A475KP5NRNC"
-			(at 129.54 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 129.54 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "10V"
-			(at 129.54 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/4d0d9165-2825-4821-9c47-f59b63b9c59d"
-					(reference "C534")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 129.54 143.51 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8e1515c4-f369-4fa7-8793-12cae29da788")
-		(property "Reference" "#PWR06001"
-			(at 129.54 149.86 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 129.54 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 143.51 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 143.51 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 143.51 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/4d0d9165-2825-4821-9c47-f59b63b9c59d"
-					(reference "#PWR06001")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 129.54 119.38 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "5afe1299-de9d-4aec-95df-e65597438369")
-		(property "Reference" "C532"
-			(at 132.3975 118.4275 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7uF"
-			(at 132.3975 120.9675 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 129.54 119.38 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 119.38 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 129.54 119.38 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Dielectric" "X5R"
-			(at 129.54 119.38 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C368809"
-			(at 129.54 119.38 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05A475KP5NRNC"
-			(at 129.54 119.38 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 129.54 119.38 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "10V"
-			(at 129.54 119.38 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/4d0d9165-2825-4821-9c47-f59b63b9c59d"
-					(reference "C532")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 129.54 123.19 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "7847c26e-a328-4952-8ed1-59266201da8e")
-		(property "Reference" "#PWR06002"
-			(at 129.54 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 129.54 127 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 123.19 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 123.19 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 123.19 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/4d0d9165-2825-4821-9c47-f59b63b9c59d"
-					(reference "#PWR06002")
 					(unit 1)
 				)
 			)

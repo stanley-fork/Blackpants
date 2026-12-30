@@ -1,17 +1,16 @@
 Reference,Population,Schematic note
-BT1,Fit,Fit without a cell. Test with a current-limited emulator and check TH902 retention. Fit TH901 for PMIC monitoring.
-BT2,Fit,Fit without a cell. Test with a current-limited emulator and check TH903 retention. Check post clearance to the dome sheet.
+BT1,Fit,Leave both holders empty for assembly. Secure insulated TH901 against BT1. Use only a matched pair at equal voltage after qualification.
+BT2,Fit,Leave both holders empty for assembly. Check the post clearance under the dome sheet. Use only a matched pair at equal voltage after qualification.
 C701,DNP,DNP until RF matching on the final stack.
 C702,DNP,DNP until RF matching on the final stack.
 D701,DNP,Leave open until RF and ESD qualification. Check installed capacitance and matching.
 DS801,Fit,Install after reflow
-F1,Fit,Inspect for open circuit and rule out a downstream fault before replacing a blown fuse.
-F2,Fit,Inspect for open circuit and rule out a downstream fault before replacing a blown fuse.
+F1,Fit,2.5 A non-resetting. Remove both cells and USB before servicing. The 200 ohm link remains after a fuse opens.
+F2,Fit,2.5 A non-resetting. Remove both cells and USB before servicing. The 200 ohm link remains after a fuse opens.
+J105,Fit,"Verify the (21) lot against the DM3AT lands, entry height and switch before assembly. Pins 9 and 10 must close with card inserted."
 R5,DNP,DNP. Hub has an internal 1 MΩ bias resistor.
 R719,Fit,Zero-ohm link in the path from U701 RTS to the PG9 CTS input.
 TH901,Fit,"10 kΩ at 25 °C, B25/50 3450 K. Sleeve leads and thermally bond the insulated sensor to BT1. Verify TS thresholds before charging."
-TH902,Fit,Sleeve both leads and add strain relief. Thermally couple the insulated bead to BT1 without contacting either terminal. Verify the charging temperature window.
-TH903,Fit,Sleeve both leads and add strain relief. Thermally couple the insulated bead to BT2 without contacting either terminal. Verify the charging temperature window.
-U501,Fit,"Confirm A523 single-cell OTP settings, TS, rail sequence and USB input limits before use."
-U502,Fit,"Require A523 EN mode, 1.8 V RTCLDO always on and approved DCDC1 plus DCDC2 dual-phase startup. Verify settings before population."
-U701,Fit,Fit FCS950RACMD. Pin 1 is the top left land on the antenna side. Keep the center free of paste.
+U501,Fit,"Confirm the T527 single-cell factory settings, TS input, USB current limit and power sequence before assembly."
+U502,Fit,"Confirm EN startup, 1.8 V RTCLDO always on and dual-phase DCDC1 and DCDC2 at startup. Set ALDO1 to 1.8 V and keep it off except during T527 eFuse programming."
+U701,Fit,Fit only the single-antenna FCS960KAAMD. Pin 1 at upper left. Keep the center free of paste. Leave pin 32 open.

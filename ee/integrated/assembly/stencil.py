@@ -15,7 +15,7 @@ from shapely.affinity import rotate, translate
 # J4/J5 have two stakes each. USB-C has four plus coincident VBUS and GND pads.
 STAKES = {"J101": 4, "J4": 2, "J5": 2}
 HOLDERS = {"BT1", "BT2"}
-POST_REFLOW = HOLDERS | {"TH901", "TH902", "TH903", "J701", "DS801"}
+POST_REFLOW = HOLDERS | {"TH901", "J701", "DS801"}
 PASTE = {"top": ("F_Paste.gtp", "Top"), "bottom": ("B_Paste.gbp", "Bot")}
 ROUND_RECT = "78ea2da1c831b912aac7b862a7a0c5b5244739715d6569e28b7c6f840d601a07"
 
@@ -248,13 +248,19 @@ def prepare(source, side, placed, omitted, drills):
         "J4": 4,
         "J5": 4,
         "J301": 206,
-        "U201": 522,
+        "U201": 664,
         "U303": 11,
         "U701": 44,
         "J801": 32,
         "D801": 2,
         "U801": 6,
         "U802": 5,
+        "U924": 4,
+        "U925": 4,
+        "Q907": 3,
+        "Q908": 3,
+        "F1": 2,
+        "F2": 2,
     }.items():
         if k in placed:
             require(counts[k] == n, f"Check stencil for {k}")
@@ -262,7 +268,6 @@ def prepare(source, side, placed, omitted, drills):
 
 
 def inspect(objs, tree, drops):
-    # Compound pads on RPW ICs print as one shape at each corner.
     groups = defaultdict(list)
     for o in objs:
         groups[o.ref].append(o.polygon)
@@ -271,7 +276,7 @@ def inspect(objs, tree, drops):
         geom = union_all(polys)
         parts = [geom] if geom.geom_type == "Polygon" else list(geom.geoms)
         require(
-            len(polys) - len(parts) == (4 if ref in {"U910", "U911", "U912"} else 0),
+            len(polys) == len(parts),
             f"Unexpected paste overlap at {ref}",
         )
         cuts.extend((ref, g) for g in parts)

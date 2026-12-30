@@ -1,4 +1,4 @@
-"""Cross-check procurement data against the dated D3-02 population."""
+"""Cross-check procurement data against the dated D3-03 population."""
 
 import unittest
 from collections import Counter, defaultdict
@@ -49,7 +49,7 @@ class Sourcing(unittest.TestCase):
                 for src in (row, self.units[mpn]):
                     self.assertEqual(int(src[name + " per board"]), len(refs))
                 counts[key] += len(refs)
-        self.assertEqual(counts, {"Fit": 528, "DNP": 7})
+        self.assertEqual(counts, {"Fit": 449, "DNP": 8})
 
     def test_no_conflated_ratings(self):
         by_group = {}
@@ -66,27 +66,49 @@ class Sourcing(unittest.TestCase):
             "C553": "C318563",
             "C505": "C962136",
             "R501": "C25879",
+            "R37": "C25744",
+            "R38": "C25744",
             "R338": "C326602",
             "J801": "C262645",
             "J701": "C496551",
-            "U919": "C20345936",
+            "F1": "C178979",
+            "F2": "C178979",
+            "R901": "C17901",
+            "R902": "C17901",
+            "D913": "C2128",
+            "D914": "C2128",
+            "Q907": "C20917",
+            "Q908": "C20917",
+            "U924": "C92243",
+            "U925": "C92243",
             "U1": "C88447",
             "U102": "C10425",
-            "U910": "C2864845",
-            "U911": "C2864845",
-            "U912": "C2864845",
             "U922": "C2067172",
             "U923": "C554948",
             "R346": "C2144832",
             "R336": "C858575",
             "L302": "C7295738",
-            "L501": "C48888308",
+            "L501": "C55562686",
+            "L502": "C48888308",
+            "L503": "C48888308",
+            "R109": "C11702",
+            "R352": "C852883",
+            "R334": "C2693059",
+            "R335": "C852332",
+            "J301": "C5379045",
+            "U201": "C28310420",
+            "U304": "C2066907",
+            "U701": "C56665006",
+            "J105": "C49260564",
+            "C703": "C16780",
+            "C708": "C52923",
+            **{f"R{i}": "C473048" for i in (710, 711, 712, 713, 714, 721)},
         }.items():
             self.assertEqual(self.bill[ref]["LCSC"], code)
         self.assertIn("DS801", POST_REFLOW)
         self.assertEqual(self.bill["DS801"]["MPN"], "W395HDC001-A")
         self.assertEqual(
-            {r for r, row in self.bill.items() if not row["LCSC"]}, {"U201", "DS801"}
+            {r for r, row in self.bill.items() if not row["LCSC"]}, {"DS801"}
         )
 
     def test_five_board_assembly(self):
@@ -94,23 +116,27 @@ class Sourcing(unittest.TestCase):
         cpl = read(HERE / "jlcpcb/2r/jlc-cpl.csv")
         side = {p["Designator"]: p["Layer"] for p in cpl}
         self.assertEqual(len(cpl), len(side))
-        self.assertEqual(Counter(side.values()), {"top": 279, "bottom": 242})
-        self.assertEqual(side.pop("U201"), "bottom")
+        self.assertEqual(Counter(side.values()), {"top": 246, "bottom": 198})
+        self.assertEqual(side["C502"], "bottom")
+        self.assertEqual(side["C236"], "bottom")
+        self.assertEqual(side["C237"], "bottom")
+        for r in ("C213", "C218", "C219", "C227", "C246"):
+            self.assertEqual(side[r], "top")
+        self.assertEqual(side["U201"], "bottom")
+        self.assertEqual(side["J301"], "bottom")
         cost = Decimal(0)
         shared = 0
+        short = {}
         for mpn, row in self.stock.items():
             fitted = int(row["Fitted per board"])
             refs = set(row["Fitted references"].split())
             if not fitted:
                 self.assertEqual(row["Process"], "DNP")
-            elif refs == {"U201"}:
-                self.assertEqual(row["Process"], "Customer supplied")
             elif refs <= POST_REFLOW:
                 self.assertEqual(row["Process"], "After reflow")
             else:
                 self.assertFalse(refs & POST_REFLOW, mpn)
                 self.assertEqual(row["Process"], "JLC SMT")
-                self.assertEqual(row["Five-board screen"], "Listed", mpn)
                 placement = Counter(side.pop(ref) for ref in refs)
                 shared += len(placement) == 2
                 minimum = int(row["Minimum per side"])
@@ -123,16 +149,43 @@ class Sourcing(unittest.TestCase):
                     self.assertEqual(charged, int(row[layer + " billed for five"]), mpn)
                     required += charged
                 self.assertEqual(required, int(row["Total billed for five"]), mpn)
-                self.assertGreaterEqual(int(row["JLCPCB stock"]), required, mpn)
+                units = int(row["JLCPCB stock"])
+                if units < required:
+                    short[mpn] = required - units
+                screen = "Zero" if units == 0 else "Short" if units < required else "Listed"
+                self.assertEqual(row["Five-board screen"], screen, mpn)
                 subtotal = required * Decimal(row["Tier USD with setup"])
                 self.assertEqual(subtotal, Decimal(row["Lot USD with setup"]), mpn)
                 cost += subtotal
                 lines[row["JLCPCB class"]] += 1
         self.assertFalse(side)
-        self.assertEqual(shared, 42)
+        self.assertEqual(shared, 23)
+        self.assertEqual(short, {})
         report = next(r for r in read(HERE / "price-review.csv") if r["Boards"] == "5")
         self.assertEqual(cost, Decimal(report["Updated lot USD with setup"]))
-        self.assertEqual(lines, {"Basic": 26, "Preferred": 3, "Extended": 100})
+        self.assertEqual(lines, {"Basic": 30, "Preferred": 2, "Extended": 78})
+        self.assertEqual(cost, Decimal("421.8230"))
+
+    def test_current_prices(self):
+        for item in self.stock.values():
+            self.assertEqual(item["Review date"], "2026-12-30")
+            if item["LCSC"]:
+                self.assertTrue(item["JLCPCB listing"].endswith("/" + item["LCSC"]))
+                self.assertGreaterEqual(int(item["JLCPCB stock"]), 0)
+        for row in read(HERE / "price-review.csv"):
+            n = int(row["Boards"])
+            delta = Decimal(row["Previous USD per board"]) - Decimal(row["Updated USD per board"])
+            self.assertEqual(delta, Decimal(row["Saving USD per board"]))
+            self.assertEqual(n * delta, Decimal(row["Saving USD for lot"]))
+            if n in (1, 5):
+                field = "Unit USD at 1 board" if n == 1 else "Unit USD at 5 boards"
+                cost = sum(
+                    int(x["Fitted per board"]) * Decimal(x[field])
+                    for x in self.stock.values() if x["Process"] == "JLC SMT"
+                )
+                self.assertEqual(cost, Decimal(row["Updated USD per board"]))
+            delta = Decimal(row["Previous lot USD with setup"]) - Decimal(row["Updated lot USD with setup"])
+            self.assertEqual(delta, Decimal(row["Saving USD with setup"]))
 
     def test_quoted_shortages_and_tiers(self):
         claimed = set()
@@ -148,11 +201,6 @@ class Sourcing(unittest.TestCase):
             before = Decimal(row["Previous related codes USD with setup"])
             after = Decimal(row["Updated related codes USD with setup"])
             self.assertEqual(after - before, Decimal(row["Delta USD for five with setup"]))
-            current = sum(
-                Decimal(item["Lot USD with setup"])
-                for item in self.stock.values() if item["LCSC"] in codes
-            )
-            self.assertEqual(after, current)
             savings += before - after
             if row["Quoted shortage line units"]:
                 self.assertGreaterEqual(int(row["Quoted shortage line units"]), 5 * int(row["Quantity"]))
@@ -160,11 +208,8 @@ class Sourcing(unittest.TestCase):
                 quoted[row["From ID"]] = before
         self.assertEqual(len(quoted), 16)
         self.assertEqual(sum(quoted.values()), Decimal("100.9405"))
-        for row in read(HERE / "price-review.csv"):
-            delta = Decimal(row["Previous lot USD with setup"]) - Decimal(row["Updated lot USD with setup"])
-            self.assertEqual(delta, Decimal(row["Saving USD with setup"]))
-            if row["Boards"] == "5":
-                self.assertEqual(delta, savings)
+        # Original R1.1 quote. Keep the historical savings separate.
+        self.assertEqual(savings, Decimal("259.3729"))
 
     def test_review_exception_list(self):
         gaps = indexed("stock-gaps")
@@ -185,48 +230,73 @@ class Sourcing(unittest.TestCase):
                 self.assertTrue(vendor["Restriction"])
                 needed.add(mpn)
             required = int(part["Total billed for five"] or 5 * qty)
-            if not part["LCSC"] or int(part["JLCPCB stock"]) < required:
+            if (part["LCSC"] in {"C49260564", "C5379045", "C56665006"}
+                    or not part["LCSC"] or int(part["JLCPCB stock"]) < required
+                    or vendor["Restriction"].startswith("Indexed LCSC pages disagree")):
                 needed.add(mpn)
         self.assertEqual(set(gaps), needed)
         for mpn, row in gaps.items():
             self.assertEqual(row["References"], self.stock[mpn]["Fitted references"])
             self.assertEqual(row["LCSC"], self.stock[mpn]["LCSC"])
 
-    def test_same_device_quotes(self):
-        totals = Counter()
-        seen = set()
+    def test_processor_comparison(self):
+        report = next(r for r in read(HERE / "price-review.csv") if r["Boards"] == "5")
+        sides = {p["Designator"]: p["Layer"] for p in read(HERE / "jlcpcb/2r/jlc-cpl.csv")}
+        savings = Decimal()
+        refs = {"Previous": set(), "Updated": set()}
+        codes = set()
         for row in read(HERE / "buy-comparison.csv"):
-            mpn, n = row["MPN"], int(row["Boards"])
-            self.assertNotIn((mpn, n), seen)
-            seen.add((mpn, n))
-            part = self.stock[mpn]
-            self.assertEqual(row["References"], part["Fitted references"])
-            self.assertEqual(row["LCSC"], part["LCSC"])
-            count = int(row["Lot units"])
-            self.assertEqual(count, int(part["Fitted per board"]) * n)
-            self.assertEqual(int(row["Cut tape tier"]), max(q for q in (1, 10, 25) if q <= count))
-            self.assertIn("/" + mpn + "/", row["DigiKey source"])
-            self.assertEqual(row["JLCPCB source"], part["JLCPCB listing"])
-            self.assertEqual(row["JLCPCB units shown"], part["JLCPCB stock"])
-            self.assertGreaterEqual(int(row["DigiKey units shown"]), count)
-            if n in (1, 5):
-                column = "Unit USD at 1 board" if n == 1 else "Unit USD at 5 boards"
-                self.assertEqual(row["JLCPCB unit USD"], part[column])
-            for seller in ("JLCPCB", "DigiKey"):
-                self.assertEqual(
-                    Decimal(row[seller + " unit USD"]) * count,
-                    Decimal(row[seller + " lot USD"]),
-                )
-            diff = Decimal(row["JLCPCB lot USD"]) - Decimal(row["DigiKey lot USD"])
-            self.assertEqual(diff, Decimal(row["Difference USD for lot"]))
-            totals[n] += diff
-        self.assertEqual(
-            seen,
-            {(self.bill[r]["MPN"], n) for r in ("U910", "U913") for n in (1, 5, 10, 25)},
-        )
-        self.assertEqual(totals[5], Decimal("29.2515"))
+            code = row["LCSC"]
+            self.assertNotIn(code, codes)
+            codes.add(code)
+            self.assertTrue(row["Source"].endswith("/" + code))
+            for when in ("Previous", "Updated"):
+                billed = 0
+                for side in ("top", "bottom"):
+                    group = row[when + " " + side].split()
+                    if group:
+                        billed += max(5 * len(group) + int(row["Loss per side"]),
+                                      int(row["Minimum per side"]))
+                    self.assertEqual(len(group), len(set(group)))
+                    self.assertTrue(refs[when].isdisjoint(group))
+                    refs[when].update(group)
+                    if when == "Updated":
+                        for ref in group:
+                            self.assertEqual(sides[ref], side)
+                            self.assertEqual(self.bill[ref]["LCSC"], code)
+                            self.assertEqual(self.bill[ref]["MPN"], row["MPN"])
+                self.assertEqual(int(row[when + " units"]), billed)
+                self.assertEqual(Decimal(row[when + " unit USD"]) * billed,
+                                 Decimal(row[when + " lot USD"]))
+            if row["MPN"] in self.stock:
+                part = self.stock[row["MPN"]]
+                self.assertEqual(part["Total billed for five"], row["Updated units"])
+                self.assertEqual(part["Lot USD with setup"], row["Updated lot USD"])
+            delta = Decimal(row["Previous lot USD"]) - Decimal(row["Updated lot USD"])
+            self.assertEqual(delta, Decimal(row["Saving USD for five"]))
+            savings += delta
+        # The old A523 was outside the catalogue cost. There are 30 new
+        # fitted passives plus one newly priced processor.
+        self.assertEqual(len(refs["Updated"]) - len(refs["Previous"]), 31)
+        self.assertIn("U201", refs["Updated"])
+        self.assertNotIn("U201", refs["Previous"])
+        self.assertEqual(len(codes), 34)
+        self.assertEqual(refs["Updated"], {
+            r for r in sides if self.bill[r]["LCSC"] in codes
+        })
+        self.assertEqual(savings, Decimal(report["Saving USD with setup"]))
+        self.assertEqual(savings, Decimal("-89.7416"))
+        self.assertEqual(report["Updated short codes with setup"], "0")
 
     def test_substitution_costs(self):
+        # The historical quote predates the single-charger schematic.
+        # Its old references must stay out of both processor variants.
+        retired = set()
+        previous = {
+            r: (row["MPN"], row["LCSC"])
+            for row in read(HERE / "buy-comparison.csv")
+            for side in ("Previous top", "Previous bottom") for r in row[side].split()
+        }
         touched = set()
         saving = Decimal(0)
         saving_five = Decimal(0)
@@ -251,10 +321,15 @@ class Sourcing(unittest.TestCase):
                 self.assertNotIn(ref, removed)
                 self.assertNotIn(ref, touched)
                 touched.add(ref)
-                self.assertEqual(self.bill[ref]["MPN"], row["To"])
-                self.assertEqual(self.bill[ref]["LCSC"], row["To ID"])
+                if ref in previous:
+                    self.assertEqual(previous[ref], (row["To"], row["To ID"]))
+                elif ref not in self.bill:
+                    retired.add(ref)
+                else:
+                    self.assertEqual(self.bill[ref]["MPN"], row["To"])
+                    self.assertEqual(self.bill[ref]["LCSC"], row["To ID"])
             old_count = int(row["Previous quantity"])
-            if set(refs) == {"C501", "C553"}:
+            if set(refs) in ({"C501", "C553"}, {"R37", "R38", "R933"}):
                 self.assertEqual(old_count, 1)
             elif set(refs) <= {"C925", "U923"}:
                 self.assertEqual(old_count, 0)
@@ -273,30 +348,19 @@ class Sourcing(unittest.TestCase):
                 saving_five -= Decimal(row["Delta USD at five boards"])
             else:
                 self.assertEqual(row["Batch"], "Earlier selection")
-        self.assertEqual(len(updated), 51)
+        self.assertEqual(retired, set(
+            "R942 R962 U919 C987 R948 R968 U910 U911 U912 R932 R943 R963 "
+            "R954 R974 R933 R944 R964 R950 R970 R996 R997".split()
+        ))
+        self.assertEqual(len(updated), 53)
         self.assertEqual(removed, {"D501", "R505", "SW1", "D1"})
-        self.assertEqual(len(touched), 89)
+        self.assertEqual(len(touched), 91)
         for ref in ("C44", "C802"):
             self.assertIn(ref, touched)
             self.assertEqual(self.bill[ref]["LCSC"], "C50254")
             self.assertEqual(self.stock[self.bill[ref]["MPN"]]["JLCPCB class"], "Basic")
-        for row in read(HERE / "price-review.csv"):
-            n = int(row["Boards"])
-            delta = Decimal(row["Previous USD per board"]) - Decimal(row["Updated USD per board"])
-            self.assertEqual(delta, Decimal(row["Saving USD per board"]))
-            self.assertEqual(n * delta, Decimal(row["Saving USD for lot"]))
-            if n == 1:
-                self.assertEqual(delta, saving)
-            if n == 5:
-                self.assertEqual(n * delta, saving_five)
-                self.assertEqual(int(row["Previous short codes with setup"]), 16)
-                self.assertEqual(int(row["Updated short codes with setup"]), 0)
-            if n in (1, 5):
-                cost = sum(
-                    int(part["Fitted per board"]) * Decimal(part[f"Unit USD at {n} board" + ("s" if n > 1 else "")])
-                    for part in self.stock.values() if part["Process"] == "JLC SMT"
-                )
-                self.assertEqual(cost, Decimal(row["Updated USD per board"]))
+        self.assertEqual(saving, Decimal("56.8257"))
+        self.assertEqual(saving_five, Decimal("265.3705"))
 
 
 if __name__ == "__main__":

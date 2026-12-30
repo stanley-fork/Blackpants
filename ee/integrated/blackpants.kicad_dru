@@ -8,16 +8,52 @@
 # User-approved thermal through vias in the PMIC, boost and STM32 exposed ground pads.
 # BGA pads and all other SMD pads retain the no-via-in-pad restriction.
 
-# Allwinner A523 PCB guide: 3 mil trace / clearance in the BGA escape.
-(rule "A523 BGA escape clearance" (condition "(A.Type != 'Zone' && B.Type != 'Zone' && (A.intersectsCourtyard('U201') || B.intersectsCourtyard('U201'))) || ((A.Type == 'Via' || A.Type == 'Pad') && A.intersectsCourtyard('U201')) || ((B.Type == 'Via' || B.Type == 'Pad') && B.intersectsCourtyard('U201'))") (constraint clearance (min 0.0762mm)))
-
-(rule "DDR3L reference plane via relief"
-    (condition "(A.Type == 'Via' && A.NetClass == 'DDR3L' && B.Type == 'Zone' && B.NetName == 'GND' && (B.Name == 'Front reference plane' || B.Name == 'Back reference plane')) || (B.Type == 'Via' && B.NetClass == 'DDR3L' && A.Type == 'Zone' && A.NetName == 'GND' && (A.Name == 'Front reference plane' || A.Name == 'Back reference plane'))")
-    (constraint clearance (min 0.0762mm)))
+# Retain the existing 3 mil trace and clearance process inside the T527 escape.
+(rule "T527 BGA escape clearance" (condition "(A.Type != 'Zone' && B.Type != 'Zone' && (A.intersectsCourtyard('U201') || B.intersectsCourtyard('U201'))) || ((A.Type == 'Via' || A.Type == 'Pad') && A.intersectsCourtyard('U201')) || ((B.Type == 'Via' || B.Type == 'Pad') && B.intersectsCourtyard('U201'))") (constraint clearance (min 0.0762mm)))
 
 # U201 solder lands
-(rule "A523 ground ball relief"
+(rule "T527 ground ball relief"
     (condition "A.Type == 'Pad' && A.Reference == 'U201' && A.NetName == 'GND'")
     (constraint zone_connection thermal_reliefs)
     (constraint thermal_relief_gap (min 0.090mm))
     (constraint thermal_spoke_width (min 0.11mm)))
+
+(rule "Locator holes to pours"
+    (condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical' && B.Type == 'Zone'")
+    (constraint hole_clearance (min 0.220mm)))
+
+(rule "SMA signal hole to pours"
+    (condition "A.Type == 'Pad' && A.Reference == 'J701' && A.Pad_Number == '1' && B.Type == 'Zone'")
+    (constraint hole_clearance (min 0.300mm)))
+
+(rule "T527 and DDR vias to pours"
+    (condition "A.Type == 'Via' && (A.intersectsCourtyard('U201') || A.NetClass == 'DDR3L') && B.Type == 'Zone'")
+    (constraint clearance (min 0.100mm)))
+
+(rule "T527 land to adjacent fills"
+    (condition "A.Type == 'Pad' && A.intersectsCourtyard('U201') && B.Type == 'Zone'")
+    (constraint clearance (min 0.090mm)))
+
+(rule "Keyboard plated holes to fills"
+    (condition "A.Type == 'Pad' && A.Reference == 'U14' && B.Type == 'Zone'")
+    (constraint hole_clearance (min 0.310mm)))
+
+(rule "Via drills to other nets"
+    (condition "A.Type == 'Via'")
+    (constraint hole_clearance (min 0.200mm)))
+
+(rule "Via drills to pours"
+    (condition "A.Type == 'Via' && B.Type == 'Zone'")
+    (constraint hole_clearance (min 0.202mm)))
+
+(rule "T527 solder opening to nearby pours"
+    (condition "A.Type == 'Pad' && A.Reference == 'U201' && B.Type == 'Zone'")
+    (constraint clearance (min 0.130mm)))
+
+(rule "Avoid narrow fills between front microSD lines"
+    (condition "A.Type == 'Track' && A.existsOnLayer('F.Cu') && A.NetName == '*/SD0.*' && B.Type == 'Zone' && B.Name == 'Outer layers ground'")
+    (constraint clearance (min 0.165mm)))
+
+(rule "Keep VSYS clear of the boost ground barrels"
+    (condition "A.Type == 'Pad' && A.Reference == 'U901' && A.Pad_Number == '11' && B.Type == 'Zone' && B.NetName == 'VSYS'")
+    (constraint hole_clearance (min 0.310mm)))

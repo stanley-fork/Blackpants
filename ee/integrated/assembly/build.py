@@ -1,4 +1,4 @@
-"""Prepare one D3-02 assembly from independent, unmodified KiCad exports."""
+"""Prepare one D3-03 assembly from independent, unmodified KiCad exports."""
 
 import argparse
 import hashlib
@@ -9,13 +9,14 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 
 from bill import emit, read as rows
+from orientation import placement
 import processor
 from stencil import PASTE, POST_REFLOW, STAKES, parse, prepare, read_drills, require
 
 TAB_JOINTS = {**STAKES, "PWR_BUTTON1": 2}
 HERE = Path(__file__).resolve().parent
 LINKS = {"L304", "L305"}
-DEFAULT_DNP = {"C701", "C702", "D701", "R206", "R207", "R504", "R5"}
+DEFAULT_DNP = {"C701", "C702", "D701", "R206", "R207", "R213", "R504", "R5"}
 BUILDS = {"2r": set(), "1r-bench": LINKS}
 LAYER = {"top": "F.Cu", "bottom": "B.Cu"}
 BODY_OFFSET = {
@@ -23,7 +24,7 @@ BODY_OFFSET = {
     "J5": (5.425, 0),
     "J101": (1.14, 0),
     "PWR_BUTTON1": (-1.25, 0),
-    "J301": (0, -4.60),
+    "J301": (0, -4.80),
     "J801": (-0.54, 0),
 }
 for led in range(15, 23):
@@ -204,12 +205,9 @@ def check_origins(source, side, positions):
 
 
 def export_assembly(dest, variant, placed):
-    """Use the same absolute KiCad datum and rotations on both sides."""
-    cpl = [
-        {"Designator": p["Ref"], "Mid X": p["PosX"], "Mid Y": p["PosY"],
-         "Rotation": p["Rot"], "Layer": p["Side"]}
-        for p in placed
-    ]
+    """Translate only JLC placements. Keep the original KiCad exports intact."""
+    codes = {ref: row["LCSC"] for row in variant for ref in row["References"].split()}
+    cpl = [placement(p, codes[p["Ref"]]) for p in placed]
     bill, seen = [], set()
     for row in variant:
         if row["Population"] != "Fit":
@@ -219,10 +217,15 @@ def export_assembly(dest, variant, placed):
             continue
         require(not seen.intersection(refs), f"Duplicate JLC designators {refs}")
         seen.update(refs)
+        footprint = row["Footprint"].split(":")[-1]
+        # The library uses a legacy radio name for the shared land pattern.
+        if row["MPN"] == "FCS960KAAMD":
+            require(footprint == "Quectel_FCS950R_12x12mm_P0.9mm", "Check U701 lands")
+            footprint = "LCC-44_12x12mm_P0.9mm"
         bill.append({
             "Comment": row["Value"],
             "Designator": ",".join(refs),
-            "Footprint": row["Footprint"].split(":")[-1],
+            "Footprint": footprint,
             "Quantity": len(refs),
             "LCSC Part #": row["LCSC"],
             "Manufacturer": row["Manufacturer"],
@@ -258,7 +261,7 @@ def build(root, csv_path, ipc_path, build_name, output):
                     record,
                     Operation=f"Solder {TAB_JOINTS[k]} shield tabs"
                     if k in TAB_JOINTS
-                    else "Verify flex orientation, mate to J801 unpowered and align the lit image to this centre before bonding"
+                    else "Seat the insulating plate at H6 and H7, mate J801 unpowered and check the lit centre before closing the cover"
                     if k == "DS801" else "Fit after reflow",
                 )
             )

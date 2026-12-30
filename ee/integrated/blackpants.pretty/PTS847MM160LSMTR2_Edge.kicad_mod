@@ -7,8 +7,8 @@
   (pad "1" smd rect (at -1.15 -1.25) (size 0.8 1.4) (layers "F.Cu" "F.Paste" "F.Mask")  )
   (pad "2" smd rect (at 0 -1.25) (size 0.8 1.4) (layers "F.Cu" "F.Paste" "F.Mask")  )
   (pad "3" smd rect (at 1.15 -1.25) (size 0.8 1.4) (layers "F.Cu" "F.Paste" "F.Mask")  )
-  (pad "S1" thru_hole oval (at -2.35 -0.7) (size 0.8 1.5) (layers "*.Cu" "*.Mask") (drill oval 0.4 1.1) )
-  (pad "S2" thru_hole oval (at 2.35 -0.7) (size 0.8 1.5) (layers "*.Cu" "*.Mask") (drill oval 0.4 1.1) )
+  (pad "S1" thru_hole oval (at -2.38 -0.73) (size 0.8 1.5) (layers "*.Cu" "*.Mask") (drill oval 0.4 1.1) )
+  (pad "S2" thru_hole oval (at 2.38 -0.73) (size 0.8 1.5) (layers "*.Cu" "*.Mask") (drill oval 0.4 1.1) )
   (fp_rect
     (start -3 -2.2)
     (end 3 2.05)
@@ -20,36 +20,9 @@
     (layer "F.CrtYd")
     (uuid "2be64003-e2ef-41e7-bf7c-058b6451fdfd")
   )
-  (fp_line
-    (start -2.96 -1.5)
-    (end -2.96 0.6)
-    (stroke
-      (width 0.12)
-      (type solid)
-    )
-    (layer "F.SilkS")
-    (uuid "1f6eb43e-33ce-45d2-b1b2-e5d7174fa8fe")
-  )
-  (fp_line
-    (start 2.96 -1.5)
-    (end 2.96 0.6)
-    (stroke
-      (width 0.12)
-      (type solid)
-    )
-    (layer "F.SilkS")
-    (uuid "342da1d7-5f6b-4d5e-98b6-3026422faa9d")
-  )
-  (fp_line
-    (start -1.5 -2.18)
-    (end -0.8 -2.18)
-    (stroke
-      (width 0.16)
-      (type solid)
-    )
-    (layer "F.SilkS")
-    (uuid "f7b72e01-b71a-473e-a10f-2b5cebe4ce66")
-  )
+  (fp_line (start -3.035 -1.5) (end -3.035 0.6) (stroke (width 0.15) (type solid)) (layer "F.SilkS"))
+  (fp_line (start 3.035 -1.5) (end 3.035 0.6) (stroke (width 0.15) (type solid)) (layer "F.SilkS"))
+  (fp_line (start -1.5 -2.2) (end -0.8 -2.2) (stroke (width 0.16) (type solid)) (layer "F.SilkS"))
   (fp_rect
     (start -2.4 -1.1)
     (end 2.4 1.1)

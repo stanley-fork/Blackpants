@@ -26,4 +26,5 @@
 	(lib (name "LPDDR4") (type "KiCad") (uri "${KIPRJMOD}/LPDDR4/LPDDR4.kicad_sym") (options "") (descr "A523 capture"))
 	(lib (name "DDR3L") (type "KiCad") (uri "${KIPRJMOD}/DDR3L/DDR3L.kicad_sym") (options "") (descr ""))
 	(lib (name "BlackpantsDisplay") (type "KiCad") (uri "${KIPRJMOD}/BlackpantsDisplay.kicad_sym") (options "") (descr ""))
-)
+
+  (lib (name "T527") (type "KiCad") (uri "${KIPRJMOD}/T527/T527.kicad_sym") (options "") (descr "")))

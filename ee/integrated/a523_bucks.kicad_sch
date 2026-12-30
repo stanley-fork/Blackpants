@@ -4,13 +4,7 @@
 	(generator_version "10.0")
 	(uuid "e223640c-1a02-512a-ae27-53dfaf7b0164")
 	(paper "A4")
-	(title_block
-		(title "Blackpants / Buck regulators")
-		(rev "D3-02")
-	
-		(company "Rootkit Labs")
-		(date "2026-12-23")
-	)
+	(title_block (title "Blackpants / Buck regulators") (date "2026-12-29") (rev "D3-03") (company "Rootkit Labs"))
 	(lib_symbols
 		(symbol "A523Power:VCC_DRAM"
 			(power global)
@@ -519,17 +513,15 @@
 					)
 				)
 			)
-			(property "Description" "X-Powers AXP717C PMIC; specify A523 factory configuration"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
+			(property "Description" "X-Powers AXP717C single-cell charger and power management IC"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+			(font (size 1.27 1.27))
+		)
+	)
 			(symbol "AXP717C_1_1"
 				(rectangle
 					(start -20.32 5.08)
@@ -2138,13 +2130,11 @@
 		)
 		(uuid "16306494-922a-589b-a225-fb37dd24250c")
 	)
-	(text "FB1    SoC VDD-CPULFB (V16)\nFB2    SoC VDD-SYSFB (L15)\nFB3    DCDC3_AUX at C516"
+	(text "FB1    SoC VDD-CPULFB (AA19)\nFB2    SoC VDD-SYSFB (P18)\nFB3    DCDC3_AUX at C516"
 		(exclude_from_sim no)
 		(at 25.4 133.35 0)
 		(effects
-			(font
-				(size 1.27 1.27)
-			)
+			(font (size 1.27 1.27))
 			(justify left top)
 		)
 		(uuid "60627ba2-6a00-59a9-b469-fb0c571f5df5")
@@ -2638,7 +2628,26 @@
 		)
 		(uuid "f90dde40-2d53-51f3-8ab4-948f733aea06")
 	)
-	
+	(label "DCDC3_AUX"
+		(at 139.7 88.9 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "c6661abe-a67e-42f0-a536-8d1c4ca758a4")
+	)
+	(label "DCDC3_AUX"
+		(at 111.76 99.06 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "f7dbe859-06ce-4bd2-8af9-135ec61c5f9d")
+	)
 	(hierarchical_label "VDD_SYS_FB"
 		(shape input)
 		(at 111.76 68.58 0)
@@ -2804,8 +2813,6 @@
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "10V"
 			(at 179.07 67.31 0)
 			(hide yes)
@@ -2830,6 +2837,39 @@
 				(justify left)
 			)
 		)
+		(property "LCSC" "C368809"
+			(at 175.26 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A475KP5NRNC"
+			(at 175.26 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 175.26 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d91b12ae-bb00-415e-bc90-a1b17128933d")
 		)
@@ -2844,34 +2884,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C368809"
-			(at 175.26 66.04 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05A475KP5NRNC"
-			(at 175.26 66.04 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 175.26 66.04 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 154.94 39.37 0)
@@ -3180,8 +3193,6 @@
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "16V"
 			(at 158.75 36.83 0)
 			(hide yes)
@@ -3206,6 +3217,39 @@
 				(justify left)
 			)
 		)
+		(property "LCSC" "C2762594"
+			(at 154.94 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A226MO7JZNC"
+			(at 154.94 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 154.94 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d4245ebc-e2a0-402b-8df8-75f689f60e48")
 		)
@@ -3220,34 +3264,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C2762594"
-			(at 154.94 35.56 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10A226MO7JZNC"
-			(at 154.94 35.56 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 154.94 35.56 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 30.48 64.77 0)
@@ -3317,8 +3334,6 @@
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "25V"
 			(at 34.29 66.04 0)
 			(hide yes)
@@ -3343,6 +3358,39 @@
 				(justify left)
 			)
 		)
+		(property "LCSC" "C52923"
+			(at 30.48 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 30.48 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 30.48 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2ceb1f3d-d922-4cb4-a856-94d3bebac97e")
 		)
@@ -3357,35 +3405,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C52923"
-			(at 30.48 64.77 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05A105KA5NQNC"
-			(at 30.48 64.77 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 30.48 64.77 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
-	
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 154.94 69.85 0)
@@ -3589,14 +3609,54 @@
 				)
 			)
 		)
-		(property "Description" "X-Powers AXP717C PMIC; specify A523 factory configuration"
-			(at 76.2 22.86 0)
+		(property "Description" "X-Powers AXP717C single-cell charger and power management IC"
+		(at 76.2 22.86 0)
+		(hide yes)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font (size 1.016 1.016))
+		)
+	)
+		(property "Assembly" "Confirm the T527 single-cell factory settings, TS input, USB current limit and power sequence before assembly."
+		(at 76.2 30.48 0)
+		(hide yes)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font (size 1.27 1.27))
+		)
+	)
+		(property "LCSC" "C45360049"
+			(at 76.2 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.016 1.016)
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AXP717C"
+			(at 76.2 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "X-Powers"
+			(at 76.2 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -3767,43 +3827,7 @@
 				)
 			)
 		)
-	
-		(property "Assembly" "Confirm A523 single-cell OTP settings, TS, rail sequence and USB input limits before use."
-			(at 76.2 30.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C45360049"
-			(at 76.2 30.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "AXP717C"
-			(at 76.2 30.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "X-Powers"
-			(at 76.2 30.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:L_Small")
 		(at 121.92 30.48 90)
@@ -3835,52 +3859,60 @@
 				)
 			)
 		)
-		(property "Footprint" "blackpants:L_Cjiang_FTC252012S"
-			(at 121.92 34.29 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FTC322520S"
+		(at 121.92 34.29 90)
+		(hide yes)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font (size 1.016 1.016))
 		)
-		(property "Datasheet" "https://cdn.semikey.com/upload/pdfs/b1/76/b1760102e79afe38e35532830d61183c.pdf"
-			(at 121.92 34.29 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
+	)
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20260226/5DB53970F8B27A1E338EE799453BF9F9.pdf"
+		(at 121.92 34.29 90)
+		(hide yes)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font (size 1.016 1.016))
 		)
-		(property "Description" "Shielded inductor, 1 uH, 4.5 A thermal minimum, 6 A saturation minimum, 22 mOhm max, 1.2 mm high."
-			(at 121.92 34.29 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
+	)
+		(property "Description" "Inductor, small symbol"
+		(at 121.92 34.29 90)
+		(hide yes)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font (size 1.016 1.016))
 		)
-		
-		
-		(property "MPN" "FTC252012S1R0MGCD"
-			(at 121.92 34.29 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
+	)
+		(property "MPN" "APH322520C1R0MP03"
+		(at 121.92 34.29 90)
+		(hide yes)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font (size 1.016 1.016))
 		)
+	)
+		(property "Manufacturer" "APV"
+		(at 121.92 30.48 0)
+		(hide yes)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font (size 1.27 1.27))
+		)
+	)
+		(property "LCSC" "C55562686"
+		(at 121.92 30.48 0)
+		(hide yes)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font (size 1.27 1.27))
+		)
+	)
 		(pin "1"
 			(uuid "1a9ded92-243d-48f8-a298-5c7ec2e74789")
 		)
@@ -3895,26 +3927,7 @@
 				)
 			)
 		)
-	
-		
-		(property "Manufacturer" "Cjiang"
-			(at 121.92 30.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C48888308"
-			(at 121.92 30.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 154.94 100.33 0)
@@ -4134,8 +4147,6 @@
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "25V"
 			(at 34.29 96.52 0)
 			(hide yes)
@@ -4160,6 +4171,39 @@
 				(justify left)
 			)
 		)
+		(property "LCSC" "C52923"
+			(at 30.48 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 30.48 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 30.48 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e123995e-48cd-48a1-8558-f1c6996050c5")
 		)
@@ -4174,34 +4218,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C52923"
-			(at 30.48 95.25 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05A105KA5NQNC"
-			(at 30.48 95.25 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 30.48 95.25 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "A523Power:VSYS")
 		(at 40.64 55.88 0)
@@ -4434,8 +4451,6 @@
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "16V"
 			(at 158.75 97.79 0)
 			(hide yes)
@@ -4460,6 +4475,39 @@
 				(justify left)
 			)
 		)
+		(property "LCSC" "C2762594"
+			(at 154.94 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A226MO7JZNC"
+			(at 154.94 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 154.94 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b6f1e790-9ab4-4568-9c54-7dfe05df6255")
 		)
@@ -4474,34 +4522,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C2762594"
-			(at 154.94 96.52 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10A226MO7JZNC"
-			(at 154.94 96.52 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 154.94 96.52 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "A523Power:VSYS")
 		(at 40.64 25.4 0)
@@ -4640,8 +4661,6 @@
 				)
 			)
 		)
-		
-		
 		(property "MPN" "FTC252012S1R0MGCD"
 			(at 121.92 64.77 90)
 			(hide yes)
@@ -4650,6 +4669,28 @@
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "LCSC" "C48888308"
+			(at 121.92 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Cjiang"
+			(at 121.92 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -4667,25 +4708,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C48888308"
-			(at 121.92 60.96 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Cjiang"
-			(at 121.92 60.96 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "A523Power:VSYS")
 		(at 40.64 86.36 0)
@@ -4824,8 +4847,6 @@
 				)
 			)
 		)
-		
-		
 		(property "MPN" "FTC252012S1R0MGCD"
 			(at 121.92 95.25 90)
 			(hide yes)
@@ -4834,6 +4855,28 @@
 			(effects
 				(font
 					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Manufacturer" "Cjiang"
+			(at 121.92 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C48888308"
+			(at 121.92 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -4851,26 +4894,7 @@
 				)
 			)
 		)
-	
-		
-		(property "Manufacturer" "Cjiang"
-			(at 121.92 91.44 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C48888308"
-			(at 121.92 91.44 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 154.94 66.04 0)
@@ -4940,8 +4964,6 @@
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "16V"
 			(at 158.75 67.31 0)
 			(hide yes)
@@ -4966,6 +4988,39 @@
 				(justify left)
 			)
 		)
+		(property "LCSC" "C2762594"
+			(at 154.94 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A226MO7JZNC"
+			(at 154.94 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 154.94 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bc49e66f-2d4f-4cbc-9c83-282bce003d96")
 		)
@@ -4980,34 +5035,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C2762594"
-			(at 154.94 66.04 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10A226MO7JZNC"
-			(at 154.94 66.04 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 154.94 66.04 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 147.32 30.48 0)
@@ -5315,8 +5343,6 @@
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "25V"
 			(at 34.29 35.56 0)
 			(hide yes)
@@ -5341,6 +5367,39 @@
 				(justify left)
 			)
 		)
+		(property "LCSC" "C52923"
+			(at 30.48 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 30.48 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 30.48 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3d0b88cb-5dac-4d94-afab-6c5b261c0049")
 		)
@@ -5355,34 +5414,5 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C52923"
-			(at 30.48 34.29 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05A105KA5NQNC"
-			(at 30.48 34.29 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 30.48 34.29 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
-(label "DCDC3_AUX" (at 139.7 88.9 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "c6661abe-a67e-42f0-a536-8d1c4ca758a4"))
-	(label "DCDC3_AUX" (at 111.76 99.06 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "f7dbe859-06ce-4bd2-8af9-135ec61c5f9d"))
 	)
+)

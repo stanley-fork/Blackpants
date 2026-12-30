@@ -37,8 +37,11 @@ production/
 !/assembly/*.csv
 !/assembly/jlcpcb/2r/*.csv
 !/assembly/jlcpcb/1r-bench/*.csv
-!/out/R1.1/fab/*.csv
-!/out/R1.1/fab/asm/*.csv
+/out/.R0.1.????????/
+!/out/R0.1/fab/*.csv
+!/out/R0.1/fab/asm/*.csv
+!/T527/pinout.csv
+!/T527/dram-pin-lengths.csv
 !/DDR3L/routes.csv
 !/capture/rail_offsets.csv
 !/capture/ldo_offsets.csv
@@ -57,6 +60,9 @@ production/
 !/layout/bypass-paths.csv
 !/layout/dsi-launch.csv
 !/layout/processor-lands.csv
+!/layout/via-review.csv
+!/layout/thermal-vias.csv
+!/layout/support-vias.csv
 !/layout/sdcard.csv
 !/layout/sdio.csv
 !/layout/models.csv

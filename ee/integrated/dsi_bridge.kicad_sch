@@ -4,12 +4,7 @@
 	(generator_version "10.0")
 	(uuid "c85c9c3b-3a63-4c24-9a1b-7279ed92d087")
 	(paper "A4")
-	(title_block
-		(title "Blackpants / Keyboard lighting")
-		(date "2026-12-23")
-		(rev "D3-02")
-		(company "Rootkit Labs")
-	)
+	(title_block (title "Blackpants / Keyboard lighting") (date "2026-12-29") (rev "D3-03") (company "Rootkit Labs"))
 	(lib_symbols
 		(symbol "AP3032:AP3032"
 			(exclude_from_sim no)
@@ -1543,8 +1538,28 @@
 			(embedded_fonts no)
 		)
 	)
-	
-	
+	(text "R23 sets 20 mA total at full duty. Verify current sharing between the two strings.\nUse the same LED lot for both strings and check brightness at minimum duty."
+		(exclude_from_sim no)
+		(at 29.21 31.75 0)
+		(effects
+			(font
+				(size 1.08 1.08)
+			)
+			(justify left bottom)
+		)
+		(uuid "2ace0797-0161-4dd1-b996-2e64cd98386c")
+	)
+	(text "Keyboard backlight"
+		(exclude_from_sim no)
+		(at 29.21 25.4 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left bottom)
+		)
+		(uuid "617a7b25-dd73-4ed1-b573-b7f3c3ad06ba")
+	)
 	(text "1%"
 		(exclude_from_sim no)
 		(at 101.854 87.63 0)
@@ -2028,17 +2043,7 @@
 		)
 		(uuid "f43718e4-f6f6-40c6-89e7-280ea679a989")
 	)
-	
-  (text "Keyboard backlight"
-    (at 29.21 25.4 0)
-    (effects (font (size 1.7 1.7)) (justify left bottom))
-    (uuid "617a7b25-dd73-4ed1-b573-b7f3c3ad06ba")
-  )
-  (text "R23 sets 20 mA total at full duty. Verify current sharing between the two strings.\nUse the same LED lot for both strings and check brightness at minimum duty."
-    (at 29.21 31.75 0)
-    (effects (font (size 1.08 1.08)) (justify left bottom))
-    (uuid "2ace0797-0161-4dd1-b996-2e64cd98386c")
-  )(symbol
+	(symbol
 		(lib_id "Device:LED")
 		(at 102.87 63.5 90)
 		(unit 1)
@@ -2102,9 +2107,30 @@
 				)
 			)
 		)
-		
 		(property "MPN" "LTW-010DCG-PM-HP8"
 			(at 102.87 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 102.87 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5175309"
+			(at 102.87 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2128,25 +2154,7 @@
 				)
 			)
 		)
-	
-		(property "Manufacturer" "Lite-On"
-			(at 102.87 63.5 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C5175309"
-			(at 102.87 63.5 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 87.63 73.66 0)
@@ -2387,6 +2395,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 59.69 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d8e48133-1b7d-440b-ba1b-bfd0c5abe7aa")
 		)
@@ -2413,16 +2432,7 @@
 				)
 			)
 		)
-	
-		(property "Manufacturer" "Diodes Incorporated"
-			(at 59.69 63.5 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 97.79 88.9 0)
@@ -2565,9 +2575,41 @@
 				)
 			)
 		)
-		
 		(property "MPN" "MNR4018T6R8MT"
 			(at 57.15 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MetalLions"
+			(at 57.15 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20612489"
+			(at 57.15 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "20%"
+			(at 57.15 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2591,34 +2633,7 @@
 				)
 			)
 		)
-	
-		(property "Manufacturer" "MetalLions"
-			(at 57.15 63.5 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C20612489"
-			(at 57.15 63.5 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "20%"
-			(at 57.15 63.5 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:LED")
 		(at 92.71 63.5 90)
@@ -2683,9 +2698,30 @@
 				)
 			)
 		)
-		
 		(property "MPN" "LTW-010DCG-PM-HP8"
 			(at 92.71 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 92.71 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5175309"
+			(at 92.71 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2709,25 +2745,7 @@
 				)
 			)
 		)
-	
-		(property "Manufacturer" "Lite-On"
-			(at 92.71 63.5 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C5175309"
-			(at 92.71 63.5 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:LED")
 		(at 92.71 52.07 90)
@@ -2792,9 +2810,30 @@
 				)
 			)
 		)
-		
 		(property "MPN" "LTW-010DCG-PM-HP8"
 			(at 92.71 52.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 92.71 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5175309"
+			(at 92.71 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2818,25 +2857,7 @@
 				)
 			)
 		)
-	
-		(property "Manufacturer" "Lite-On"
-			(at 92.71 52.07 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C5175309"
-			(at 92.71 52.07 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:LED")
 		(at 92.71 40.64 90)
@@ -2901,9 +2922,30 @@
 				)
 			)
 		)
-		
 		(property "MPN" "LTW-010DCG-PM-HP8"
 			(at 92.71 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 92.71 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5175309"
+			(at 92.71 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2927,25 +2969,7 @@
 				)
 			)
 		)
-	
-		(property "Manufacturer" "Lite-On"
-			(at 92.71 40.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C5175309"
-			(at 92.71 40.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 31.75 68.58 0)
@@ -3034,6 +3058,39 @@
 				)
 			)
 		)
+		(property "Dielectric" "X5R"
+			(at 31.75 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 31.75 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 31.75 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "02543d86-e0db-4d83-aac8-1dd0421d9ab7")
 		)
@@ -3048,34 +3105,7 @@
 				)
 			)
 		)
-	
-		(property "Dielectric" "X5R"
-			(at 31.75 68.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 31.75 68.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "16V"
-			(at 31.75 68.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 44.45 80.01 0)
@@ -3164,6 +3194,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 44.45 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 44.45 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6bc848cd-d3e6-40a5-a96c-87de41387acc")
 		)
@@ -3178,25 +3230,7 @@
 				)
 			)
 		)
-	
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 44.45 80.01 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 44.45 80.01 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+24V")
 		(at 81.28 59.69 0)
@@ -3415,9 +3449,30 @@
 				)
 			)
 		)
-		
 		(property "MPN" "LTW-010DCG-PM-HP8"
 			(at 92.71 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 92.71 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5175309"
+			(at 92.71 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3441,25 +3496,7 @@
 				)
 			)
 		)
-	
-		(property "Manufacturer" "Lite-On"
-			(at 92.71 73.66 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C5175309"
-			(at 92.71 73.66 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 87.63 68.58 0)
@@ -3548,6 +3585,39 @@
 				)
 			)
 		)
+		(property "Dielectric" "X7R"
+			(at 87.63 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 87.63 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 87.63 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2d694fd4-065d-4e12-a85b-b147b4919125")
 		)
@@ -3562,34 +3632,7 @@
 				)
 			)
 		)
-	
-		(property "Dielectric" "X7R"
-			(at 87.63 68.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 87.63 68.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 87.63 68.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:D_Schottky")
 		(at 72.39 63.5 180)
@@ -3677,6 +3720,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Guangdong Hottech"
+			(at 72.39 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "03b16233-cae1-4eba-831f-eb4c2c7177f6")
 		)
@@ -3691,16 +3745,7 @@
 				)
 			)
 		)
-	
-		(property "Manufacturer" "Guangdong Hottech"
-			(at 72.39 63.5 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 97.79 83.82 0)
@@ -3768,8 +3813,40 @@
 				)
 			)
 		)
-		
 		(property "MPN" "0402WGF100JTCE"
+			(at 97.79 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 97.79 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 97.79 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25077"
 			(at 97.79 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3794,34 +3871,7 @@
 				)
 			)
 		)
-	
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 97.79 83.82 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 97.79 83.82 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25077"
-			(at 97.79 83.82 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:LED")
 		(at 102.87 52.07 90)
@@ -3886,9 +3936,30 @@
 				)
 			)
 		)
-		
 		(property "MPN" "LTW-010DCG-PM-HP8"
 			(at 102.87 52.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 102.87 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5175309"
+			(at 102.87 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3912,25 +3983,7 @@
 				)
 			)
 		)
-	
-		(property "Manufacturer" "Lite-On"
-			(at 102.87 52.07 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C5175309"
-			(at 102.87 52.07 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+5V")
 		(at 40.64 59.69 0)
@@ -4073,9 +4126,30 @@
 				)
 			)
 		)
-		
 		(property "MPN" "LTW-010DCG-PM-HP8"
 			(at 102.87 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 102.87 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5175309"
+			(at 102.87 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4099,25 +4173,7 @@
 				)
 			)
 		)
-	
-		(property "Manufacturer" "Lite-On"
-			(at 102.87 40.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C5175309"
-			(at 102.87 40.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+24V")
 		(at 97.79 29.21 0)
@@ -4336,9 +4392,30 @@
 				)
 			)
 		)
-		
 		(property "MPN" "LTW-010DCG-PM-HP8"
 			(at 102.87 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 102.87 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5175309"
+			(at 102.87 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4362,25 +4439,7 @@
 				)
 			)
 		)
-	
-		(property "Manufacturer" "Lite-On"
-			(at 102.87 74.93 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C5175309"
-			(at 102.87 74.93 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 81.28 59.69 0)

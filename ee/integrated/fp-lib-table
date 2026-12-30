@@ -29,4 +29,5 @@
   (lib (name "SNH.4020.TYB1R0MT00")(type "KiCad")(uri "${KIPRJMOD}/SNH.4020.TYB1R0MT00.pretty")(options "")(descr ""))
 	(lib (name "AXP") (type "KiCad") (uri "${KIPRJMOD}/AXP/AXP.pretty") (options "") (descr "AXP717C and AXP323 for A523"))
 	(lib (name "LPDDR4") (type "KiCad") (uri "${KIPRJMOD}/LPDDR4/LPDDR4.pretty") (options "") (descr "Nanya LPDDR4"))
+  (lib (name "T527") (type "KiCad") (uri "${KIPRJMOD}/T527/T527.pretty") (options "") (descr ""))
 )

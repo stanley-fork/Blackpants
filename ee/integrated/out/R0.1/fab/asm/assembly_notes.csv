@@ -1,0 +1,16 @@
+Reference,Population,Schematic note
+BT1,Fit,Leave both holders empty for assembly. Secure insulated TH901 against BT1. Use only a matched pair at equal voltage after qualification.
+BT2,Fit,Leave both holders empty for assembly. Check the post clearance under the dome sheet. Use only a matched pair at equal voltage after qualification.
+C701,DNP,DNP until RF matching on the final stack.
+C702,DNP,DNP until RF matching on the final stack.
+D701,DNP,Leave open until RF and ESD qualification. Check installed capacitance and matching.
+DS801,Fit,Install after reflow
+F1,Fit,2.5 A non-resetting. Remove both cells and USB before servicing. The 200 ohm link remains after a fuse opens.
+F2,Fit,2.5 A non-resetting. Remove both cells and USB before servicing. The 200 ohm link remains after a fuse opens.
+J105,Fit,"Verify the (21) lot against the DM3AT lands, entry height and switch before assembly. Pins 9 and 10 must close with card inserted."
+R5,DNP,DNP. Hub has an internal 1 MΩ bias resistor.
+R719,Fit,Zero-ohm link in the path from U701 RTS to the PG9 CTS input.
+TH901,Fit,"10 kΩ at 25 °C, B25/50 3450 K. Sleeve leads and thermally bond the insulated sensor to BT1. Verify TS thresholds before charging."
+U501,Fit,"Confirm the T527 single-cell factory settings, TS input, USB current limit and power sequence before assembly."
+U502,Fit,"Confirm EN startup, 1.8 V RTCLDO always on and dual-phase DCDC1 and DCDC2 at startup. Set ALDO1 to 1.8 V and keep it off except during T527 eFuse programming."
+U701,Fit,Fit only the single-antenna FCS960KAAMD. Pin 1 at upper left. Keep the center free of paste. Leave pin 32 open.

@@ -4,13 +4,7 @@
 	(generator_version "10.0")
 	(uuid "9354ebe4-6df9-58d3-99f0-bbda43ee6fab")
 	(paper "A4")
-	(title_block
-		(title "Blackpants / CPU and DNR bypass")
-		(rev "D3-02")
-	
-		(company "Rootkit Labs")
-		(date "2026-12-23")
-	)
+	(title_block (title "Blackpants / CPU and DNR bypass") (date "2026-12-29") (rev "D3-03") (company "Rootkit Labs"))
 	(lib_symbols
 		(symbol "A523Power:VDD_CPUB"
 			(power global)
@@ -80,9 +74,7 @@
 			(symbol "VDD_CPUB_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27)
-						(xy 0 2.54)
-						(xy 1.27 1.27)
+						(xy -1.27 1.27) (xy 0 2.54) (xy 1.27 1.27)
 					)
 					(stroke
 						(width 0)
@@ -94,8 +86,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -197,9 +188,7 @@
 			(symbol "VDD_CPUL_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27)
-						(xy 0 2.54)
-						(xy 1.27 1.27)
+						(xy -1.27 1.27) (xy 0 2.54) (xy 1.27 1.27)
 					)
 					(stroke
 						(width 0)
@@ -211,8 +200,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -314,9 +302,7 @@
 			(symbol "VDD_DNR_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27)
-						(xy 0 2.54)
-						(xy 1.27 1.27)
+						(xy -1.27 1.27) (xy 0 2.54) (xy 1.27 1.27)
 					)
 					(stroke
 						(width 0)
@@ -328,8 +314,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -456,8 +441,7 @@
 			(symbol "C_Small_0_1"
 				(polyline
 					(pts
-						(xy -1.524 0.508)
-						(xy 1.524 0.508)
+						(xy -1.524 0.508) (xy 1.524 0.508)
 					)
 					(stroke
 						(width 0.3048)
@@ -469,8 +453,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 -0.508)
-						(xy 1.524 -0.508)
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
 						(width 0.3048)
@@ -603,12 +586,7 @@
 			(symbol "GND_0_1"
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -1.27)
-						(xy 1.27 -1.27)
-						(xy 0 -2.54)
-						(xy -1.27 -1.27)
-						(xy 0 -1.27)
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
 					)
 					(stroke
 						(width 0)
@@ -642,6 +620,24 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "T527 CPU and DNR bypass"
+		(exclude_from_sim no)
+		(at 20.32 15.24 0)
+		(effects
+			(font (size 2.032 2.032))
+			(justify left top)
+		)
+		(uuid "6ac602e5-99a1-55f7-9d34-a735c57cd709")
+	)
+	(text "Place each bank beside its supply balls with a short ground return. Check capacitance at operating bias.\nKeep the regulator output capacitors beside their inductors. Route the sense lines away from switching nodes.\nSee sheet 10 for the processor supply pins and VDD_SYS bypass."
+		(exclude_from_sim no)
+		(at 25.4 152.4 0)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left top)
+		)
+		(uuid "d0ffda26-0737-53c2-92e4-887647464ac8")
+	)
 	(junction
 		(at 66.04 116.84)
 		(diameter 0)
@@ -671,6 +667,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "330182db-92f6-5b9c-b73f-3ada3f8a5009")
+	)
+	(junction
+		(at 96.52 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "36035a6d-21cc-437c-ac2a-afce379aa264")
 	)
 	(junction
 		(at 50.8 127)
@@ -733,6 +735,12 @@
 		(uuid "727f359a-d6c0-5103-aaac-fefb2f8c7975")
 	)
 	(junction
+		(at 96.52 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c7178ec-f9d0-420f-8058-6108e401de5d")
+	)
+	(junction
 		(at 81.28 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -786,20 +794,9 @@
 		(color 0 0 0 0)
 		(uuid "fd6ce52e-8f82-5d78-a5b1-0263ac13a490")
 	)
-	(junction
-		(at 96.52 116.84)
-		(diameter 0)
-		(uuid "36035a6d-21cc-437c-ac2a-afce379aa264")
-	)
-	(junction
-		(at 96.52 127)
-		(diameter 0)
-		(uuid "7c7178ec-f9d0-420f-8058-6108e401de5d")
-	)
 	(wire
 		(pts
-			(xy 81.28 127)
-			(xy 111.76 127)
+			(xy 81.28 127) (xy 111.76 127)
 		)
 		(stroke
 			(width 0)
@@ -809,8 +806,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 35.56)
-			(xy 66.04 35.56)
+			(xy 50.8 35.56) (xy 66.04 35.56)
 		)
 		(stroke
 			(width 0)
@@ -820,8 +816,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 35.56)
-			(xy 111.76 35.56)
+			(xy 96.52 35.56) (xy 111.76 35.56)
 		)
 		(stroke
 			(width 0)
@@ -831,8 +826,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 38.1)
-			(xy 35.56 35.56)
+			(xy 35.56 38.1) (xy 35.56 35.56)
 		)
 		(stroke
 			(width 0)
@@ -842,8 +836,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 45.72)
-			(xy 50.8 45.72)
+			(xy 35.56 45.72) (xy 50.8 45.72)
 		)
 		(stroke
 			(width 0)
@@ -853,8 +846,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 116.84)
-			(xy 50.8 116.84)
+			(xy 35.56 116.84) (xy 50.8 116.84)
 		)
 		(stroke
 			(width 0)
@@ -864,8 +856,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 76.2)
-			(xy 81.28 76.2)
+			(xy 66.04 76.2) (xy 81.28 76.2)
 		)
 		(stroke
 			(width 0)
@@ -875,8 +866,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 76.2)
-			(xy 96.52 76.2)
+			(xy 81.28 76.2) (xy 96.52 76.2)
 		)
 		(stroke
 			(width 0)
@@ -886,8 +876,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 38.1)
-			(xy 81.28 35.56)
+			(xy 81.28 38.1) (xy 81.28 35.56)
 		)
 		(stroke
 			(width 0)
@@ -897,8 +886,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 38.1)
-			(xy 96.52 35.56)
+			(xy 96.52 38.1) (xy 96.52 35.56)
 		)
 		(stroke
 			(width 0)
@@ -908,8 +896,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 78.74)
-			(xy 66.04 76.2)
+			(xy 66.04 78.74) (xy 66.04 76.2)
 		)
 		(stroke
 			(width 0)
@@ -919,8 +906,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 83.82)
-			(xy 111.76 86.36)
+			(xy 111.76 83.82) (xy 111.76 86.36)
 		)
 		(stroke
 			(width 0)
@@ -930,8 +916,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 45.72)
-			(xy 96.52 45.72)
+			(xy 81.28 45.72) (xy 96.52 45.72)
 		)
 		(stroke
 			(width 0)
@@ -941,8 +926,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 124.46)
-			(xy 111.76 127)
+			(xy 111.76 124.46) (xy 111.76 127)
 		)
 		(stroke
 			(width 0)
@@ -952,8 +936,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 45.72)
-			(xy 111.76 45.72)
+			(xy 96.52 45.72) (xy 111.76 45.72)
 		)
 		(stroke
 			(width 0)
@@ -963,8 +946,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 78.74)
-			(xy 50.8 76.2)
+			(xy 50.8 78.74) (xy 50.8 76.2)
 		)
 		(stroke
 			(width 0)
@@ -974,8 +956,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 83.82)
-			(xy 50.8 86.36)
+			(xy 50.8 83.82) (xy 50.8 86.36)
 		)
 		(stroke
 			(width 0)
@@ -985,8 +966,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 119.38)
-			(xy 35.56 116.84)
+			(xy 35.56 119.38) (xy 35.56 116.84)
 		)
 		(stroke
 			(width 0)
@@ -996,8 +976,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 86.36)
-			(xy 81.28 86.36)
+			(xy 66.04 86.36) (xy 81.28 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1007,8 +986,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 38.1)
-			(xy 50.8 35.56)
+			(xy 50.8 38.1) (xy 50.8 35.56)
 		)
 		(stroke
 			(width 0)
@@ -1018,8 +996,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 43.18)
-			(xy 66.04 45.72)
+			(xy 66.04 43.18) (xy 66.04 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1029,8 +1006,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 127)
-			(xy 66.04 127)
+			(xy 50.8 127) (xy 66.04 127)
 		)
 		(stroke
 			(width 0)
@@ -1040,8 +1016,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 35.56)
-			(xy 50.8 35.56)
+			(xy 35.56 35.56) (xy 50.8 35.56)
 		)
 		(stroke
 			(width 0)
@@ -1051,8 +1026,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 38.1)
-			(xy 111.76 35.56)
+			(xy 111.76 38.1) (xy 111.76 35.56)
 		)
 		(stroke
 			(width 0)
@@ -1062,8 +1036,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 43.18)
-			(xy 127 45.72)
+			(xy 127 43.18) (xy 127 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1073,8 +1046,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 119.38)
-			(xy 111.76 116.84)
+			(xy 111.76 119.38) (xy 111.76 116.84)
 		)
 		(stroke
 			(width 0)
@@ -1084,8 +1056,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 35.56)
-			(xy 96.52 35.56)
+			(xy 81.28 35.56) (xy 96.52 35.56)
 		)
 		(stroke
 			(width 0)
@@ -1095,8 +1066,27 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 83.82)
-			(xy 96.52 86.36)
+			(xy 66.04 116.84) (xy 66.04 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d30d78b-4bd9-4745-ae8e-efbef9ec6815")
+	)
+	(wire
+		(pts
+			(xy 66.04 124.46) (xy 66.04 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "683d9685-1aa6-43a8-a359-84975a9d1021")
+	)
+	(wire
+		(pts
+			(xy 96.52 83.82) (xy 96.52 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1106,8 +1096,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 119.38)
-			(xy 81.28 116.84)
+			(xy 81.28 119.38) (xy 81.28 116.84)
 		)
 		(stroke
 			(width 0)
@@ -1117,8 +1106,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 43.18)
-			(xy 50.8 45.72)
+			(xy 50.8 43.18) (xy 50.8 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1128,8 +1116,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 76.2)
-			(xy 66.04 76.2)
+			(xy 50.8 76.2) (xy 66.04 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1139,8 +1126,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 78.74)
-			(xy 81.28 76.2)
+			(xy 81.28 78.74) (xy 81.28 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1150,8 +1136,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 124.46)
-			(xy 81.28 127)
+			(xy 81.28 124.46) (xy 81.28 127)
 		)
 		(stroke
 			(width 0)
@@ -1161,8 +1146,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 86.36)
-			(xy 50.8 86.36)
+			(xy 35.56 86.36) (xy 50.8 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1172,8 +1156,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 38.1)
-			(xy 127 35.56)
+			(xy 127 38.1) (xy 127 35.56)
 		)
 		(stroke
 			(width 0)
@@ -1183,8 +1166,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 76.2)
-			(xy 111.76 76.2)
+			(xy 96.52 76.2) (xy 111.76 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1194,8 +1176,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 124.46)
-			(xy 50.8 127)
+			(xy 50.8 124.46) (xy 50.8 127)
 		)
 		(stroke
 			(width 0)
@@ -1205,8 +1186,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 78.74)
-			(xy 111.76 76.2)
+			(xy 111.76 78.74) (xy 111.76 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1216,8 +1196,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 127)
-			(xy 50.8 127)
+			(xy 35.56 127) (xy 50.8 127)
 		)
 		(stroke
 			(width 0)
@@ -1227,8 +1206,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 78.74)
-			(xy 96.52 76.2)
+			(xy 96.52 78.74) (xy 96.52 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1238,8 +1216,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 43.18)
-			(xy 35.56 45.72)
+			(xy 35.56 43.18) (xy 35.56 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1249,8 +1226,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 43.18)
-			(xy 96.52 45.72)
+			(xy 96.52 43.18) (xy 96.52 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1260,8 +1236,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 35.56)
-			(xy 81.28 35.56)
+			(xy 66.04 35.56) (xy 81.28 35.56)
 		)
 		(stroke
 			(width 0)
@@ -1271,8 +1246,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 116.84)
-			(xy 66.04 116.84)
+			(xy 50.8 116.84) (xy 66.04 116.84)
 		)
 		(stroke
 			(width 0)
@@ -1282,8 +1256,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 86.36)
-			(xy 96.52 86.36)
+			(xy 81.28 86.36) (xy 96.52 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1293,8 +1266,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 76.2)
-			(xy 50.8 76.2)
+			(xy 35.56 76.2) (xy 50.8 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1304,8 +1276,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 119.38)
-			(xy 50.8 116.84)
+			(xy 50.8 119.38) (xy 50.8 116.84)
 		)
 		(stroke
 			(width 0)
@@ -1315,8 +1286,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 86.36)
-			(xy 66.04 86.36)
+			(xy 50.8 86.36) (xy 66.04 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1326,8 +1296,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 116.84)
-			(xy 81.28 116.84)
+			(xy 66.04 116.84) (xy 81.28 116.84)
 		)
 		(stroke
 			(width 0)
@@ -1337,8 +1306,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 83.82)
-			(xy 81.28 86.36)
+			(xy 81.28 83.82) (xy 81.28 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1348,8 +1316,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 35.56)
-			(xy 127 35.56)
+			(xy 111.76 35.56) (xy 127 35.56)
 		)
 		(stroke
 			(width 0)
@@ -1359,8 +1326,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 45.72)
-			(xy 66.04 45.72)
+			(xy 50.8 45.72) (xy 66.04 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1370,8 +1336,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 83.82)
-			(xy 35.56 86.36)
+			(xy 35.56 83.82) (xy 35.56 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1381,8 +1346,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 45.72)
-			(xy 81.28 45.72)
+			(xy 66.04 45.72) (xy 81.28 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1392,8 +1356,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 124.46)
-			(xy 35.56 127)
+			(xy 35.56 124.46) (xy 35.56 127)
 		)
 		(stroke
 			(width 0)
@@ -1403,8 +1366,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 78.74)
-			(xy 35.56 76.2)
+			(xy 35.56 78.74) (xy 35.56 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1414,8 +1376,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 116.84)
-			(xy 111.76 116.84)
+			(xy 81.28 116.84) (xy 111.76 116.84)
 		)
 		(stroke
 			(width 0)
@@ -1425,8 +1386,17 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 43.18)
-			(xy 81.28 45.72)
+			(xy 96.52 116.84) (xy 96.52 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db7e01e7-e664-4aab-9bc0-e7c136c773cd")
+	)
+	(wire
+		(pts
+			(xy 81.28 43.18) (xy 81.28 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1436,8 +1406,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 127)
-			(xy 81.28 127)
+			(xy 66.04 127) (xy 81.28 127)
 		)
 		(stroke
 			(width 0)
@@ -1447,8 +1416,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 45.72)
-			(xy 127 45.72)
+			(xy 111.76 45.72) (xy 127 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1458,8 +1426,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 38.1)
-			(xy 66.04 35.56)
+			(xy 66.04 38.1) (xy 66.04 35.56)
 		)
 		(stroke
 			(width 0)
@@ -1469,8 +1436,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 86.36)
-			(xy 111.76 86.36)
+			(xy 96.52 86.36) (xy 111.76 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1480,8 +1446,17 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 43.18)
-			(xy 111.76 45.72)
+			(xy 96.52 124.46) (xy 96.52 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5d6e43e-479b-4234-b066-e776ba3be00c")
+	)
+	(wire
+		(pts
+			(xy 111.76 43.18) (xy 111.76 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1491,8 +1466,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 83.82)
-			(xy 66.04 86.36)
+			(xy 66.04 83.82) (xy 66.04 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1500,198 +1474,129 @@
 		)
 		(uuid "ff9ed1c6-c8dd-5428-97d6-bef19975e4e6")
 	)
-	(wire
-		(pts
-			(xy 66.04 116.84)
-			(xy 66.04 119.38)
-		)
-		(uuid "5d30d78b-4bd9-4745-ae8e-efbef9ec6815")
-	)
-	(wire
-		(pts
-			(xy 66.04 124.46)
-			(xy 66.04 127)
-		)
-		(uuid "683d9685-1aa6-43a8-a359-84975a9d1021")
-	)
-	(wire
-		(pts
-			(xy 96.52 116.84)
-			(xy 96.52 119.38)
-		)
-		(uuid "db7e01e7-e664-4aab-9bc0-e7c136c773cd")
-	)
-	(wire
-		(pts
-			(xy 96.52 124.46)
-			(xy 96.52 127)
-		)
-		(uuid "f5d6e43e-479b-4234-b066-e776ba3be00c")
-	)
-	(text "CPU / DNR decoupling: place at the SoC balls"
-		(at 20.32 15.24 0)
-		(effects
-			(font
-				(size 2.032 2.032)
-			)
-			(justify left top)
-		)
-		(uuid "6ac602e5-99a1-55f7-9d34-a735c57cd709")
-	)
-	(text "Populated capacitances follow Allwinner STD / hardware guide p39.\nKeep the individual capacitors at the corresponding ball clusters; bulk PMIC output capacitors are additional.\nUse X5R/X7R parts with adequate effective capacitance at the operating voltage.\nFeedback routing: M19 CPUB, V16 CPUL, L15 SYS, W10 DNR."
-		(at 25.4 152.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "d0ffda26-0737-53c2-92e4-887647464ac8")
-	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 81.28 40.64 0)
+		(at 127 40.64 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "0325ea51-2988-52ce-b501-b47970c15c3e")
 		(property "Reference" "C223"
-			(at 85.09 39.37 0)
+			(at 130.81 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Value" "2.2uF"
-			(at 85.09 41.91 0)
+			(at 130.81 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 85.09 41.91 0)
+			(at 130.81 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 41.91 0)
+			(at 130.81 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 85.09 41.91 0)
+			(at 130.81 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "10V"
-			(at 85.09 41.91 0)
+			(at 130.81 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 85.09 41.91 0)
+			(at 130.81 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "80b7aa90-5cb0-4933-a4b1-5c3101833b56")
-		)
-		(pin "2"
-			(uuid "2b2113e2-aed8-4b12-987b-87f1a5a66c7c")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351"
-					(reference "C223")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C107369"
-			(at 81.28 40.64 0)
+			(at 127 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "MPN" "CL05A225KP5NSNC"
-			(at 81.28 40.64 0)
+			(at 127 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 81.28 40.64 0)
+			(at 127 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
-		))
+		)
+		(pin "1" (uuid "80b7aa90-5cb0-4933-a4b1-5c3101833b56"))
+		(pin "2" (uuid "2b2113e2-aed8-4b12-987b-87f1a5a66c7c"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C223") (unit 1))
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 35.56 127 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "0384a330-2917-5fe2-9d4f-e0c35274a620")
 		(property "Reference" "#PWR0377003552"
@@ -1746,8 +1651,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "d847c9ff-ce6b-4113-8207-61d80f0adcdb")
 		)
@@ -1762,285 +1665,241 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 50.8 40.64 0)
+		(at 96.52 40.64 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "085bbaaf-2964-53c5-b5cf-3e792b7e25db")
 		(property "Reference" "C221"
-			(at 54.61 39.37 0)
+			(at 100.33 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
-			(at 54.61 41.91 0)
+		(property "Value" "4.7uF"
+			(at 100.33 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 54.61 41.91 0)
+			(at 100.33 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 41.91 0)
+			(at 100.33 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 54.61 41.91 0)
+			(at 100.33 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		
-		
-		(property "Voltage" "6.3V"
-			(at 54.61 41.91 0)
+		(property "Voltage" "10V"
+			(at 100.33 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 54.61 41.91 0)
+			(at 100.33 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "fe102359-005a-4091-b776-b7bceaf1ea27")
-		)
-		(pin "2"
-			(uuid "6bc6a7a6-4b66-4d62-bbe5-46adad11a6b5")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351"
-					(reference "C221")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property "LCSC" "C105226"
-			(at 50.8 40.64 0)
+		(property "LCSC" "C368809"
+			(at 96.52 40.64 0)
 			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05A226MQ5QUNC"
-			(at 50.8 40.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 50.8 40.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 66.04 81.28 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0b759f17-7db2-5687-9193-a02ad563d2cc")
-		(property "Reference" "C232"
-			(at 69.85 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "MPN" "CL05A475KP5NRNC"
+			(at 96.52 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 96.52 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1" (uuid "fe102359-005a-4091-b776-b7bceaf1ea27"))
+		(pin "2" (uuid "6bc6a7a6-4b66-4d62-bbe5-46adad11a6b5"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C221") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 96.52 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0b759f17-7db2-5687-9193-a02ad563d2cc")
+		(property "Reference" "C232"
+			(at 100.33 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Value" "2.2uF"
-			(at 69.85 82.55 0)
+			(at 100.33 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 69.85 82.55 0)
+			(at 100.33 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 82.55 0)
+			(at 100.33 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 69.85 82.55 0)
+			(at 100.33 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "6.3V"
-			(at 69.85 82.55 0)
+			(at 100.33 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 69.85 82.55 0)
+			(at 100.33 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "76204a84-70a1-4fac-a3b1-8ed59330d788")
-		)
-		(pin "2"
-			(uuid "9b9876a8-1bb6-4658-bcd1-deb98554f0fc")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351"
-					(reference "C232")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C77762"
-			(at 66.04 81.28 0)
+			(at 96.52 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "MPN" "CL03A225MQ3CRNC"
-			(at 66.04 81.28 0)
+			(at 96.52 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 66.04 81.28 0)
+			(at 96.52 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
-		))
+		)
+		(pin "1" (uuid "76204a84-70a1-4fac-a3b1-8ed59330d788"))
+		(pin "2" (uuid "9b9876a8-1bb6-4658-bcd1-deb98554f0fc"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C232") (unit 1))
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 81.28 121.92 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "218bea52-8846-5019-abb1-7b6ee4862b7b")
 		(property "Reference" "C243"
@@ -2101,8 +1960,6 @@
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "6.3V"
 			(at 85.09 123.19 0)
 			(hide yes)
@@ -2127,8 +1984,39 @@
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
+		(property "LCSC" "C77762"
+			(at 81.28 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL03A225MQ3CRNC"
+			(at 81.28 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 81.28 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8cf622b3-6ba0-410c-85e8-7379bb2694ae")
 		)
@@ -2143,178 +2031,130 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C77762"
-			(at 81.28 121.92 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL03A225MQ3CRNC"
-			(at 81.28 121.92 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 81.28 121.92 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 35.56 81.28 0)
+		(at 66.04 81.28 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "340b49c5-c127-55ab-908d-05c5ee447d35")
 		(property "Reference" "C230"
-			(at 39.37 80.01 0)
+			(at 69.85 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
-			(at 39.37 82.55 0)
+		(property "Value" "4.7uF"
+			(at 69.85 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 39.37 82.55 0)
+			(at 69.85 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 82.55 0)
+			(at 69.85 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 39.37 82.55 0)
+			(at 69.85 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		
-		
-		(property "Voltage" "6.3V"
-			(at 39.37 82.55 0)
+		(property "Voltage" "10V"
+			(at 69.85 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 39.37 82.55 0)
+			(at 69.85 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "e8052b84-2dea-479a-b9a4-e29252f1c4f3")
-		)
-		(pin "2"
-			(uuid "2d796224-b180-46fb-8041-1cc4f5242730")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351"
-					(reference "C230")
-					(unit 1)
-				)
+		(property "LCSC" "C368809"
+			(at 66.04 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
 			)
 		)
-	
-		(property "LCSC" "C105226"
-			(at 35.56 81.28 0)
+		(property "MPN" "CL05A475KP5NRNC"
+			(at 66.04 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05A226MQ5QUNC"
-			(at 35.56 81.28 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 35.56 81.28 0)
+			(at 66.04 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
-		))
+		)
+		(pin "1" (uuid "e8052b84-2dea-479a-b9a4-e29252f1c4f3"))
+		(pin "2" (uuid "2d796224-b180-46fb-8041-1cc4f5242730"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C230") (unit 1))
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 35.56 86.36 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a0876a6-556d-5fb8-bc30-c7613f3d2d87")
 		(property "Reference" "#PWR0842705799"
@@ -2369,8 +2209,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "bbf11307-2d47-4fc8-98aa-b51d5f79cb9c")
 		)
@@ -2385,285 +2223,241 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 81.28 81.28 0)
+		(at 127 81.28 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "522aabdb-d71c-514c-86f9-9a975690d908")
 		(property "Reference" "C233"
-			(at 85.09 80.01 0)
+			(at 130.81 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(property "Value" "2.2uF"
-			(at 85.09 82.55 0)
+		(property "Value" "100nF"
+			(at 130.81 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 85.09 82.55 0)
+			(at 130.81 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 82.55 0)
+			(at 130.81 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 85.09 82.55 0)
+			(at 130.81 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		
-		
-		(property "Voltage" "6.3V"
-			(at 85.09 82.55 0)
+		(property "Voltage" "25V"
+			(at 130.81 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 85.09 82.55 0)
+			(at 130.81 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "f68fe491-5ff8-4d4c-99f6-42504509790c")
+		(property "LCSC" "C76939"
+			(at 127 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
 		)
-		(pin "2"
-			(uuid "d2222dc0-c855-431f-ac3b-f95614918b77")
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 127 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 127 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1" (uuid "f68fe491-5ff8-4d4c-99f6-42504509790c"))
+		(pin "2" (uuid "d2222dc0-c855-431f-ac3b-f95614918b77"))
 		(instances
 			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351"
-					(reference "C233")
-					(unit 1)
-				)
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C233") (unit 1))
 			)
 		)
-	
-		(property "LCSC" "C77762"
-			(at 81.28 81.28 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL03A225MQ3CRNC"
-			(at 81.28 81.28 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 81.28 81.28 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 96.52 40.64 0)
+		(at 142.24 40.64 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "5411f563-ea3f-59a0-b31f-2eb24e705b4a")
 		(property "Reference" "C224"
-			(at 100.33 39.37 0)
+			(at 146.05 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(property "Value" "1uF"
-			(at 100.33 41.91 0)
+		(property "Value" "100nF"
+			(at 146.05 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 100.33 41.91 0)
+			(at 146.05 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 41.91 0)
+			(at 146.05 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 100.33 41.91 0)
+			(at 146.05 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		
-		
-		(property "Voltage" "25V"
-			(at 100.33 41.91 0)
+		(property "Voltage" "16V"
+			(at 146.05 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(property "Dielectric" "X5R"
-			(at 100.33 41.91 0)
+		(property "Dielectric" "X7R"
+			(at 146.05 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "b5e0162c-e3dc-48f9-8e4a-70e25931cfaa")
-		)
-		(pin "2"
-			(uuid "648ccebc-c845-42cd-ac4d-360aad0a1854")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351"
-					(reference "C224")
-					(unit 1)
-				)
+		(property "LCSC" "C1525"
+			(at 142.24 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
 			)
 		)
-	
-		(property "LCSC" "C52923"
-			(at 96.52 40.64 0)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 142.24 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05A105KA5NQNC"
-			(at 96.52 40.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 96.52 40.64 0)
+			(at 142.24 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
-		))
+		)
+		(pin "1" (uuid "b5e0162c-e3dc-48f9-8e4a-70e25931cfaa"))
+		(pin "2" (uuid "648ccebc-c845-42cd-ac4d-360aad0a1854"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C224") (unit 1))
+			)
+		)
+	)
 	(symbol
 		(lib_id "A523Power:VDD_CPUB")
 		(at 35.56 35.56 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b778f0d-559f-5414-b8b5-1b7210dd9164")
 		(property "Reference" "#PWR0954003812"
@@ -2717,8 +2511,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "3bd10767-6d62-4975-b5d4-a76c3a84145d")
 		)
@@ -2733,706 +2525,477 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 50.8 81.28 0)
+		(at 81.28 81.28 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c2d456f-ed40-56da-b32e-44e5a7ef4ae6")
 		(property "Reference" "C231"
-			(at 54.61 80.01 0)
+			(at 85.09 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
-			(at 54.61 82.55 0)
+		(property "Value" "4.7uF"
+			(at 85.09 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 54.61 82.55 0)
+			(at 85.09 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 82.55 0)
+			(at 85.09 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 54.61 82.55 0)
+			(at 85.09 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		
-		
-		(property "Voltage" "6.3V"
-			(at 54.61 82.55 0)
+		(property "Voltage" "10V"
+			(at 85.09 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 54.61 82.55 0)
+			(at 85.09 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "8cc4eb0c-c31c-4bb5-973a-404e9b3dbb0a")
-		)
-		(pin "2"
-			(uuid "78983bcf-06e2-4073-bb09-c79cbee0e006")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351"
-					(reference "C231")
-					(unit 1)
-				)
+		(property "LCSC" "C368809"
+			(at 81.28 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
 			)
 		)
-	
-		(property "LCSC" "C105226"
-			(at 50.8 81.28 0)
+		(property "MPN" "CL05A475KP5NRNC"
+			(at 81.28 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05A226MQ5QUNC"
-			(at 50.8 81.28 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 50.8 81.28 0)
+			(at 81.28 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
-		))
+		)
+		(pin "1" (uuid "8cc4eb0c-c31c-4bb5-973a-404e9b3dbb0a"))
+		(pin "2" (uuid "78983bcf-06e2-4073-bb09-c79cbee0e006"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C231") (unit 1))
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 96.52 81.28 0)
+		(at 142.24 81.28 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b6af647-640e-5162-8c7e-673ac103361e")
 		(property "Reference" "C234"
-			(at 100.33 80.01 0)
+			(at 146.05 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(property "Value" "1uF"
-			(at 100.33 82.55 0)
+		(property "Value" "100nF"
+			(at 146.05 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 100.33 82.55 0)
+			(at 146.05 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 82.55 0)
+			(at 146.05 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 100.33 82.55 0)
+			(at 146.05 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		
-		
-		(property "Voltage" "10V"
-			(at 100.33 82.55 0)
+		(property "Voltage" "25V"
+			(at 146.05 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 100.33 82.55 0)
+			(at 146.05 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "ecafab08-290e-41f5-bd69-33fac4cd3eb2")
-		)
-		(pin "2"
-			(uuid "7ca9c29d-a833-4abc-ad5a-f22fb85e967f")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351"
-					(reference "C234")
-					(unit 1)
-				)
+		(property "LCSC" "C76939"
+			(at 142.24 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
 			)
 		)
-	
-		(property "LCSC" "C181054"
-			(at 96.52 81.28 0)
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 142.24 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM033R61A105ME15D"
-			(at 96.52 81.28 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 96.52 81.28 0)
+			(at 142.24 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
-		))
+		)
+		(pin "1" (uuid "ecafab08-290e-41f5-bd69-33fac4cd3eb2"))
+		(pin "2" (uuid "7ca9c29d-a833-4abc-ad5a-f22fb85e967f"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C234") (unit 1))
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 111.76 40.64 0)
+		(at 157.48 40.64 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "827fafd0-4b5d-5245-89d7-84f328cdc959")
 		(property "Reference" "C225"
-			(at 115.57 39.37 0)
+			(at 161.29 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(property "Value" "2.2uF"
-			(at 115.57 41.91 0)
+		(property "Value" "100nF"
+			(at 161.29 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 115.57 41.91 0)
+			(at 161.29 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 41.91 0)
+			(at 161.29 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 115.57 41.91 0)
+			(at 161.29 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		
-		
-		(property "Voltage" "10V"
-			(at 115.57 41.91 0)
+		(property "Voltage" "16V"
+			(at 161.29 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(property "Dielectric" "X5R"
-			(at 115.57 41.91 0)
+		(property "Dielectric" "X7R"
+			(at 161.29 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "dcc7f2f0-e2c5-470d-81a4-551279525f48")
-		)
-		(pin "2"
-			(uuid "3105b164-7b4b-4078-9f04-a4d32f15cb30")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351"
-					(reference "C225")
-					(unit 1)
-				)
+		(property "LCSC" "C1525"
+			(at 157.48 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
 			)
 		)
-	
-		(property "LCSC" "C107369"
-			(at 111.76 40.64 0)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 157.48 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05A225KP5NSNC"
-			(at 111.76 40.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 111.76 40.64 0)
+			(at 157.48 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
-		))
+		)
+		(pin "1" (uuid "dcc7f2f0-e2c5-470d-81a4-551279525f48"))
+		(pin "2" (uuid "3105b164-7b4b-4078-9f04-a4d32f15cb30"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C225") (unit 1))
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 35.56 40.64 0)
+		(at 81.28 40.64 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "889f1b5d-e093-58c5-b385-dd6aa842d93b")
 		(property "Reference" "C220"
-			(at 39.37 39.37 0)
+			(at 85.09 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
-			(at 39.37 41.91 0)
+		(property "Value" "4.7uF"
+			(at 85.09 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 39.37 41.91 0)
+			(at 85.09 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 41.91 0)
+			(at 85.09 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 39.37 41.91 0)
+			(at 85.09 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		
-		
-		(property "Voltage" "6.3V"
-			(at 39.37 41.91 0)
+		(property "Voltage" "10V"
+			(at 85.09 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 39.37 41.91 0)
+			(at 85.09 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "e928b798-acac-4704-8a89-77ad52112be4")
-		)
-		(pin "2"
-			(uuid "1b874a5f-305a-4aa0-8c52-eec2255e2c7e")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351"
-					(reference "C220")
-					(unit 1)
-				)
+		(property "LCSC" "C368809"
+			(at 81.28 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
 			)
 		)
-	
-		(property "LCSC" "C105226"
-			(at 35.56 40.64 0)
+		(property "MPN" "CL05A475KP5NRNC"
+			(at 81.28 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05A226MQ5QUNC"
-			(at 35.56 40.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 35.56 40.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 50.8 121.92 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8fbcb740-e987-5f79-8250-ab3f0cb14bf6")
-		(property "Reference" "C241"
-			(at 54.61 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.2uF"
-			(at 54.61 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 54.61 123.19 0)
+			(at 81.28 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
+				(font (size 1.27 1.27))
 			)
 		)
-		(property "Datasheet" ""
-			(at 54.61 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 54.61 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		
-		
-		(property "Voltage" "6.3V"
-			(at 54.61 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "X5R"
-			(at 54.61 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "dfb5552c-0550-4938-8430-dbc5be7ca4f0")
-		)
-		(pin "2"
-			(uuid "26fdc33f-2241-4a50-8b80-a188f500d8d3")
-		)
+		(pin "1" (uuid "e928b798-acac-4704-8a89-77ad52112be4"))
+		(pin "2" (uuid "1b874a5f-305a-4aa0-8c52-eec2255e2c7e"))
 		(instances
 			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351"
-					(reference "C241")
-					(unit 1)
-				)
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C220") (unit 1))
 			)
 		)
-	
-		(property "LCSC" "C77762"
-			(at 50.8 121.92 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL03A225MQ3CRNC"
-			(at 50.8 121.92 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 50.8 121.92 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 111.76 121.92 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
-		(uuid "a3b8e2f9-3603-55e3-aa58-8b692ccecdde")
-		(property "Reference" "C245"
+		(uuid "8fbcb740-e987-5f79-8250-ab3f0cb14bf6")
+		(property "Reference" "C241"
 			(at 115.57 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
@@ -3441,9 +3004,7 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
@@ -3453,9 +3014,7 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
@@ -3465,9 +3024,7 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
@@ -3477,23 +3034,17 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "25V"
 			(at 115.57 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
@@ -3503,63 +3054,277 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "d313c667-7616-403b-8b83-6bbf0fe4beac")
-		)
-		(pin "2"
-			(uuid "2645f63d-fd0c-4134-ad64-7cd44ee53b06")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351"
-					(reference "C245")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C76939"
 			(at 111.76 121.92 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "MPN" "GRM033R61E104KE14D"
 			(at 111.76 121.92 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Manufacturer" "Murata"
 			(at 111.76 121.92 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
-		))
+		)
+		(pin "1" (uuid "dfb5552c-0550-4938-8430-dbc5be7ca4f0"))
+		(pin "2" (uuid "26fdc33f-2241-4a50-8b80-a188f500d8d3"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C241") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 66.04 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a2a745a-d827-4f20-8d5a-7e63e21ba459")
+		(property "Reference" "C242"
+			(at 69.85 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Value" "2.2uF"
+			(at 69.85 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 66.04 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 66.04 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 66.04 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "LCSC" "C77762"
+			(at 66.04 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "MPN" "CL03A225MQ3CRNC"
+			(at 66.04 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 66.04 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Voltage" "6.3V"
+			(at 66.04 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1" (uuid "95296de2-9722-4e94-a17a-ed036450c392"))
+		(pin "2" (uuid "433b234b-1b50-4e28-8cb8-e1ab8f239f07"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C242") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 127 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a3b8e2f9-3603-55e3-aa58-8b692ccecdde")
+		(property "Reference" "C245"
+			(at 130.81 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 130.81 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 130.81 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 130.81 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 130.81 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 130.81 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "LCSC" "C76939"
+			(at 127 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 127 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 127 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1" (uuid "d313c667-7616-403b-8b83-6bbf0fe4beac"))
+		(pin "2" (uuid "2645f63d-fd0c-4134-ad64-7cd44ee53b06"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C245") (unit 1))
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 111.76 81.28 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "ab943df0-d2f9-5697-befb-b084c1b26b47")
 		(property "Reference" "C235"
@@ -3620,8 +3385,6 @@
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "6.3V"
 			(at 115.57 82.55 0)
 			(hide yes)
@@ -3646,8 +3409,39 @@
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
+		(property "LCSC" "C77762"
+			(at 111.76 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL03A225MQ3CRNC"
+			(at 111.76 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 111.76 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "59694178-5917-477e-92db-1c584fe99662")
 		)
@@ -3662,178 +3456,130 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C77762"
-			(at 111.76 81.28 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL03A225MQ3CRNC"
-			(at 111.76 81.28 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 111.76 81.28 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 66.04 40.64 0)
+		(at 111.76 40.64 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "aea716d1-1b99-541c-aed5-c586683067a7")
 		(property "Reference" "C222"
-			(at 69.85 39.37 0)
+			(at 115.57 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Value" "2.2uF"
-			(at 69.85 41.91 0)
+			(at 115.57 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 69.85 41.91 0)
+			(at 115.57 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 41.91 0)
+			(at 115.57 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 69.85 41.91 0)
+			(at 115.57 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "10V"
-			(at 69.85 41.91 0)
+			(at 115.57 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 69.85 41.91 0)
+			(at 115.57 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "713a7585-0676-4715-8766-304ee4293001")
-		)
-		(pin "2"
-			(uuid "14510ee0-0c6e-4941-9a61-80e2f6d248e4")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351"
-					(reference "C222")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C107369"
-			(at 66.04 40.64 0)
+			(at 111.76 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "MPN" "CL05A225KP5NSNC"
-			(at 66.04 40.64 0)
+			(at 111.76 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 66.04 40.64 0)
+			(at 111.76 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
-		))
+		)
+		(pin "1" (uuid "713a7585-0676-4715-8766-304ee4293001"))
+		(pin "2" (uuid "14510ee0-0c6e-4941-9a61-80e2f6d248e4"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C222") (unit 1))
+			)
+		)
+	)
 	(symbol
 		(lib_id "A523Power:VDD_CPUL")
 		(at 35.56 76.2 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "afe998de-5e0c-57e3-bfe2-1403d38869a2")
 		(property "Reference" "#PWR0795967906"
@@ -3887,8 +3633,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "05e4ca77-789a-4d93-a12d-2e1c28377134")
 		)
@@ -3902,12 +3646,123 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 96.52 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bc5b5c3d-d218-415d-b71b-0d58602c3806")
+		(property "Reference" "C244"
+			(at 100.33 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Value" "2.2uF"
+			(at 100.33 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 96.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 96.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 96.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "LCSC" "C77762"
+			(at 96.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "MPN" "CL03A225MQ3CRNC"
+			(at 96.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 96.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Voltage" "6.3V"
+			(at 96.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "2" (uuid "95b75042-1f9c-41db-99b0-f4c14e59c5a4"))
+		(pin "1" (uuid "50c72cd7-8cec-4ae1-a54a-e976fd08819a"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C244") (unit 1))
+			)
+		)
+	)
+	(symbol
 		(lib_id "A523Power:VDD_DNR")
 		(at 35.56 116.84 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "c25fbc4a-746f-599e-ba4d-75d4dcfbcb5b")
 		(property "Reference" "#PWR0519337307"
@@ -3961,8 +3816,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "7f202035-0dae-49e0-8da2-f1a3b065043b")
 		)
@@ -3977,148 +3830,127 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 35.56 121.92 0)
+		(at 50.8 121.92 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "d44744ec-9058-5940-af00-b87ae3913c87")
 		(property "Reference" "C240"
-			(at 39.37 120.65 0)
+			(at 54.61 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
-			(at 39.37 123.19 0)
+		(property "Value" "4.7uF"
+			(at 54.61 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 39.37 123.19 0)
+			(at 54.61 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 123.19 0)
+			(at 54.61 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 39.37 123.19 0)
+			(at 54.61 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		
-		
-		(property "Voltage" "6.3V"
-			(at 39.37 123.19 0)
+		(property "Voltage" "10V"
+			(at 54.61 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 39.37 123.19 0)
+			(at 54.61 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "2542b628-a315-4ed9-9fa0-e85a272a6f2e")
-		)
-		(pin "2"
-			(uuid "5bcf91a6-6fe1-4f81-b1e0-cab1da47c570")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351"
-					(reference "C240")
-					(unit 1)
-				)
+		(property "LCSC" "C368809"
+			(at 50.8 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
 			)
 		)
-	
-		(property "LCSC" "C105226"
-			(at 35.56 121.92 0)
+		(property "MPN" "CL05A475KP5NRNC"
+			(at 50.8 121.92 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05A226MQ5QUNC"
-			(at 35.56 121.92 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 35.56 121.92 0)
+			(at 50.8 121.92 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
-		))
+		)
+		(pin "1" (uuid "2542b628-a315-4ed9-9fa0-e85a272a6f2e"))
+		(pin "2" (uuid "5bcf91a6-6fe1-4f81-b1e0-cab1da47c570"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C240") (unit 1))
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 35.56 45.72 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "e8df646a-962d-54c4-9a27-fee369e5f4be")
 		(property "Reference" "#PWR0712690878"
@@ -4173,8 +4005,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "f404c13e-e58a-4e4f-bf58-384d4c7c1be7")
 		)
@@ -4189,353 +4019,840 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 127 40.64 0)
+		(at 172.72 40.64 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "ffcddc4e-8bef-5558-b135-80a00cfc1645")
 		(property "Reference" "C226"
-			(at 130.81 39.37 0)
+			(at 176.53 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Value" "100nF"
-			(at 130.81 41.91 0)
+			(at 176.53 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 130.81 41.91 0)
+			(at 176.53 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 41.91 0)
+			(at 176.53 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 130.81 41.91 0)
+			(at 176.53 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "25V"
-			(at 130.81 41.91 0)
+			(at 176.53 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 130.81 41.91 0)
+			(at 176.53 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.016 1.016)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "10753f65-143a-4899-a380-65a49a943f32")
-		)
-		(pin "2"
-			(uuid "8f589a60-2fad-4754-8689-309371e4e343")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351"
-					(reference "C226")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C76939"
-			(at 127 40.64 0)
+			(at 172.72 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "MPN" "GRM033R61E104KE14D"
-			(at 127 40.64 0)
+			(at 172.72 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 127 40.64 0)
+			(at 172.72 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
-		))
+		)
+		(pin "1" (uuid "10753f65-143a-4899-a380-65a49a943f32"))
+		(pin "2" (uuid "8f589a60-2fad-4754-8689-309371e4e343"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C226") (unit 1))
+			)
+		)
+	)
+
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 66.04 121.92 0)
+		(at 35.56 40.64 0)
 		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
-		(uuid "9a2a745a-d827-4f20-8d5a-7e63e21ba459")
-		(property "Reference" "C242"
-			(at 66.294 120.142 0)
+		(uuid "a112518a-4b39-5d40-8622-1e83d8cab91d")
+		(property "Reference" "C227"
+			(at 39.37 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(property "Value" "2.2uF"
-			(at 66.294 123.952 0)
+		(property "Value" "22uF"
+			(at 39.37 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 66.04 121.92 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 39.37 41.91 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.016 1.016))
+				(justify left)
 			)
 		)
-		(property "Datasheet" ""
-			(at 66.04 121.92 0)
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A226MO7JZN.do"
+			(at 39.37 41.91 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.016 1.016))
+				(justify left)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 66.04 121.92 0)
+			(at 39.37 41.91 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.016 1.016))
+				(justify left)
 			)
 		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351"
-					(reference "C242")
-					(unit 1)
-				)
+		(property "Voltage" "16V"
+			(at 39.37 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
 			)
 		)
-	
 		(property "Dielectric" "X5R"
-			(at 66.04 121.92 0)
+			(at 39.37 41.91 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.016 1.016))
+				(justify left)
 			)
 		)
-		(property "LCSC" "C77762"
-			(at 66.04 121.92 0)
+		(property "LCSC" "C2762594"
+			(at 35.56 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
-		(property "MPN" "CL03A225MQ3CRNC"
-			(at 66.04 121.92 0)
+		(property "MPN" "CL10A226MO7JZNC"
+			(at 35.56 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 66.04 121.92 0)
+			(at 35.56 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
-		(property "Voltage" "6.3V"
-			(at 66.04 121.92 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(pin "1" (uuid "47e0d2cb-d80e-89fb-a4db-c9b5211505c3"))
+		(pin "2" (uuid "bacbb124-cc0c-8751-b9bd-1eba8a6e3b21"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C227") (unit 1))
 			)
-		))
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 96.52 121.92 0)
+		(at 50.8 40.64 0)
 		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
-		(uuid "bc5b5c3d-d218-415d-b71b-0d58602c3806")
-		(property "Reference" "C244"
-			(at 96.774 120.142 0)
+		(uuid "17b29886-42e1-50a3-a752-55567060c712")
+		(property "Reference" "C228"
+			(at 54.61 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(property "Value" "2.2uF"
-			(at 96.774 123.952 0)
+		(property "Value" "22uF"
+			(at 54.61 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.016 1.016))
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 96.52 121.92 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 54.61 41.91 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.016 1.016))
+				(justify left)
 			)
 		)
-		(property "Datasheet" ""
-			(at 96.52 121.92 0)
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A226MO7JZN.do"
+			(at 54.61 41.91 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.016 1.016))
+				(justify left)
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 96.52 121.92 0)
+			(at 54.61 41.91 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.016 1.016))
+				(justify left)
 			)
 		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351"
-					(reference "C244")
-					(unit 1)
-				)
+		(property "Voltage" "16V"
+			(at 54.61 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
 			)
 		)
-	
 		(property "Dielectric" "X5R"
-			(at 96.52 121.92 0)
+			(at 54.61 41.91 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.016 1.016))
+				(justify left)
 			)
 		)
-		(property "LCSC" "C77762"
-			(at 96.52 121.92 0)
+		(property "LCSC" "C2762594"
+			(at 50.8 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
-		(property "MPN" "CL03A225MQ3CRNC"
-			(at 96.52 121.92 0)
+		(property "MPN" "CL10A226MO7JZNC"
+			(at 50.8 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 96.52 121.92 0)
+			(at 50.8 40.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(font (size 1.27 1.27))
 			)
 		)
-		(property "Voltage" "6.3V"
-			(at 96.52 121.92 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(pin "1" (uuid "143b827c-e63d-8150-9d44-61d364dd16f4"))
+		(pin "2" (uuid "2eaed574-e373-8cfa-a135-296e3741ad66"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C228") (unit 1))
 			)
-		))
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 66.04 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "75bd640d-10a9-59e1-b71f-12ba1985b224")
+		(property "Reference" "C229"
+			(at 69.85 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 69.85 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 69.85 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A226MO7JZN.do"
+			(at 69.85 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 69.85 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 69.85 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 69.85 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "LCSC" "C2762594"
+			(at 66.04 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "MPN" "CL10A226MO7JZNC"
+			(at 66.04 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 66.04 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1" (uuid "5673bebc-161f-8ca0-bdf5-26064af3dcf6"))
+		(pin "2" (uuid "0d4428ac-2903-809b-96f0-44ccd53babc7"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C229") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 35.56 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "38976e0e-d804-52b9-b439-5b1fb55e39e6")
+		(property "Reference" "C236"
+			(at 39.37 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 39.37 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 39.37 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A226MO7JZN.do"
+			(at 39.37 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 39.37 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 39.37 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 39.37 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "LCSC" "C2762594"
+			(at 35.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "MPN" "CL10A226MO7JZNC"
+			(at 35.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 35.56 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1" (uuid "a23b6951-5bfc-881a-b82d-f107b4c7d787"))
+		(pin "2" (uuid "6bd9a15a-171a-847e-b777-6e7264fb1612"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C236") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 50.8 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a29029e5-bce0-516c-9c21-a99c35baf64b")
+		(property "Reference" "C237"
+			(at 54.61 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 54.61 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 54.61 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A226MO7JZN.do"
+			(at 54.61 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 54.61 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 54.61 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 54.61 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "LCSC" "C2762594"
+			(at 50.8 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "MPN" "CL10A226MO7JZNC"
+			(at 50.8 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 50.8 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1" (uuid "0625a46a-84a3-8b4d-a1e0-cfb539d0f06c"))
+		(pin "2" (uuid "3f289eff-7b3a-87ab-9dbf-7861f9be435e"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C237") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 35.56 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "80b13c9d-e97d-50ba-9960-4b5ebf139a7d")
+		(property "Reference" "C246"
+			(at 39.37 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 39.37 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 39.37 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A226MO7JZN.do"
+			(at 39.37 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 39.37 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 39.37 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 39.37 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.016 1.016))
+				(justify left)
+			)
+		)
+		(property "LCSC" "C2762594"
+			(at 35.56 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "MPN" "CL10A226MO7JZNC"
+			(at 35.56 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 35.56 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1" (uuid "aa2485bc-1ea6-8e90-94a8-0b090f87c478"))
+		(pin "2" (uuid "9336e057-76b7-835e-a4c1-2a3e34263941"))
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/32b25898-cfbe-413e-8f74-3cd6f4573351" (reference "C246") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 142.24 38.1) (xy 142.24 35.56)) (stroke (width 0) (type default)) (uuid "22031113-132e-5f88-855e-7039d746b809"))
+	(wire (pts (xy 127 35.56) (xy 142.24 35.56)) (stroke (width 0) (type default)) (uuid "04743d1a-4a9e-53bf-91c7-95333787eb75"))
+	(junction (at 127 35.56) (diameter 0) (color 0 0 0 0) (uuid "b5d99500-109f-53c9-b746-8b41386f1731"))
+	(wire (pts (xy 142.24 43.18) (xy 142.24 45.72)) (stroke (width 0) (type default)) (uuid "b4a14da1-2261-5af6-b440-aabc7794ba5a"))
+	(wire (pts (xy 127 45.72) (xy 142.24 45.72)) (stroke (width 0) (type default)) (uuid "f054dd7a-dba0-5991-b7ac-adb00aa50266"))
+	(junction (at 127 45.72) (diameter 0) (color 0 0 0 0) (uuid "bf462f71-3244-5f4d-a009-0e2ea9d70427"))
+	(wire (pts (xy 157.48 38.1) (xy 157.48 35.56)) (stroke (width 0) (type default)) (uuid "be14a8b8-4567-5589-8df8-1594739f5308"))
+	(wire (pts (xy 142.24 35.56) (xy 157.48 35.56)) (stroke (width 0) (type default)) (uuid "f1a80f22-c280-5fca-95e8-babc444bc021"))
+	(junction (at 142.24 35.56) (diameter 0) (color 0 0 0 0) (uuid "c952f879-a0ef-5945-bead-0878d5a8facb"))
+	(wire (pts (xy 157.48 43.18) (xy 157.48 45.72)) (stroke (width 0) (type default)) (uuid "072ade25-2700-5b53-91db-378fb116643b"))
+	(wire (pts (xy 142.24 45.72) (xy 157.48 45.72)) (stroke (width 0) (type default)) (uuid "3baf4c68-6feb-5ee7-aee2-38e26e6c457e"))
+	(junction (at 142.24 45.72) (diameter 0) (color 0 0 0 0) (uuid "76dd1232-a96b-569c-9f93-cf67cf8edd8e"))
+	(wire (pts (xy 172.72 38.1) (xy 172.72 35.56)) (stroke (width 0) (type default)) (uuid "11a28de6-f121-5070-92bf-a14f0cac386a"))
+	(wire (pts (xy 157.48 35.56) (xy 172.72 35.56)) (stroke (width 0) (type default)) (uuid "42ba6bee-7dfc-5b76-b6fe-edd36e3c50d2"))
+	(junction (at 157.48 35.56) (diameter 0) (color 0 0 0 0) (uuid "2366d23a-202e-5021-8264-1c37a7ee7125"))
+	(wire (pts (xy 172.72 43.18) (xy 172.72 45.72)) (stroke (width 0) (type default)) (uuid "45b6f3eb-e263-5681-a309-baf0e454c32c"))
+	(wire (pts (xy 157.48 45.72) (xy 172.72 45.72)) (stroke (width 0) (type default)) (uuid "03c20692-c560-5045-9d51-d814c185f40b"))
+	(junction (at 157.48 45.72) (diameter 0) (color 0 0 0 0) (uuid "21e3574e-9621-538f-ac83-58a27c813fad"))
+	(wire (pts (xy 127 78.74) (xy 127 76.2)) (stroke (width 0) (type default)) (uuid "9b33c262-820e-5f61-9f5e-372c75472e41"))
+	(wire (pts (xy 111.76 76.2) (xy 127 76.2)) (stroke (width 0) (type default)) (uuid "8d289ea2-4f91-5bdb-a5f7-fea69d52e0e7"))
+	(junction (at 111.76 76.2) (diameter 0) (color 0 0 0 0) (uuid "6939b932-e9c5-5825-b5a3-88f5bd930dd8"))
+	(wire (pts (xy 127 83.82) (xy 127 86.36)) (stroke (width 0) (type default)) (uuid "00271cda-5873-599c-8549-2d1ace12f236"))
+	(wire (pts (xy 111.76 86.36) (xy 127 86.36)) (stroke (width 0) (type default)) (uuid "7901d25d-9c44-532a-8c22-32fdb917d252"))
+	(junction (at 111.76 86.36) (diameter 0) (color 0 0 0 0) (uuid "3106c4b6-cc11-534b-a9bd-abdc2fb35c32"))
+	(wire (pts (xy 142.24 78.74) (xy 142.24 76.2)) (stroke (width 0) (type default)) (uuid "d72dc675-5ae5-560a-bf03-24b729650187"))
+	(wire (pts (xy 127 76.2) (xy 142.24 76.2)) (stroke (width 0) (type default)) (uuid "eda8e515-39e2-5a86-b3b6-c01ba3b04210"))
+	(junction (at 127 76.2) (diameter 0) (color 0 0 0 0) (uuid "8724c11a-155e-515b-b9fa-23f7883c43ac"))
+	(wire (pts (xy 142.24 83.82) (xy 142.24 86.36)) (stroke (width 0) (type default)) (uuid "32d4197d-a144-5d8e-93a2-93caa52238c3"))
+	(wire (pts (xy 127 86.36) (xy 142.24 86.36)) (stroke (width 0) (type default)) (uuid "1b99a006-11ae-5c1f-9b2d-1a41960f8cd4"))
+	(junction (at 127 86.36) (diameter 0) (color 0 0 0 0) (uuid "37b5d20a-aa3a-5b1e-944e-4581d66dd973"))
+	(wire (pts (xy 127 119.38) (xy 127 116.84)) (stroke (width 0) (type default)) (uuid "21668bfe-668d-5fdb-b837-0d6a9c18fdfd"))
+	(wire (pts (xy 111.76 116.84) (xy 127 116.84)) (stroke (width 0) (type default)) (uuid "8ca3c248-35b4-5cf4-a1c9-aeeff152190f"))
+	(junction (at 111.76 116.84) (diameter 0) (color 0 0 0 0) (uuid "13a3ce0d-ca39-59f3-bbc8-91c6c5752731"))
+	(wire (pts (xy 127 124.46) (xy 127 127)) (stroke (width 0) (type default)) (uuid "fce5faa1-7fbe-51ed-8da4-82400492acdf"))
+	(wire (pts (xy 111.76 127) (xy 127 127)) (stroke (width 0) (type default)) (uuid "f06002b8-4507-5b8c-8c9d-88053dab69b4"))
+	(junction (at 111.76 127) (diameter 0) (color 0 0 0 0) (uuid "e87d38f8-91b1-5a2b-8178-a494f6af53f2"))
+	(text "CPU-B   /   sense R22\nT19, T21, T22, U18, U19, U21, U22" (exclude_from_sim no) (at 196.85 40.64 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ebdb4a5a-c863-5849-bc3c-0dc1cc87a6af"))
+	(text "CPU-L   /   sense AA19\nW19, W21, Y19, Y21" (exclude_from_sim no) (at 196.85 81.28 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "bc4e4872-120c-5ed3-946a-1f2c1ffeee3f"))
+	(text "DNR   /   sense AB13\nY12, Y13, AA12, AA13" (exclude_from_sim no) (at 196.85 121.92 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2b51f7b0-c844-594d-b360-3634721dac6c"))
 )

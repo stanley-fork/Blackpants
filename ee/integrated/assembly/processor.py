@@ -1,4 +1,4 @@
-"""D3-02 U201 grid and aperture checks on the exported X2 artwork.
+"""D3-03 U201 and J301 grid and aperture checks on the exported X2 artwork.
 
 All positions are integer nanometres in the plot coordinate system.
 The board template has U201 on the rear at -45 degrees in KiCad CSV.
@@ -12,32 +12,32 @@ import re
 from shapely import Point, STRtree
 from stencil import require
 
-PINOUT = Path(__file__).resolve().parents[1] / "A523" / "pinout.csv"
+PINOUT = Path(__file__).resolve().parents[1] / "T527" / "pinout.csv"
 COPPER = "Copper,L8,Bot"
 MASK = "Soldermask,Bot"
 PASTE = "Paste,Bot"
-SIZES = {COPPER: 0.270, MASK: 0.350, PASTE: 0.320}
+SIZES = {COPPER: 0.240, MASK: 0.240, PASTE: 0.270}
 LETTERS = "ABCDEFGHJKLMNPRTUVWY"
-ROWS = list(LETTERS) + ["A" + s for s in LETTERS[:9]]
+ROWS = list(LETTERS) + ["A" + s for s in LETTERS[:13]]
 
 
 def ball_positions():
-    """Use the A523 library's populated subset of the 29 × 29 grid."""
+    """Use the T527 library's populated subset of the 33 × 33 grid."""
     result = {}
     with PINOUT.open() as stream:
         for row in csv.DictReader(stream):
             pin = row["ball"]
-            m = re.fullmatch(r"([A-Z]+)([1-9]|1\d|2[0-9])", pin)
+            m = re.fullmatch(r"([A-Z]+)([1-9]|[12]\d|3[0-3])", pin)
             require(m and m[1] in ROWS and pin not in result, f"Invalid ball {pin}")
             i, j = ROWS.index(m[1]), int(m[2]) - 1
             result[pin] = (
                 row["name"] + "_" + pin,
                 (
-                    round(65_000_000 + 500_000 * (i + j - 28) / math.sqrt(2)),
-                    round(-54_000_000 + 500_000 * (i - j) / math.sqrt(2)),
+                    round(64_292_893 + 500_000 * (i + j - 32) / math.sqrt(2)),
+                    round(-56_850_000 + 500_000 * (i - j) / math.sqrt(2)),
                 ),
             )
-    require(len(result) == 522, "Expected 522 A523 balls")
+    require(len(result) == 664, "Expected 664 T527 balls")
     return result
 
 
@@ -60,7 +60,7 @@ def inspect(source, layer, balls):
     )
     kind = "%TO.P,U201," if layer == COPPER else "%TO.C,U201*%"
     require(
-        body.count(kind) == (522 if layer == COPPER else 1),
+        body.count(kind) == (664 if layer == COPPER else 1),
         f"U201 attributes on {layer}",
     )
     prefix, _, section = body.partition(kind)
@@ -93,10 +93,64 @@ def inspect(source, layer, balls):
     require(actual == {pt for _, pt in balls.values()}, f"U201 grid on {layer}")
 
 
+def inspect_socket(source, layer):
+    """Check TE 2013297, sheet 3, in the assembled rear-side orientation."""
+    header, _, body = source.partition("G04 APERTURE END LIST*")
+    tag = "%TO.P,J301," if layer == COPPER else "%TO.C,J301*%"
+    before, found, raw = body.partition(tag)
+    require(found and body.count(tag) == (205 if layer == COPPER else 1),
+            f"J301 attributes on {layer}")
+    group, end, _ = (tag + raw).partition("%TD*%")
+    require(end, "Missing J301 attribute terminator")
+    tools = dict(re.findall(r"%ADD(\d+)([RC],[^*]*)\*%", header))
+    # The two contact rows are 8.2 mm apart. The key follows pins 71 and 72.
+    contact = "R,0.350000X2.000000"
+    anchor = "R,4.700000X6.800000"
+    targets = {
+        (44_157_107 + 300_000 * (i - 1) + (2_400_000 if i > 72 else 0),
+         -31_550_000 if i % 2 else -39_750_000): (contact, str(i))
+        for i in range(1, 205)
+    }
+    for x in (38_457_107, 113_157_107):
+        targets[x, -46_950_000] = (anchor, "")
+    if layer == MASK:
+        targets[42_407_107, -35_650_000] = ("C,1.600000", "")
+        targets[109_207_107, -35_650_000] = ("C,1.100000", "")
+    tool = pin = None
+    for line in [before.rstrip().splitlines()[-1], *group.splitlines()]:
+        if m := re.fullmatch(r"D(\d+)\*", line):
+            tool = tools.get(m[1])
+        elif layer == COPPER and line.startswith(tag):
+            pin = line[len(tag):].split(",")[0].removesuffix("*%")
+        elif line == tag or line.startswith("%TO.N,"):
+            continue
+        else:
+            m = re.fullmatch(r"X(\d+)Y(-\d+)D03\*", line)
+            require(m, f"Unexpected J301 command on {layer}")
+            x, y = int(m[1]), int(m[2])
+            # Some nm coordinates on a flipped footprint truncate by 1 nm.
+            point = next((pt for pt in targets
+                          if abs(pt[0] - x) <= 1 and abs(pt[1] - y) <= 1), None)
+            require(point is not None, f"J301 flash location on {layer}")
+            size, number = targets.pop(point)
+            require(size == tool, f"J301 aperture on {layer}")
+            if layer == COPPER:
+                require(pin == number, f"J301 contact number at {point}")
+    require(not targets, f"Missing J301 contacts on {layer}")
+
+
+
 def check(copper, mask, paste, drills):
     balls = ball_positions()
     for layer, text in ((COPPER, copper), (MASK, mask), (PASTE, paste)):
         inspect(text, layer, balls)
+        inspect_socket(text, layer)
+    for x, diameter in [(42.407, 1.6), (109.207, 1.1)]:
+        near = [
+            (plated, slot, size) for cut, plated, slot, size in drills
+            if cut.centroid.distance(Point(x, -35.65)) < 0.001
+        ]
+        require(near == [(False, False, diameter)], f"J301 locating hole at {x}")
     holes = STRtree([entry[0] for entry in drills])
 
     def clearance(item):
@@ -106,8 +160,8 @@ def check(copper, mask, paste, drills):
         return gap, tag
 
     gap, pin = min(map(clearance, balls.items()))
-    # Flag a regression from the nominal D3-02 plots. No registration error here.
-    require(gap >= 0.072, f"U201.{pin} drill to mask clearance changed")
+    # Flag a regression from the nominal D3-03 plots. No registration error here.
+    require(gap >= 0.100, f"U201.{pin} drill to mask clearance changed")
     return {
         "balls": len(balls),
         "land_mm": SIZES[COPPER],
